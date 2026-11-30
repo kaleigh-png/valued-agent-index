@@ -13,8 +13,8 @@
    "content"
   ],
   "type": "Agent",
-  "stars": 1120,
-  "star_gain_7d": 26,
+  "stars": 1124,
+  "star_gain_7d": 20,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -149,8 +149,8 @@
    "assistant"
   ],
   "type": "Agent",
-  "stars": 5849,
-  "star_gain_7d": 16,
+  "stars": 5852,
+  "star_gain_7d": 18,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -161,7 +161,7 @@
     "source": "github",
     "title": "ForeactLabs/OpenExecutive",
     "url": "https://github.com/ForeactLabs/OpenExecutive",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    }
   ],
   "pages_checked": [
@@ -214,7 +214,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/ForeactLabs/OpenExecutive",
-    "quote": "Last code push 2026-11-29"
+    "quote": "Last code push 2026-11-30"
    },
    "no_training": {
     "answer": true,
@@ -327,7 +327,7 @@
    "pricing": {
     "answer": true,
     "url": "https://www.joshu.me",
-    "quote": "$75 / month After your 14-day free trial."
+    "quote": "$75 / month After your 7-day free trial."
    },
    "free": {
     "answer": true,
@@ -414,6 +414,145 @@
   "rank": 3
  },
  {
+  "id": "hkuds-vibe-trading",
+  "name": "Vibe-Trading",
+  "owner": "HKUDS",
+  "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+  "url": "https://vibetrading.wiki/",
+  "repo_url": "https://github.com/HKUDS/Vibe-Trading",
+  "license": "MIT",
+  "industry": "Finance",
+  "jobs": [
+   "markets",
+   "research",
+   "household"
+  ],
+  "type": "Agent",
+  "stars": 39363,
+  "star_gain_7d": 625,
+  "momentum_basis": "measured",
+  "sources": [
+   "github"
+  ],
+  "mentions_14d": 1,
+  "mention_links": [
+   {
+    "source": "github",
+    "title": "HKUDS/Vibe-Trading",
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "date": "2026-11-30"
+   }
+  ],
+  "pages_checked": [
+   "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md",
+   "https://github.com/HKUDS/Vibe-Trading/blob/main/SECURITY.md",
+   "https://vibetrading.wiki",
+   "https://vibetrading.wiki/docs"
+  ],
+  "why": {
+   "kind": "GitHub repo",
+   "matched": "agent",
+   "topics": [
+    "ai-agent",
+    "multi-agent"
+   ],
+   "job": "trading"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": true,
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "quote": "Open-source license: MIT (free to use)"
+   },
+   "docs": {
+    "answer": true,
+    "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md",
+    "quote": "\u2026are self-reported and stars are personal.\"/ Website \u00b7 Docs \u00b7 News \u00b7 Features \u2026"
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": true,
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "quote": "Last code push 2026-11-30"
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/SECURITY.md",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": true,
+    "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md",
+    "quote": "docker compose up --build The PyPI package includes the CLI, API and MCP server."
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md",
+    "quote": "Trading and execution logic are unchanged."
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 6,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "MCP server",
+    "Codex",
+    "LangChain / LangGraph",
+    "Docker",
+    "Python package"
+   ],
+   "self_host": true,
+   "open_source": true,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "rank": 4
+ },
+ {
   "id": "sipeed-picoclaw",
   "name": "picoclaw",
   "owner": "sipeed",
@@ -426,8 +565,8 @@
    "assistant"
   ],
   "type": "Agent",
-  "stars": 30179,
-  "star_gain_7d": 30,
+  "stars": 30181,
+  "star_gain_7d": 28,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -543,7 +682,7 @@
    "listed_managers": [],
    "listed_resellers": []
   },
-  "rank": 4
+  "rank": 5
  },
  {
   "id": "n8n-io-nod",
@@ -559,8 +698,8 @@
    "invoices"
   ],
   "type": "Agent",
-  "stars": 5090,
-  "star_gain_7d": 2028,
+  "stars": 5530,
+  "star_gain_7d": 2273,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -571,7 +710,7 @@
     "source": "github",
     "title": "n8n-io/nod",
     "url": "https://github.com/n8n-io/nod",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    }
   ],
   "pages_checked": [
@@ -619,7 +758,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/n8n-io/nod",
-    "quote": "Last code push 2026-11-29"
+    "quote": "Last code push 2026-11-30"
    },
    "no_training": {
     "answer": false,
@@ -681,145 +820,6 @@
    "listed_managers": [],
    "listed_resellers": []
   },
-  "rank": 5
- },
- {
-  "id": "hkuds-vibe-trading",
-  "name": "Vibe-Trading",
-  "owner": "HKUDS",
-  "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-  "url": "https://vibetrading.wiki/",
-  "repo_url": "https://github.com/HKUDS/Vibe-Trading",
-  "license": "MIT",
-  "industry": "Finance",
-  "jobs": [
-   "markets",
-   "research",
-   "household"
-  ],
-  "type": "Agent",
-  "stars": 39278,
-  "star_gain_7d": 586,
-  "momentum_basis": "measured",
-  "sources": [
-   "github"
-  ],
-  "mentions_14d": 1,
-  "mention_links": [
-   {
-    "source": "github",
-    "title": "HKUDS/Vibe-Trading",
-    "url": "https://github.com/HKUDS/Vibe-Trading",
-    "date": "2026-11-29"
-   }
-  ],
-  "pages_checked": [
-   "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md",
-   "https://github.com/HKUDS/Vibe-Trading/blob/main/SECURITY.md",
-   "https://vibetrading.wiki",
-   "https://vibetrading.wiki/docs"
-  ],
-  "why": {
-   "kind": "GitHub repo",
-   "matched": "agent",
-   "topics": [
-    "ai-agent",
-    "multi-agent"
-   ],
-   "job": "trading"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "free": {
-    "answer": true,
-    "url": "https://github.com/HKUDS/Vibe-Trading",
-    "quote": "Open-source license: MIT (free to use)"
-   },
-   "docs": {
-    "answer": true,
-    "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md",
-    "quote": "\u2026are self-reported and stars are personal.\"/ Website \u00b7 Docs \u00b7 News \u00b7 Features \u2026"
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": true,
-    "url": "https://github.com/HKUDS/Vibe-Trading",
-    "quote": "Last code push 2026-11-29"
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": true,
-    "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/SECURITY.md",
-    "quote": "Public security page / policy"
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": true,
-    "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md",
-    "quote": "docker compose up --build The PyPI package includes the CLI, API and MCP server."
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   }
-  },
-  "score": 5,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [],
-   "bring_your_own": [
-    "MCP server",
-    "Codex",
-    "LangChain / LangGraph",
-    "Docker",
-    "Python package"
-   ],
-   "self_host": true,
-   "open_source": true,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
   "rank": 6
  },
  {
@@ -835,8 +835,8 @@
    "markets"
   ],
   "type": "Agent",
-  "stars": 8406,
-  "star_gain_7d": 222,
+  "stars": 8490,
+  "star_gain_7d": 275,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -847,7 +847,7 @@
     "source": "github",
     "title": "shy3130/tick-stock-panel",
     "url": "https://github.com/shy3130/tick-stock-panel",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    }
   ],
   "pages_checked": [
@@ -899,7 +899,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/shy3130/tick-stock-panel",
-    "quote": "Last code push 2026-11-29"
+    "quote": "Last code push 2026-11-30"
    },
    "no_training": {
     "answer": false,
@@ -973,8 +973,8 @@
    "crm"
   ],
   "type": "Agent",
-  "stars": 5608,
-  "star_gain_7d": 90,
+  "stars": 5618,
+  "star_gain_7d": 89,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -985,7 +985,7 @@
     "source": "github",
     "title": "melgarafael/DeskcommCRM",
     "url": "https://github.com/melgarafael/DeskcommCRM",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    }
   ],
   "pages_checked": [
@@ -1031,7 +1031,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/melgarafael/DeskcommCRM",
-    "quote": "Last code push 2026-11-29"
+    "quote": "Last code push 2026-11-30"
    },
    "no_training": {
     "answer": false,
@@ -1112,8 +1112,8 @@
    "markets"
   ],
   "type": "Agent",
-  "stars": 2598,
-  "star_gain_7d": 40,
+  "stars": 2604,
+  "star_gain_7d": 41,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -1234,138 +1234,6 @@
   "rank": 9
  },
  {
-  "id": "huabeitech-agent-desk",
-  "name": "agent-desk",
-  "owner": "huabeitech",
-  "description": "Open-source AI customer support system. AI-first support, human-ready operations.",
-  "url": "https://agent-desk.huabei.pro",
-  "repo_url": "https://github.com/huabeitech/agent-desk",
-  "license": "Apache-2.0",
-  "industry": "Customer support",
-  "jobs": [
-   "support-tickets"
-  ],
-  "type": "Agent",
-  "stars": 315,
-  "star_gain_7d": 5,
-  "momentum_basis": "measured",
-  "sources": [
-   "github"
-  ],
-  "mentions_14d": 1,
-  "mention_links": [
-   {
-    "source": "github",
-    "title": "huabeitech/agent-desk",
-    "url": "https://github.com/huabeitech/agent-desk",
-    "date": "2026-11-15"
-   }
-  ],
-  "pages_checked": [
-   "https://github.com/huabeitech/agent-desk/blob/main/README.md",
-   "https://agent-desk.huabei.pro",
-   "https://agent-desk.huabei.pro/docs"
-  ],
-  "why": {
-   "kind": "GitHub repo",
-   "matched": "agent",
-   "topics": [
-    "ai-agent"
-   ],
-   "job": "customer support"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "free": {
-    "answer": true,
-    "url": "https://github.com/huabeitech/agent-desk",
-    "quote": "Open-source license: APACHE-2.0 (free to use)"
-   },
-   "docs": {
-    "answer": true,
-    "url": "https://github.com/huabeitech/agent-desk/blob/main/README.md",
-    "quote": "\u2026compose up -d --build For the full English setup guide, see Docker Compose Quick Start."
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": true,
-    "url": "https://github.com/huabeitech/agent-desk",
-    "quote": "Last code push 2026-11-15"
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": true,
-    "url": "https://github.com/huabeitech/agent-desk/blob/main/README.md",
-    "quote": "\u2026customer support system with knowledge-based answers, human handoff, ticket workflows, and self-hosted deployment."
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": true,
-    "url": "https://github.com/huabeitech/agent-desk/blob/main/README.md",
-    "quote": "- Natural human handoff : Move to human agents when knowledge is insufficient, the user asks for help, or a workflow requires human confirmation."
-   }
-  },
-  "score": 5,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [],
-   "bring_your_own": [
-    "Docker",
-    "npm package"
-   ],
-   "self_host": true,
-   "open_source": true,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "rank": 10
- },
- {
   "id": "zhulinsen-daily-stock-analysis",
   "name": "daily_stock_analysis",
   "owner": "ZhuLinsen",
@@ -1379,8 +1247,8 @@
    "data-reports"
   ],
   "type": "Agent",
-  "stars": 75288,
-  "star_gain_7d": 1584,
+  "stars": 75489,
+  "star_gain_7d": 1506,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -1391,7 +1259,7 @@
     "source": "github",
     "title": "ZhuLinsen/daily_stock_analysis",
     "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    }
   ],
   "pages_checked": [
@@ -1436,7 +1304,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-    "quote": "Last code push 2026-11-29"
+    "quote": "Last code push 2026-11-30"
    },
    "no_training": {
     "answer": false,
@@ -1498,7 +1366,7 @@
    "listed_managers": [],
    "listed_resellers": []
   },
-  "rank": 11
+  "rank": 10
  },
  {
   "id": "thu-maic-openmaic",
@@ -1513,8 +1381,8 @@
    "teaching"
   ],
   "type": "Agent",
-  "stars": 45082,
-  "star_gain_7d": 950,
+  "stars": 45201,
+  "star_gain_7d": 910,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -1525,7 +1393,7 @@
     "source": "github",
     "title": "THU-MAIC/OpenMAIC",
     "url": "https://github.com/THU-MAIC/OpenMAIC",
-    "date": "2026-11-28"
+    "date": "2026-11-30"
    }
   ],
   "pages_checked": [
@@ -1567,7 +1435,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/THU-MAIC/OpenMAIC",
-    "quote": "Last code push 2026-11-28"
+    "quote": "Last code push 2026-11-30"
    },
    "no_training": {
     "answer": false,
@@ -1629,7 +1497,267 @@
    "listed_managers": [],
    "listed_resellers": []
   },
+  "rank": 11
+ },
+ {
+  "id": "galz10-fo",
+  "name": "FO",
+  "owner": "galz10",
+  "description": "Fo is an executive assistant that uses AI & humans to get things done. ",
+  "url": "https://login.wajo.ai/signup",
+  "repo_url": "https://github.com/galz10/FO",
+  "license": "MIT",
+  "industry": "General purpose",
+  "jobs": [
+   "assistant"
+  ],
+  "type": "Agent",
+  "stars": 50,
+  "star_gain_7d": 350,
+  "momentum_basis": "estimated",
+  "sources": [
+   "github"
+  ],
+  "mentions_14d": 1,
+  "mention_links": [
+   {
+    "source": "github",
+    "title": "galz10/FO",
+    "url": "https://github.com/galz10/FO",
+    "date": "2026-11-30"
+   }
+  ],
+  "pages_checked": [
+   "https://github.com/galz10/FO/blob/main/README.md",
+   "https://login.wajo.ai"
+  ],
+  "why": {
+   "kind": "GitHub repo",
+   "matched": "assistant",
+   "topics": [],
+   "job": "executive assistant"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": true,
+    "url": "https://github.com/galz10/FO",
+    "quote": "Open-source license: MIT (free to use)"
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": true,
+    "url": "https://github.com/galz10/FO",
+    "quote": "Last code push 2026-11-30"
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": true,
+    "url": "https://github.com/galz10/FO/blob/main/README.md",
+    "quote": "The existing self-hosted inference layer provides the technical foundation for this vision."
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": true,
+    "url": "https://github.com/galz10/FO/blob/main/README.md",
+    "quote": "\u2026human-in-the-loop\u2026"
+   }
+  },
+  "score": 4,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "Docker"
+   ],
+   "self_host": true,
+   "open_source": true,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
   "rank": 12
+ },
+ {
+  "id": "bruce848647703-atlas-multiasset-advisor",
+  "name": "Atlas-MultiAsset-Advisor",
+  "owner": "Bruce848647703",
+  "description": "Atlas - a DeepSeek-driven multi-asset investment advisor agent: risk profiling, strategy allocation, factor self-evolution, macro/geopolitics fusion, family-office global basing.",
+  "url": "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor",
+  "repo_url": "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor",
+  "license": "Apache-2.0",
+  "industry": "Finance",
+  "jobs": [
+   "household",
+   "markets"
+  ],
+  "type": "Agent",
+  "stars": 141,
+  "star_gain_7d": 10,
+  "momentum_basis": "estimated",
+  "sources": [
+   "github"
+  ],
+  "mentions_14d": 1,
+  "mention_links": [
+   {
+    "source": "github",
+    "title": "Bruce848647703/Atlas-MultiAsset-Advisor",
+    "url": "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor",
+    "date": "2026-11-30"
+   }
+  ],
+  "pages_checked": [
+   "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor/blob/main/README.md",
+   "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor/blob/main/SECURITY.md"
+  ],
+  "why": {
+   "kind": "GitHub repo",
+   "matched": "agent",
+   "topics": [
+    "llm-agent"
+   ],
+   "job": "family"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": true,
+    "url": "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor",
+    "quote": "Open-source license: APACHE-2.0 (free to use)"
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": true,
+    "url": "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor",
+    "quote": "Last code push 2026-11-30"
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor/blob/main/SECURITY.md",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": true,
+    "url": "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor/blob/main/README.md",
+    "quote": "\u2026for a reproducible deployment): bash export ATLAS ACCESS TOKEN='choose-a-long-random-secret' optional: export DEEPSEEK API KEY='...' for conversational mode docker compose up -d --build open http://127.0.0.1:8501 - Runs as non-root ( uid 10001 ) with a built-in healthcheck on / stcore/health ."
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 4,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "Docker",
+    "Python package"
+   ],
+   "self_host": true,
+   "open_source": true,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "rank": 13
  },
  {
   "id": "lethe044-hermes-life-os",
@@ -1645,8 +1773,8 @@
    "household"
   ],
   "type": "Agent",
-  "stars": 247,
-  "star_gain_7d": 0,
+  "stars": 248,
+  "star_gain_7d": 1,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -1763,7 +1891,7 @@
    "listed_managers": [],
    "listed_resellers": []
   },
-  "rank": 13
+  "rank": 14
  },
  {
   "id": "hugohe3-ppt-master",
@@ -1779,8 +1907,8 @@
    "presentations"
   ],
   "type": "Agent",
-  "stars": 81121,
-  "star_gain_7d": 1859,
+  "stars": 81429,
+  "star_gain_7d": 1866,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -1791,7 +1919,7 @@
     "source": "github",
     "title": "hugohe3/ppt-master",
     "url": "https://github.com/hugohe3/ppt-master",
-    "date": "2026-11-28"
+    "date": "2026-11-30"
    }
   ],
   "pages_checked": [
@@ -1835,7 +1963,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/hugohe3/ppt-master",
-    "quote": "Last code push 2026-11-28"
+    "quote": "Last code push 2026-11-30"
    },
    "no_training": {
     "answer": false,
@@ -1898,7 +2026,7 @@
    "listed_managers": [],
    "listed_resellers": []
   },
-  "rank": 14
+  "rank": 15
  },
  {
   "id": "wangzan101-mika",
@@ -1913,8 +2041,8 @@
    "assistant"
   ],
   "type": "Agent",
-  "stars": 10247,
-  "star_gain_7d": 637,
+  "stars": 10372,
+  "star_gain_7d": 615,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -1925,7 +2053,7 @@
     "source": "github",
     "title": "wangzan101/Mika",
     "url": "https://github.com/wangzan101/Mika",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    }
   ],
   "pages_checked": [
@@ -1955,7 +2083,7 @@
    "docs": {
     "answer": true,
     "url": "https://github.com/wangzan101/Mika/blob/main/README.md",
-    "quote": "Send this to the AI agent on it and it will set everything up for you: Follow https://github.com/wangzan101/Mika/blob/main/docs/install-with-agent.en.md to install Mika on the Android phone connected over USB. What it can do \u2026"
+    "quote": "Send this to the AI agent on it and it will set everything up for you: Follow https://github.com/wangzan101/Mika/blob/main/docs/install-with-agent.en.md to install Mika on the Android phone connected over USB. And more"
    },
    "customer": {
     "answer": false,
@@ -1970,7 +2098,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/wangzan101/Mika",
-    "quote": "Last code push 2026-11-29"
+    "quote": "Last code push 2026-11-30"
    },
    "no_training": {
     "answer": false,
@@ -2021,13 +2149,146 @@
     "quote": null
    },
    "marketplaces": [],
-   "bring_your_own": [],
+   "bring_your_own": [
+    "MCP server",
+    "Claude Code",
+    "Codex"
+   ],
    "self_host": false,
    "open_source": true,
    "listed_managers": [],
    "listed_resellers": []
   },
-  "rank": 15
+  "rank": 16
+ },
+ {
+  "id": "narcooo-inkos",
+  "name": "inkos",
+  "owner": "Narcooo",
+  "description": "Story Creation AI Agent for novel, scripts, translation, interactive games, and IP content",
+  "url": "https://github.com/Narcooo/inkos",
+  "repo_url": "https://github.com/Narcooo/inkos",
+  "license": "AGPL-3.0",
+  "industry": "General purpose",
+  "jobs": [],
+  "type": "Agent",
+  "stars": 11530,
+  "star_gain_7d": 306,
+  "momentum_basis": "estimated",
+  "sources": [
+   "github"
+  ],
+  "mentions_14d": 1,
+  "mention_links": [
+   {
+    "source": "github",
+    "title": "Narcooo/inkos",
+    "url": "https://github.com/Narcooo/inkos",
+    "date": "2026-11-30"
+   }
+  ],
+  "pages_checked": [
+   "https://github.com/Narcooo/inkos/blob/master/README.md"
+  ],
+  "why": {
+   "kind": "GitHub repo",
+   "matched": "agent",
+   "topics": [
+    "ai-agent"
+   ],
+   "job": "translation"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": true,
+    "url": "https://github.com/Narcooo/inkos",
+    "quote": "Open-source license: AGPL-3.0 (free to use)"
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": true,
+    "url": "https://github.com/Narcooo/inkos",
+    "quote": "Last code push 2026-11-30"
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 2,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "Claude Code",
+    "Docker",
+    "npm package"
+   ],
+   "self_host": false,
+   "open_source": true,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "rank": 17
  },
  {
   "id": "getagentmall-com",
@@ -2182,6 +2443,6 @@
    "listed_managers": [],
    "listed_resellers": []
   },
-  "rank": 16
+  "rank": 18
  }
 ]
