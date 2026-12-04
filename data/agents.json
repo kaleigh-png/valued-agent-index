@@ -13,8 +13,8 @@
    "content"
   ],
   "type": "Agent",
-  "stars": 1131,
-  "star_gain_7d": 20,
+  "stars": 1139,
+  "star_gain_7d": 26,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -25,7 +25,7 @@
     "source": "github",
     "title": "warmbly/warmbly",
     "url": "https://github.com/warmbly/warmbly",
-    "date": "2026-12-02"
+    "date": "2026-12-04"
    }
   ],
   "pages_checked": [
@@ -71,7 +71,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/warmbly/warmbly",
-    "quote": "Last code push 2026-12-02"
+    "quote": "Last code push 2026-12-04"
    },
    "no_training": {
     "answer": true,
@@ -149,8 +149,8 @@
    "assistant"
   ],
   "type": "Agent",
-  "stars": 5858,
-  "star_gain_7d": 14,
+  "stars": 5861,
+  "star_gain_7d": 15,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -161,7 +161,7 @@
     "source": "github",
     "title": "ForeactLabs/OpenExecutive",
     "url": "https://github.com/ForeactLabs/OpenExecutive",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
    }
   ],
   "pages_checked": [
@@ -189,7 +189,7 @@
    "pricing": {
     "answer": true,
     "url": "https://openexecutive.ai",
-    "quote": "Starter $100 / month For one owner getting started."
+    "quote": "7 days free Starter $100 / month For one owner getting started."
    },
    "free": {
     "answer": true,
@@ -214,7 +214,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/ForeactLabs/OpenExecutive",
-    "quote": "Last code push 2026-12-03"
+    "quote": "Last code push 2026-12-04"
    },
    "no_training": {
     "answer": true,
@@ -428,8 +428,8 @@
    "household"
   ],
   "type": "Agent",
-  "stars": 39537,
-  "star_gain_7d": 571,
+  "stars": 39596,
+  "star_gain_7d": 545,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -440,7 +440,7 @@
     "source": "github",
     "title": "HKUDS/Vibe-Trading",
     "url": "https://github.com/HKUDS/Vibe-Trading",
-    "date": "2026-12-02"
+    "date": "2026-12-03"
    }
   ],
   "pages_checked": [
@@ -487,7 +487,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/HKUDS/Vibe-Trading",
-    "quote": "Last code push 2026-12-02"
+    "quote": "Last code push 2026-12-03"
    },
    "no_training": {
     "answer": false,
@@ -543,6 +543,7 @@
     "Codex",
     "LangChain / LangGraph",
     "Docker",
+    "REST API",
     "Python package"
    ],
    "self_host": true,
@@ -565,8 +566,8 @@
    "assistant"
   ],
   "type": "Agent",
-  "stars": 30183,
-  "star_gain_7d": 13,
+  "stars": 30186,
+  "star_gain_7d": 12,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -698,8 +699,8 @@
    "invoices"
   ],
   "type": "Agent",
-  "stars": 6318,
-  "star_gain_7d": 2500,
+  "stars": 6612,
+  "star_gain_7d": 2423,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -835,8 +836,8 @@
    "markets"
   ],
   "type": "Agent",
-  "stars": 8605,
-  "star_gain_7d": 290,
+  "stars": 8639,
+  "star_gain_7d": 293,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -847,7 +848,7 @@
     "source": "github",
     "title": "shy3130/tick-stock-panel",
     "url": "https://github.com/shy3130/tick-stock-panel",
-    "date": "2026-12-02"
+    "date": "2026-12-03"
    }
   ],
   "pages_checked": [
@@ -899,7 +900,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/shy3130/tick-stock-panel",
-    "quote": "Last code push 2026-12-02"
+    "quote": "Last code push 2026-12-03"
    },
    "no_training": {
     "answer": false,
@@ -973,8 +974,8 @@
    "crm"
   ],
   "type": "Agent",
-  "stars": 5647,
-  "star_gain_7d": 83,
+  "stars": 5658,
+  "star_gain_7d": 73,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -985,7 +986,7 @@
     "source": "github",
     "title": "melgarafael/DeskcommCRM",
     "url": "https://github.com/melgarafael/DeskcommCRM",
-    "date": "2026-12-02"
+    "date": "2026-12-04"
    }
   ],
   "pages_checked": [
@@ -1031,7 +1032,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/melgarafael/DeskcommCRM",
-    "quote": "Last code push 2026-12-02"
+    "quote": "Last code push 2026-12-04"
    },
    "no_training": {
     "answer": false,
@@ -1112,8 +1113,8 @@
    "markets"
   ],
   "type": "Agent",
-  "stars": 2609,
-  "star_gain_7d": 37,
+  "stars": 2618,
+  "star_gain_7d": 42,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -1124,7 +1125,7 @@
     "source": "github",
     "title": "TNT-Likely/PanWatch",
     "url": "https://github.com/TNT-Likely/PanWatch",
-    "date": "2026-12-02"
+    "date": "2026-12-03"
    }
   ],
   "pages_checked": [
@@ -1170,7 +1171,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/TNT-Likely/PanWatch",
-    "quote": "Last code push 2026-12-02"
+    "quote": "Last code push 2026-12-03"
    },
    "no_training": {
     "answer": false,
@@ -1247,7 +1248,7 @@
    "data-reports"
   ],
   "type": "Agent",
-  "stars": 229,
+  "stars": 230,
   "star_gain_7d": 6,
   "momentum_basis": "estimated",
   "sources": [
@@ -1259,7 +1260,7 @@
     "source": "github",
     "title": "open-nvr/open-nvr",
     "url": "https://github.com/open-nvr/open-nvr",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
    }
   ],
   "pages_checked": [
@@ -1307,7 +1308,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/open-nvr/open-nvr",
-    "quote": "Last code push 2026-12-03"
+    "quote": "Last code push 2026-12-04"
    },
    "no_training": {
     "answer": false,
@@ -1371,137 +1372,6 @@
   "rank": 10
  },
  {
-  "id": "thu-maic-openmaic",
-  "name": "OpenMAIC",
-  "owner": "THU-MAIC",
-  "description": "Open Multi-Agent Interactive Classroom \u2014 Get an immersive, multi-agent learning experience in just one click",
-  "url": "https://github.com/THU-MAIC/OpenMAIC",
-  "repo_url": "https://github.com/THU-MAIC/OpenMAIC",
-  "license": "MIT",
-  "industry": "Education",
-  "jobs": [
-   "teaching"
-  ],
-  "type": "Agent",
-  "stars": 45564,
-  "star_gain_7d": 1073,
-  "momentum_basis": "measured",
-  "sources": [
-   "github"
-  ],
-  "mentions_14d": 1,
-  "mention_links": [
-   {
-    "source": "github",
-    "title": "THU-MAIC/OpenMAIC",
-    "url": "https://github.com/THU-MAIC/OpenMAIC",
-    "date": "2026-12-03"
-   }
-  ],
-  "pages_checked": [
-   "https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md",
-   "https://github.com/THU-MAIC/OpenMAIC/blob/main/SECURITY.md"
-  ],
-  "why": {
-   "kind": "GitHub repo",
-   "matched": "agent",
-   "topics": [],
-   "job": "classroom"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "free": {
-    "answer": true,
-    "url": "https://github.com/THU-MAIC/OpenMAIC",
-    "quote": "Open-source license: MIT (free to use)"
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": true,
-    "url": "https://github.com/THU-MAIC/OpenMAIC",
-    "quote": "Last code push 2026-12-03"
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": true,
-    "url": "https://github.com/THU-MAIC/OpenMAIC/blob/main/SECURITY.md",
-    "quote": "Public security page / policy"
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": true,
-    "url": "https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md",
-    "quote": "Docker Deployment bash cp .env.example .env.local Edit .env.local with your API keys, then: docker compose up --build Open http://localhost:3000 ."
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   }
-  },
-  "score": 4,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [],
-   "bring_your_own": [
-    "Codex",
-    "Docker",
-    "Python package",
-    "npm package"
-   ],
-   "self_host": true,
-   "open_source": true,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "rank": 11
- },
- {
   "id": "zhulinsen-daily-stock-analysis",
   "name": "daily_stock_analysis",
   "owner": "ZhuLinsen",
@@ -1515,8 +1385,8 @@
    "data-reports"
   ],
   "type": "Agent",
-  "stars": 75755,
-  "star_gain_7d": 1024,
+  "stars": 75891,
+  "star_gain_7d": 915,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -1527,7 +1397,7 @@
     "source": "github",
     "title": "ZhuLinsen/daily_stock_analysis",
     "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-    "date": "2026-12-02"
+    "date": "2026-12-03"
    }
   ],
   "pages_checked": [
@@ -1572,7 +1442,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-    "quote": "Last code push 2026-12-02"
+    "quote": "Last code push 2026-12-03"
    },
    "no_training": {
     "answer": false,
@@ -1634,6 +1504,137 @@
    "listed_managers": [],
    "listed_resellers": []
   },
+  "rank": 11
+ },
+ {
+  "id": "thu-maic-openmaic",
+  "name": "OpenMAIC",
+  "owner": "THU-MAIC",
+  "description": "Open Multi-Agent Interactive Classroom \u2014 Get an immersive, multi-agent learning experience in just one click",
+  "url": "https://github.com/THU-MAIC/OpenMAIC",
+  "repo_url": "https://github.com/THU-MAIC/OpenMAIC",
+  "license": "MIT",
+  "industry": "Education",
+  "jobs": [
+   "teaching"
+  ],
+  "type": "Agent",
+  "stars": 45682,
+  "star_gain_7d": 840,
+  "momentum_basis": "measured",
+  "sources": [
+   "github"
+  ],
+  "mentions_14d": 1,
+  "mention_links": [
+   {
+    "source": "github",
+    "title": "THU-MAIC/OpenMAIC",
+    "url": "https://github.com/THU-MAIC/OpenMAIC",
+    "date": "2026-12-04"
+   }
+  ],
+  "pages_checked": [
+   "https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md",
+   "https://github.com/THU-MAIC/OpenMAIC/blob/main/SECURITY.md"
+  ],
+  "why": {
+   "kind": "GitHub repo",
+   "matched": "agent",
+   "topics": [],
+   "job": "classroom"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": true,
+    "url": "https://github.com/THU-MAIC/OpenMAIC",
+    "quote": "Open-source license: MIT (free to use)"
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": true,
+    "url": "https://github.com/THU-MAIC/OpenMAIC",
+    "quote": "Last code push 2026-12-04"
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://github.com/THU-MAIC/OpenMAIC/blob/main/SECURITY.md",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": true,
+    "url": "https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md",
+    "quote": "Docker Deployment bash cp .env.example .env.local Edit .env.local with your API keys, then: docker compose up --build Open http://localhost:3000 ."
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 4,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "Codex",
+    "Docker",
+    "Python package",
+    "npm package"
+   ],
+   "self_host": true,
+   "open_source": true,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
   "rank": 12
  },
  {
@@ -1650,7 +1651,7 @@
   ],
   "type": "Agent",
   "stars": 50,
-  "star_gain_7d": 102,
+  "star_gain_7d": 78,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -1778,8 +1779,8 @@
    "markets"
   ],
   "type": "Agent",
-  "stars": 169,
-  "star_gain_7d": 12,
+  "stars": 178,
+  "star_gain_7d": 13,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -1911,8 +1912,8 @@
    "household"
   ],
   "type": "Agent",
-  "stars": 248,
-  "star_gain_7d": 1,
+  "stars": 249,
+  "star_gain_7d": 2,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -1923,7 +1924,7 @@
     "source": "github",
     "title": "Lethe044/hermes-life-os",
     "url": "https://github.com/Lethe044/hermes-life-os",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
    }
   ],
   "pages_checked": [
@@ -1968,7 +1969,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/Lethe044/hermes-life-os",
-    "quote": "Last code push 2026-12-03"
+    "quote": "Last code push 2026-12-04"
    },
    "no_training": {
     "answer": false,
@@ -2045,8 +2046,8 @@
    "presentations"
   ],
   "type": "Agent",
-  "stars": 82059,
-  "star_gain_7d": 1615,
+  "stars": 82252,
+  "star_gain_7d": 1528,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -2179,8 +2180,8 @@
    "assistant"
   ],
   "type": "Agent",
-  "stars": 10663,
-  "star_gain_7d": 608,
+  "stars": 10736,
+  "star_gain_7d": 620,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -2191,7 +2192,7 @@
     "source": "github",
     "title": "wangzan101/Mika",
     "url": "https://github.com/wangzan101/Mika",
-    "date": "2026-12-02"
+    "date": "2026-12-04"
    }
   ],
   "pages_checked": [
@@ -2236,7 +2237,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/wangzan101/Mika",
-    "quote": "Last code push 2026-12-02"
+    "quote": "Last code push 2026-12-04"
    },
    "no_training": {
     "answer": false,
@@ -2449,8 +2450,8 @@
   "industry": "General purpose",
   "jobs": [],
   "type": "Agent",
-  "stars": 11569,
-  "star_gain_7d": 304,
+  "stars": 11582,
+  "star_gain_7d": 303,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -2568,63 +2569,43 @@
   "rank": 19
  },
  {
-  "id": "getagentmall-com",
-  "name": "AgentMall: Reliable commerce execution for personal agents",
-  "owner": null,
-  "description": "One API for your personal agent to search, build a basket and check out at real stores, with spending limits and vaulted credentials.",
-  "url": "https://getagentmall.com",
-  "repo_url": null,
-  "license": null,
-  "industry": "Research & data",
+  "id": "infernalazazel-ghost-job",
+  "name": "ghost-job",
+  "owner": "InfernalAzazel",
+  "description": "\ud83e\udd16 \u514d\u8d39\u7684 BOSS\u76f4\u8058\u81ea\u52a8\u6295\u9012\u684c\u9762\u8f6f\u4ef6\uff1aAI \u7b5b\u9009\u5c97\u4f4d\u3001\u7b80\u5386\u5339\u914d\u6253\u5206\u3001\u81ea\u52a8\u6253\u62db\u547c\u4e0e\u81ea\u52a8\u56de\u590d HR\uff0c\u652f\u6301 Windows / macOS / Linux\u3002Free AI auto-apply app for BOSS Zhipin.",
+  "url": "https://github.com/InfernalAzazel/ghost-job",
+  "repo_url": "https://github.com/InfernalAzazel/ghost-job",
+  "license": "NOASSERTION",
+  "industry": "HR & recruiting",
   "jobs": [
-   "assistant",
-   "home-money",
-   "food"
+   "screen-applicants"
   ],
   "type": "Agent",
-  "stars": null,
-  "star_gain_7d": null,
-  "momentum_basis": null,
+  "stars": 222,
+  "star_gain_7d": 22,
+  "momentum_basis": "estimated",
   "sources": [
-   "hackernews"
+   "github"
   ],
-  "mentions_14d": 5,
+  "mentions_14d": 1,
   "mention_links": [
    {
-    "source": "hackernews",
-    "title": "Show HN: AgentMall \u2013 Let your AI agent buy groceries",
-    "url": "https://getagentmall.com",
-    "date": "2026-11-19"
-   },
-   {
-    "source": "hackernews",
-    "title": "Show HN: AgentMall \u2013 Let your AI agent buy groceries",
-    "url": "https://getagentmall.com",
-    "date": "2026-11-19"
-   },
-   {
-    "source": "hackernews",
-    "title": "Show HN: AgentMall \u2013 Let your AI agent buy groceries",
-    "url": "https://getagentmall.com",
-    "date": "2026-11-19"
-   },
-   {
-    "source": "hackernews",
-    "title": "Show HN: AgentMall \u2013 Let your AI agent buy groceries",
-    "url": "https://getagentmall.com",
-    "date": "2026-11-19"
+    "source": "github",
+    "title": "InfernalAzazel/ghost-job",
+    "url": "https://github.com/InfernalAzazel/ghost-job",
+    "date": "2026-11-30"
    }
   ],
   "pages_checked": [
-   "https://getagentmall.com",
-   "https://getagentmall.com/pricing",
-   "https://getagentmall.com/privacy"
+   "https://github.com/InfernalAzazel/ghost-job/blob/main/README.md"
   ],
   "why": {
-   "kind": "product site",
+   "kind": "GitHub repo",
    "matched": "agent",
-   "topics": [],
-   "job": "personal agent"
+   "topics": [
+    "ai-agent"
+   ],
+   "job": "hr"
   },
   "checks": {
    "pricing": {
@@ -2653,9 +2634,9 @@
     "quote": null
    },
    "updated": {
-    "answer": false,
-    "url": null,
-    "quote": null
+    "answer": true,
+    "url": "https://github.com/InfernalAzazel/ghost-job",
+    "quote": "Last code push 2026-11-30"
    },
    "no_training": {
     "answer": false,
@@ -2683,9 +2664,9 @@
     "quote": null
    },
    "human_approval": {
-    "answer": true,
-    "url": "https://getagentmall.com",
-    "quote": "4:12 Muse Need AA batteries, the big pack Three at Target, all in stock: Energizer MAX AA, 20 pack $19.99 Duracell Coppertop AA, 20 $21.49 up&up AA, 20 pack $14.99 Approve the exact basket Checkout is bound to the reviewed items and total."
+    "answer": false,
+    "url": null,
+    "quote": null
    }
   },
   "score": 1,
@@ -2706,9 +2687,7 @@
     "quote": null
    },
    "marketplaces": [],
-   "bring_your_own": [
-    "REST API"
-   ],
+   "bring_your_own": [],
    "self_host": false,
    "open_source": false,
    "listed_managers": [],
