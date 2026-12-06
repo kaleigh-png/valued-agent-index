@@ -13,8 +13,8 @@
    "content"
   ],
   "type": "Agent",
-  "stars": 1149,
-  "star_gain_7d": 33,
+  "stars": 1156,
+  "star_gain_7d": 36,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -25,7 +25,7 @@
     "source": "github",
     "title": "warmbly/warmbly",
     "url": "https://github.com/warmbly/warmbly",
-    "date": "2026-12-04"
+    "date": "2026-12-06"
    }
   ],
   "pages_checked": [
@@ -71,7 +71,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/warmbly/warmbly",
-    "quote": "Last code push 2026-12-04"
+    "quote": "Last code push 2026-12-06"
    },
    "no_training": {
     "answer": true,
@@ -149,8 +149,8 @@
    "assistant"
   ],
   "type": "Agent",
-  "stars": 5864,
-  "star_gain_7d": 16,
+  "stars": 5871,
+  "star_gain_7d": 22,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -161,7 +161,7 @@
     "source": "github",
     "title": "ForeactLabs/OpenExecutive",
     "url": "https://github.com/ForeactLabs/OpenExecutive",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
    }
   ],
   "pages_checked": [
@@ -214,7 +214,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/ForeactLabs/OpenExecutive",
-    "quote": "Last code push 2026-12-05"
+    "quote": "Last code push 2026-12-06"
    },
    "no_training": {
     "answer": true,
@@ -304,7 +304,7 @@
     "source": "github",
     "title": "db-aeon/joshu-oss",
     "url": "https://github.com/db-aeon/joshu-oss",
-    "date": "2026-11-25"
+    "date": "2026-12-06"
    }
   ],
   "pages_checked": [
@@ -352,7 +352,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/db-aeon/joshu-oss",
-    "quote": "Last code push 2026-11-25"
+    "quote": "Last code push 2026-12-06"
    },
    "no_training": {
     "answer": true,
@@ -428,8 +428,8 @@
    "household"
   ],
   "type": "Agent",
-  "stars": 39685,
-  "star_gain_7d": 548,
+  "stars": 39738,
+  "star_gain_7d": 460,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -440,7 +440,7 @@
     "source": "github",
     "title": "HKUDS/Vibe-Trading",
     "url": "https://github.com/HKUDS/Vibe-Trading",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
    }
   ],
   "pages_checked": [
@@ -487,7 +487,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/HKUDS/Vibe-Trading",
-    "quote": "Last code push 2026-12-05"
+    "quote": "Last code push 2026-12-06"
    },
    "no_training": {
     "answer": false,
@@ -566,8 +566,8 @@
    "assistant"
   ],
   "type": "Agent",
-  "stars": 30189,
-  "star_gain_7d": 14,
+  "stars": 30186,
+  "star_gain_7d": 7,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -699,8 +699,8 @@
    "invoices"
   ],
   "type": "Agent",
-  "stars": 6841,
-  "star_gain_7d": 2222,
+  "stars": 6957,
+  "star_gain_7d": 1867,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -711,7 +711,7 @@
     "source": "github",
     "title": "n8n-io/nod",
     "url": "https://github.com/n8n-io/nod",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
    }
   ],
   "pages_checked": [
@@ -759,7 +759,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/n8n-io/nod",
-    "quote": "Last code push 2026-12-05"
+    "quote": "Last code push 2026-12-06"
    },
    "no_training": {
     "answer": false,
@@ -836,8 +836,8 @@
    "markets"
   ],
   "type": "Agent",
-  "stars": 8683,
-  "star_gain_7d": 313,
+  "stars": 8753,
+  "star_gain_7d": 347,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -974,8 +974,8 @@
    "crm"
   ],
   "type": "Agent",
-  "stars": 5669,
-  "star_gain_7d": 67,
+  "stars": 5679,
+  "star_gain_7d": 71,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -986,7 +986,7 @@
     "source": "github",
     "title": "melgarafael/DeskcommCRM",
     "url": "https://github.com/melgarafael/DeskcommCRM",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
    }
   ],
   "pages_checked": [
@@ -1032,7 +1032,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/melgarafael/DeskcommCRM",
-    "quote": "Last code push 2026-12-05"
+    "quote": "Last code push 2026-12-06"
    },
    "no_training": {
     "answer": false,
@@ -1113,8 +1113,8 @@
    "markets"
   ],
   "type": "Agent",
-  "stars": 2629,
-  "star_gain_7d": 49,
+  "stars": 2644,
+  "star_gain_7d": 46,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -1248,7 +1248,7 @@
    "data-reports"
   ],
   "type": "Agent",
-  "stars": 230,
+  "stars": 232,
   "star_gain_7d": 6,
   "momentum_basis": "estimated",
   "sources": [
@@ -1385,8 +1385,8 @@
    "data-reports"
   ],
   "type": "Agent",
-  "stars": 76085,
-  "star_gain_7d": 972,
+  "stars": 76311,
+  "star_gain_7d": 1023,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -1397,7 +1397,7 @@
     "source": "github",
     "title": "ZhuLinsen/daily_stock_analysis",
     "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
    }
   ],
   "pages_checked": [
@@ -1442,7 +1442,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-    "quote": "Last code push 2026-12-05"
+    "quote": "Last code push 2026-12-06"
    },
    "no_training": {
     "answer": false,
@@ -1519,8 +1519,8 @@
    "teaching"
   ],
   "type": "Agent",
-  "stars": 45786,
-  "star_gain_7d": 838,
+  "stars": 45855,
+  "star_gain_7d": 773,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -1531,7 +1531,7 @@
     "source": "github",
     "title": "THU-MAIC/OpenMAIC",
     "url": "https://github.com/THU-MAIC/OpenMAIC",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
    }
   ],
   "pages_checked": [
@@ -1573,7 +1573,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/THU-MAIC/OpenMAIC",
-    "quote": "Last code push 2026-12-05"
+    "quote": "Last code push 2026-12-06"
    },
    "no_training": {
     "answer": false,
@@ -1651,7 +1651,7 @@
   ],
   "type": "Agent",
   "stars": 50,
-  "star_gain_7d": 60,
+  "star_gain_7d": 51,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -1779,8 +1779,8 @@
    "markets"
   ],
   "type": "Agent",
-  "stars": 186,
-  "star_gain_7d": 13,
+  "stars": 197,
+  "star_gain_7d": 14,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -1791,7 +1791,7 @@
     "source": "github",
     "title": "Bruce848647703/Atlas-MultiAsset-Advisor",
     "url": "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
    }
   ],
   "pages_checked": [
@@ -1835,7 +1835,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor",
-    "quote": "Last code push 2026-12-05"
+    "quote": "Last code push 2026-12-06"
    },
    "no_training": {
     "answer": false,
@@ -1912,7 +1912,7 @@
    "household"
   ],
   "type": "Agent",
-  "stars": 249,
+  "stars": 250,
   "star_gain_7d": 3,
   "momentum_basis": "measured",
   "sources": [
@@ -2046,8 +2046,8 @@
    "presentations"
   ],
   "type": "Agent",
-  "stars": 82524,
-  "star_gain_7d": 1611,
+  "stars": 82726,
+  "star_gain_7d": 1605,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -2058,7 +2058,7 @@
     "source": "github",
     "title": "hugohe3/ppt-master",
     "url": "https://github.com/hugohe3/ppt-master",
-    "date": "2026-12-04"
+    "date": "2026-12-06"
    }
   ],
   "pages_checked": [
@@ -2102,7 +2102,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/hugohe3/ppt-master",
-    "quote": "Last code push 2026-12-04"
+    "quote": "Last code push 2026-12-06"
    },
    "no_training": {
     "answer": false,
@@ -2180,8 +2180,8 @@
    "assistant"
   ],
   "type": "Agent",
-  "stars": 10811,
-  "star_gain_7d": 637,
+  "stars": 10862,
+  "star_gain_7d": 615,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -2315,7 +2315,7 @@
    "outreach"
   ],
   "type": "Agent",
-  "stars": 66,
+  "stars": 67,
   "star_gain_7d": 7,
   "momentum_basis": "estimated",
   "sources": [
@@ -2450,7 +2450,7 @@
   "industry": "General purpose",
   "jobs": [],
   "type": "Agent",
-  "stars": 11602,
+  "stars": 11619,
   "star_gain_7d": 302,
   "momentum_basis": "estimated",
   "sources": [
