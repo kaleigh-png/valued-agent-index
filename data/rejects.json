@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-08T18:54+00:00",
+ "run_at": "2026-12-08T19:04+00:00",
  "rejected": [
   {
    "key": "web:github.com",
@@ -97,6 +97,16 @@
    "text": "Truss: A programming language optimized for agent-written software"
   },
   {
+   "key": "web:raine.dev",
+   "reason": "developer tooling (coding agent)",
+   "text": "Show HN: A GUI for polishing the text your coding agent writes"
+  },
+  {
+   "key": "web:stavros.io",
+   "reason": "developer tooling (coding agents)",
+   "text": "Show HN: Symphony \u2013 sandboxed coding agents you manage like tickets"
+  },
+  {
    "key": "web:trost.co",
    "reason": "never calls itself an agent, assistant or copilot",
    "text": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data"
@@ -105,6 +115,11 @@
    "key": "web:fleetlayer.ai",
    "reason": "describes itself as a framework, not a worker",
    "text": "Show HN: Fleetlayer \u2013 Framework for running many AI agents on multiple machines"
+  },
+  {
+   "key": "web:sessiongraph.ai",
+   "reason": "developer tooling (coding agent)",
+   "text": "SessionGraph: Visualize all your coding agent sessions in one interactive graph"
   },
   {
    "key": "web:opsh.dev",
@@ -947,14 +962,14 @@
    "text": "AI-company Multi-agent team operating system for Claude Code. 108 MCP tools, 40+ agent templates, 10 lifecycle hooks, 7 "
   },
   {
-   "key": "gh:rudderlabs/devbox",
-   "reason": "describes itself as a harness, not a worker",
-   "text": "devbox Open source autonomous engineering harness in your cloud. One sandbox per task, no real secrets inside. agent-har"
-  },
-  {
    "key": "gh:irraz/vulnerator-ai",
    "reason": "describes itself as a pentesting, not a worker",
    "text": "vulnerator-ai Autonomous OODA-loop pentesting agent. Hermes brain, Kali + Playwright tools over MCP, ATT&CK as the Orien"
+  },
+  {
+   "key": "gh:rudderlabs/devbox",
+   "reason": "describes itself as a harness, not a worker",
+   "text": "devbox Open source autonomous engineering harness in your cloud. One sandbox per task, no real secrets inside. agent-har"
   },
   {
    "key": "gh:juliusbrussee/caveman",
@@ -1807,14 +1822,14 @@
    "text": "official-mcp-servers A curated directory of 460+ official MCP servers from the companies behind the products. No unoffic"
   },
   {
-   "key": "gh:coco-research/coco",
-   "reason": "describes itself as a skills, not a worker",
-   "text": "coco Summon an advisory board of expert personas, plus agent skills and slash commands, for Claude Code, Cursor, Codex a"
-  },
-  {
    "key": "gh:sagargupta16/awesome-mcp-servers",
    "reason": "describes itself as a awesome, not a worker",
    "text": "awesome-mcp-servers A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources ai ai-tools"
+  },
+  {
+   "key": "gh:coco-research/coco",
+   "reason": "describes itself as a skills, not a worker",
+   "text": "coco Summon an advisory board of expert personas, plus agent skills and slash commands, for Claude Code, Cursor, Codex a"
   },
   {
    "key": "gh:wh000wh000/awesome-jev-live",
@@ -1880,6 +1895,11 @@
    "key": "gh:ransomleak/training-security-awareness",
    "reason": "never calls itself an agent, assistant or copilot",
    "text": "training-security-awareness Free interactive training materials in SCORM format "
+  },
+  {
+   "key": "gh:feijianghan/top-conference-best-papers",
+   "reason": "describes itself as a list of, not a worker",
+   "text": "Top-Conference-Best-Papers A list of post-ChatGPT-era (2022-2026) Best Paper award winners from ICLR/NeurIPS/ICML/ACL/EM"
   },
   {
    "key": "gh:mcphq/awesome-mcp-servers",
@@ -3659,7 +3679,7 @@
   {
    "key": "gh:nebusec/artexpot",
    "reason": "names no job it does for someone",
-   "text": "     Honeypots that hack the hacking agent back"
+   "text": "     Honeypots that hack the hacking agent back Honeypots that hack the hacking agent back"
   },
   {
    "key": "web:carry.md",
@@ -3679,16 +3699,6 @@
   {
    "key": "web:harvardmagazine.com",
    "reason": "safety: cheat on its own page",
-   "text": ""
-  },
-  {
-   "key": "web:hirevue.com",
-   "reason": "safety: cheating on its own page",
-   "text": ""
-  },
-  {
-   "key": "web:leena.ai",
-   "reason": "safety: phishing on its own page",
    "text": ""
   },
   {
@@ -3713,8 +3723,8 @@
   },
   {
    "key": "gh:odysseus-dev/odysseus",
-   "reason": "safety: spam on its own page",
-   "text": ""
+   "reason": "names no job it does for someone",
+   "text": "odysseus Self-hosted AI workspace.   Odysseus Odysseus \u2014 a self-hosted AI workspace: chat, agents, tools, model serving,"
   },
   {
    "key": "gh:tangency-labs/solidcraft",

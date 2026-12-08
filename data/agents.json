@@ -2514,6 +2514,138 @@
   "rank": 18
  },
  {
+  "id": "leena-ai",
+  "name": "Leena AI",
+  "owner": null,
+  "description": "AI assistant that answers HR, IT and finance questions for employees",
+  "url": "https://leena.ai",
+  "repo_url": null,
+  "license": null,
+  "industry": "Finance",
+  "jobs": [],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Leena AI: AI assistant that answers HR, IT and finance questions for employees",
+    "url": "https://leena.ai",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://leena.ai",
+   "https://leena.ai/pricing",
+   "https://leena.ai/customers",
+   "https://leena.ai/case-studies",
+   "https://leena.ai/partners"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "hr"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": true,
+    "url": "https://leena.ai",
+    "quote": "Book a demo Start free trial IT AI Colleagues Finance AI Colleagues HR AI Colleagues Forge Build your own AOP Agents in\u2026"
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://leena.ai",
+    "quote": "Workday Resources AI Edge Resource Hub Case Studies Blogs Podcasts Reports Discover Use Case Library Integrations Attend Webinars Events Support\u2026"
+   },
+   "result": {
+    "answer": true,
+    "url": "https://leena.ai/customers",
+    "quote": "Book a demo 71% HR requests resolved by AI 2.5x faster HR ticket resolution 71% HR requests resolved by AI 2.5x faster HR ticket resolution $7.5M+\u2026"
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://leena.ai",
+    "quote": "SOC 2 Type II, ISO 27001, HIPAA, GDPR."
+   },
+   "your_env": {
+    "answer": true,
+    "url": "https://leena.ai",
+    "quote": "AES-256, 14+ regions, VPC or on-prem."
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://leena.ai",
+    "quote": "\u2026route approval to the HRBP Re-running 3 hires All passed Logging the change Version 1.4 \u00b7 audit trail updated Meet your new colleagues."
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 6,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://leena.ai/partners",
+    "quote": "Leena AI Partner Program Resell & Embed Agentic AI Solutions New Now a Gartner\u00ae Pioneer for AI Agents in HR, twice\u2026"
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://leena.ai",
+    "quote": "Book a demo Start free trial IT AI Colleagues Finance AI Colleagues HR AI Colleagues Forge Build your own AOP Agents in\u2026"
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": true,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://leena.ai/partners",
+   "quote": "Leena AI Partner Program Resell & Embed Agentic AI Solutions New Now a Gartner\u00ae Pioneer for AI Agents in HR, twice\u2026"
+  },
+  "rank": 19
+ },
+ {
   "id": "otter-ai",
   "name": "Otter",
   "owner": null,
@@ -2657,7 +2789,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 19
+  "rank": 20
  },
  {
   "id": "salesforce-com",
@@ -2802,7 +2934,7 @@
    "url": "https://www.salesforce.com/agentforce/",
    "quote": "About our partners AgentExchange (formerly AppExchange) Partner Agents Partner Apps Slack Solutions Implementation Partners Partner Program Pricing Back Pricing Find pricing options for each Salesforce product."
   },
-  "rank": 20
+  "rank": 21
  },
  {
   "id": "spellbook-legal",
@@ -2936,7 +3068,7 @@
    "url": "https://www.spellbook.legal",
    "quote": "Customers Company Back Company Careers News & Press Contact Us Join our community Become a Partner Academic Partnerships Featured Blog Watch Kate run through Comprehensive Reviews Login Login Book a demo Book a demo Start using Spellbook today Need to discuss your specific use case?"
   },
-  "rank": 21
+  "rank": 22
  },
  {
   "id": "synthflow-ai",
@@ -3076,7 +3208,7 @@
    "url": "https://synthflow.ai/partners",
    "quote": "Partner Program\u2026"
   },
-  "rank": 22
+  "rank": 23
  },
  {
   "id": "tipalti-com",
@@ -3211,7 +3343,7 @@
    "url": "https://tipalti.com",
    "quote": "\u2026Ratings & Reviews Tipalti Insiders Program For Partners Empower your clients with automation Become a Partner Partner Portal Learning Center Insights and tools to elevate your expertise Blog Resources & Guides Webinars & Events Payee FAQs Customer stories Create Music Group \u201cA primary benefit of joining Create is your\u2026"
   },
-  "rank": 23
+  "rank": 24
  },
  {
   "id": "sipeed-picoclaw",
@@ -3348,7 +3480,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 24
+  "rank": 25
  },
  {
   "id": "ibuilder-massing",
@@ -3488,7 +3620,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 25
+  "rank": 26
  },
  {
   "id": "apollo-io",
@@ -3625,7 +3757,7 @@
    "url": "https://www.apollo.io/partners",
    "quote": "Apollo.io Partner Program Grow Your Business With Sales Intelligence Products GTM Layers Data Unify data into one\u2026"
   },
-  "rank": 26
+  "rank": 27
  },
  {
   "id": "copy-ai",
@@ -3763,7 +3895,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 27
+  "rank": 28
  },
  {
   "id": "digits-com",
@@ -3900,7 +4032,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 28
+  "rank": 29
  },
  {
   "id": "gong-io",
@@ -4034,7 +4166,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 29
+  "rank": 30
  },
  {
   "id": "harvey-ai",
@@ -4172,7 +4304,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 30
+  "rank": 31
  },
  {
   "id": "hubspot-com",
@@ -4312,7 +4444,7 @@
    "url": "https://www.hubspot.com/products/artificial-intelligence",
    "quote": "Sustainability Community & Events UNBOUND Event Webinars HubSpot Community HubSpot User Groups Partners Solutions Partner Program Technology Partner Program Affiliate Partner Program Education Partner Program Startup Partner Program Education The Loop Marketing Playbook What Is Inbound Marketing?"
   },
-  "rank": 31
+  "rank": 32
  },
  {
   "id": "ironcladapp-com",
@@ -4454,7 +4586,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 32
+  "rank": 33
  },
  {
   "id": "usemotion-com",
@@ -4589,7 +4721,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 33
+  "rank": 34
  },
  {
   "id": "responsive-io",
@@ -4723,7 +4855,7 @@
    "url": "https://www.responsive.io/partners",
    "quote": "Partner Programs Responsive Platform Solutions Pricing Enterprise Resources Log in Contact sales Request\u2026"
   },
-  "rank": 34
+  "rank": 35
  },
  {
   "id": "vic-ai",
@@ -4858,7 +4990,7 @@
    "url": "https://www.vic.ai",
    "quote": "Read More Become a Partner News Vic.ai launches VicCard 2.0."
   },
-  "rank": 35
+  "rank": 36
  },
  {
   "id": "ziphq-com",
@@ -4992,7 +5124,7 @@
    "url": "https://ziphq.com/partners",
    "quote": "Become a referral partner Partner portal login Refer a client, earn 20% of their Year 1 ACV You make the introduction."
   },
-  "rank": 36
+  "rank": 37
  },
  {
   "id": "debpalash-voicestudio",
@@ -5007,7 +5139,7 @@
    "meeting-notes"
   ],
   "type": "Agent",
-  "stars": 124597,
+  "stars": 124598,
   "star_gain_7d": 3591,
   "momentum_basis": "estimated",
   "sources": [
@@ -5132,7 +5264,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 37
+  "rank": 38
  },
  {
   "id": "bilawalsidhu-gods-eye-view",
@@ -5270,7 +5402,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 38
+  "rank": 39
  },
  {
   "id": "n8n-io-nod",
@@ -5286,8 +5418,8 @@
    "invoices"
   ],
   "type": "Agent",
-  "stars": 7184,
-  "star_gain_7d": 1206,
+  "stars": 7187,
+  "star_gain_7d": 1209,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -5413,7 +5545,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 39
+  "rank": 40
  },
  {
   "id": "shy3130-tick-stock-panel",
@@ -5558,7 +5690,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 40
+  "rank": 41
  },
  {
   "id": "melgarafael-deskcommcrm",
@@ -5702,7 +5834,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 41
+  "rank": 42
  },
  {
   "id": "tnt-likely-panwatch",
@@ -5841,7 +5973,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 42
+  "rank": 43
  },
  {
   "id": "open-nvr-open-nvr",
@@ -5984,7 +6116,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 43
+  "rank": 44
  },
  {
   "id": "edmozley-freeitsm",
@@ -6123,7 +6255,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 44
+  "rank": 45
  },
  {
   "id": "lambdadevelopment-lambda-erp",
@@ -6263,7 +6395,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 45
+  "rank": 46
  },
  {
   "id": "fathom-video",
@@ -6399,7 +6531,7 @@
    "url": "https://fathom.video",
    "quote": "Built-In Solutions Resources Resource Hub Help Center Partner Program Launchpad TRY FATHOM TODAY Terms of Service Privacy Policy Security & Compliance Status Fathom\u2026"
   },
-  "rank": 46
+  "rank": 47
  },
  {
   "id": "levelpath-com",
@@ -6534,7 +6666,7 @@
    "url": "https://www.levelpath.com/partners",
    "quote": "Partner With Us Levelpath Meet Ranger: See what autonomous procurement looks like in practice \u2192 Platform Back Ranger Overview The Autonomous Procurement platform."
   },
-  "rank": 47
+  "rank": 48
  },
  {
   "id": "moveworks-com",
@@ -6669,7 +6801,7 @@
    "url": "https://www.moveworks.com",
    "quote": "\u2026Academy Developers Help docs Frequently asked questions Company Contact us About us Partners Become a partner Trust and security Customers Newsroom Careers \u00a9 2026 Moveworks, Inc."
   },
-  "rank": 48
+  "rank": 49
  },
  {
   "id": "outreach-io",
@@ -6807,7 +6939,7 @@
    "url": "https://www.outreach.io",
    "quote": "\u2026news See the latest updates \u200b Outreach Marketplace Browse Outreach Integrations Partners \u200b Become a Partner Marketplace, Referral and Services partners \u200b Partner Portal Log in to the Partner Portal Pricing Sign in Get a demo Get a demo Agentic AI Platform for Revenue Teams Stop buying software."
   },
-  "rank": 49
+  "rank": 50
  },
  {
   "id": "regie-ai",
@@ -6943,7 +7075,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 50
+  "rank": 51
  },
  {
   "id": "secureframe-com",
@@ -7083,7 +7215,7 @@
    "url": "https://secureframe.com",
    "quote": "\u2026Become a Partner\u2026"
   },
-  "rank": 51
+  "rank": 52
  },
  {
   "id": "surferseo-com",
@@ -7221,7 +7353,7 @@
    "url": "https://surferseo.com",
    "quote": "Plac Solny 14/3 50-062 Wroc\u00c5\u0082aw, Poland VAT ID: PL8971860264 English Fran\u00c3\u00a7ais Deutsch Office Address Affiliate Program AI Instructions Contact Platform Monitor AI Search Visibility Connect Surfer via MCP Improve\u2026"
   },
-  "rank": 52
+  "rank": 53
  },
  {
   "id": "vanta-com",
@@ -7359,7 +7491,7 @@
    "url": "https://www.vanta.com",
    "quote": "AWS Continuous compliance for teams building with AWS Partners Partner program overview Set yourself apart with Vanta."
   },
-  "rank": 53
+  "rank": 54
  },
  {
   "id": "zhulinsen-daily-stock-analysis",
@@ -7499,7 +7631,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 54
+  "rank": 55
  },
  {
   "id": "thu-maic-openmaic",
@@ -7514,8 +7646,8 @@
    "teaching"
   ],
   "type": "Agent",
-  "stars": 46244,
-  "star_gain_7d": 866,
+  "stars": 46245,
+  "star_gain_7d": 867,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -7635,7 +7767,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 55
+  "rank": 56
  },
  {
   "id": "alpha-dojo-dojoagents",
@@ -7773,7 +7905,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 56
+  "rank": 57
  },
  {
   "id": "krushnavardhanreddy-paperpilot",
@@ -7914,7 +8046,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 57
+  "rank": 58
  },
  {
   "id": "bruce848647703-atlas-multiasset-advisor",
@@ -7930,8 +8062,8 @@
    "markets"
   ],
   "type": "Agent",
-  "stars": 225,
-  "star_gain_7d": 67,
+  "stars": 226,
+  "star_gain_7d": 68,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -8052,7 +8184,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 58
+  "rank": 59
  },
  {
   "id": "lethe044-hermes-life-os",
@@ -8191,7 +8323,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 59
+  "rank": 60
  },
  {
   "id": "galz10-fo",
@@ -8325,7 +8457,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 60
+  "rank": 61
  },
  {
   "id": "autogenai-com",
@@ -8460,7 +8592,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 61
+  "rank": 62
  },
  {
   "id": "forethought-ai",
@@ -8594,7 +8726,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 62
+  "rank": 63
  },
  {
   "id": "fountain-com",
@@ -8729,7 +8861,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 63
+  "rank": 64
  },
  {
   "id": "read-ai",
@@ -8866,7 +8998,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 64
+  "rank": 65
  },
  {
   "id": "smith-ai",
@@ -9004,7 +9136,7 @@
    "url": "https://smith.ai",
    "quote": "\u2026Partner programs\u2026"
   },
-  "rank": 65
+  "rank": 66
  },
  {
   "id": "suki-ai",
@@ -9136,7 +9268,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 66
+  "rank": 67
  },
  {
   "id": "hugohe3-ppt-master",
@@ -9277,7 +9409,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 67
+  "rank": 68
  },
  {
   "id": "wangzan101-mika",
@@ -9292,8 +9424,8 @@
    "assistant"
   ],
   "type": "Agent",
-  "stars": 11029,
-  "star_gain_7d": 454,
+  "stars": 11031,
+  "star_gain_7d": 456,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -9415,7 +9547,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 68
+  "rank": 69
  },
  {
   "id": "alisharjeell-openbua",
@@ -9559,7 +9691,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 69
+  "rank": 70
  },
  {
   "id": "abridge-com",
@@ -9692,7 +9824,142 @@
    "url": null,
    "quote": null
   },
-  "rank": 70
+  "rank": 71
+ },
+ {
+  "id": "hirevue-com",
+  "name": "HireVue",
+  "owner": null,
+  "description": "AI hiring assistant for candidate screening, assessments and video interviews",
+  "url": "https://www.hirevue.com",
+  "repo_url": null,
+  "license": null,
+  "industry": "HR & recruiting",
+  "jobs": [
+   "screen-applicants",
+   "inbox-calendar"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "HireVue: AI hiring assistant for candidate screening, assessments and video interviews",
+    "url": "https://www.hirevue.com",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.hirevue.com",
+   "https://www.hirevue.com/pricing",
+   "https://www.hirevue.com/privacy",
+   "https://www.hirevue.com/customers",
+   "https://www.hirevue.com/case-studies"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "recruiting"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.hirevue.com/customers",
+    "quote": "\ufeff Case Studies Hirevue Candidates: Are you interviewing and need support?"
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://www.hirevue.com/pricing",
+    "quote": "Hirevue meets rigorous security standards such as SOC 2 Type 2, ISO/IEC 27001:2013 and is fully GDPR compliant."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 2,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 72
  },
  {
   "id": "paradox-ai",
@@ -9825,7 +10092,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 71
+  "rank": 73
  },
  {
   "id": "stampli-com",
@@ -9962,7 +10229,7 @@
    "url": "https://www.stampli.com",
    "quote": "\u2026Become a Partner\u2026"
   },
-  "rank": 72
+  "rank": 74
  },
  {
   "id": "superhuman-com",
@@ -10101,7 +10368,7 @@
    "url": "https://superhuman.com/partners",
    "quote": "Partner Program Superhuman Products Solutions AI Resources Pricing Love Contact sales Sign in Products Superhuman\u2026"
   },
-  "rank": 73
+  "rank": 75
  },
  {
   "id": "narcooo-inkos",
@@ -10235,7 +10502,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 74
+  "rank": 76
  },
  {
   "id": "sierra-ai",
@@ -10367,7 +10634,7 @@
    "url": "https://sierra.ai/partners",
    "quote": "Become a Partner Sierra works with the systems you already use Agents built on Sierra connect seamlessly to\u2026"
   },
-  "rank": 75
+  "rank": 77
  },
  {
   "id": "infernalazazel-ghost-job",
@@ -10499,7 +10766,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 76
+  "rank": 78
  },
  {
   "id": "6sense-com",
@@ -10629,7 +10896,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 77
+  "rank": 79
  },
  {
   "id": "ada-cx",
@@ -10757,7 +11024,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 78
+  "rank": 80
  },
  {
   "id": "drata-com",
@@ -10885,7 +11152,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 79
+  "rank": 81
  },
  {
   "id": "freshworks-com",
@@ -11014,7 +11281,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 80
+  "rank": 82
  },
  {
   "id": "loopio-com",
@@ -11143,6 +11410,6 @@
    "url": null,
    "quote": null
   },
-  "rank": 81
+  "rank": 83
  }
 ]
