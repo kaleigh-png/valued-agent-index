@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-08T18:43+00:00",
+ "run_at": "2026-12-08T18:54+00:00",
  "rejected": [
   {
    "key": "web:github.com",
@@ -92,6 +92,16 @@
    "text": "Show HN: Meta \u2013 Multi-repo workspaces and parallel Git worktree sets in Rust"
   },
   {
+   "key": "gh:finiteloop/truss",
+   "reason": "developer tooling (programming)",
+   "text": "Truss: A programming language optimized for agent-written software"
+  },
+  {
+   "key": "web:trost.co",
+   "reason": "never calls itself an agent, assistant or copilot",
+   "text": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data"
+  },
+  {
    "key": "web:fleetlayer.ai",
    "reason": "describes itself as a framework, not a worker",
    "text": "Show HN: Fleetlayer \u2013 Framework for running many AI agents on multiple machines"
@@ -145,11 +155,6 @@
    "key": "web:fleetlayer.ai",
    "reason": "describes itself as a framework, not a worker",
    "text": "Show HN: Fleetlayer \u2013 Framework for running many AI agents on multiple machines"
-  },
-  {
-   "key": "web:gitvolt.com",
-   "reason": "never calls itself an agent, assistant or copilot",
-   "text": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements"
   },
   {
    "key": "web:enterpilot.io",
@@ -320,11 +325,6 @@
    "key": "gh:vercel-labs/agent-desktop",
    "reason": "describes itself as a cli for ai agents, not a worker",
    "text": "agent-desktop Computer use CLI for AI agents accessibility accessibility-api ai-agents automation cli computer-use compu"
-  },
-  {
-   "key": "gh:earthtojake/text-to-cad",
-   "reason": "describes itself as a cad, not a worker",
-   "text": "text-to-cad Design physical products with AI agents ai-agents cad mechanical-engineering robotics step stl stp text-to-c"
   },
   {
    "key": "gh:lemomo-ai/lemo-opuscar",
@@ -908,7 +908,7 @@
   },
   {
    "key": "gh:oss-invisible/playwright_mcp",
-   "reason": "safety: anti-detect",
+   "reason": "safety: antidetect",
    "text": "playwright_mcp invisible playwright mcp: Playwright MCP server undetected by anti-bots and captchas: AI agent browses th"
   },
   {
@@ -1345,11 +1345,6 @@
    "key": "gh:andrewyng/openworker",
    "reason": "never calls itself an agent, assistant or copilot",
    "text": "openworker  "
-  },
-  {
-   "key": "gh:tangency-labs/solidcraft",
-   "reason": "describes itself as a cad, not a worker",
-   "text": "solidcraft SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation thr"
   },
   {
    "key": "gh:larksuite/cli",
@@ -2218,7 +2213,7 @@
   },
   {
    "key": "gh:erp-mafia/accounted",
-   "reason": "describes itself as a erp, not a worker",
+   "reason": "describes itself as a built for agents, not a worker",
    "text": "accounted The Open Source ERP Built for Agents accounting bookkeeping erp mcp open-source self-hosted"
   },
   {
@@ -2398,7 +2393,7 @@
   },
   {
    "key": "gh:keyvaluesoftwaresystems/agent-opfor",
-   "reason": "safety: jailbreak",
+   "reason": "describes itself as a red-teaming, not a worker",
    "text": "agent-opfor Open-source adversary emulation for AI agents and MCP servers.  adversary-emulation agentic-ai ai-agents ai-"
   },
   {
@@ -2540,11 +2535,6 @@
    "key": "gh:rust-off-rails/rustoffrails",
    "reason": "describes itself as a template, not a worker",
    "text": "rustoffrails The opinionated web stack for the AI era: Rails' conventions, without Rails. Markdown conventions, a tested"
-  },
-  {
-   "key": "gh:lambdadevelopment/lambda-erp",
-   "reason": "describes itself as a erp, not a worker",
-   "text": "lambda-erp Open-source AI-native ERP. Accounting, inventory, analytics \u2014 all through chat. "
   },
   {
    "key": "gh:experientiallabs/experiential",
@@ -2873,7 +2863,7 @@
   },
   {
    "key": "gh:w8123/enterpriseagentframework",
-   "reason": "describes itself as a erp, not a worker",
+   "reason": "describes itself as a framework, not a worker",
    "text": "EnterpriseAgentFramework ReachAI\u4f01\u4e1a\u7ea7\u667a\u80fd\u4f53\u5f00\u53d1\u5e73\u53f0\uff1a\u5feb\u901f\u3001\u5b89\u5168\u5b8c\u6210\u5df2\u6709\u4e1a\u52a1\u7cfb\u7edf\u667a\u80fd\u5316\u6539\u9020\uff0c\u8ba9 AI \u5728 OA\u3001ERP\u3001CRM \u7b49\u539f\u7cfb\u7edf\u4e2d\u67e5\u6570\u636e\u3001\u586b\u8868\u5355\u3001\u529e\u4e1a\u52a1\u3002ReachAI: Quickly and se"
   },
   {
@@ -3022,11 +3012,6 @@
    "text": "openyida Your own personal YiDA AI assistant! agent ai assistant low-code-platform skills yida"
   },
   {
-   "key": "gh:wodrake/erp-agent-open-source",
-   "reason": "describes itself as a erp, not a worker",
-   "text": "ERP-AGENT-open-source  "
-  },
-  {
    "key": "gh:jaylzhou/nano-ontology",
    "reason": "never calls itself an agent, assistant or copilot",
    "text": "nano-ontology  "
@@ -3043,7 +3028,7 @@
   },
   {
    "key": "gh:datadrivenconstruction/openconstructiondesign",
-   "reason": "describes itself as a cad, not a worker",
+   "reason": "developer tooling (cli)",
    "text": "OpenConstructionDesign Open-source CAD-BIM editor where you and your AI build the same model with the same 144 tools: de"
   },
   {
@@ -3283,7 +3268,7 @@
   },
   {
    "key": "gh:nothgm/save-garage",
-   "reason": "safety: jailbreak",
+   "reason": "never calls itself an agent, assistant or copilot",
    "text": "save-garage Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no j"
   },
   {
@@ -3668,8 +3653,8 @@
   },
   {
    "key": "web:the-decoder.com",
-   "reason": "safety: spam on its own page",
-   "text": ""
+   "reason": "names no job it does for someone",
+   "text": "   The Decoder Google Deepmind uses AI agents to run experiments on their own for upcoming Gemini models. Research chief"
   },
   {
    "key": "gh:nebusec/artexpot",
@@ -3677,29 +3662,9 @@
    "text": "     Honeypots that hack the hacking agent back"
   },
   {
-   "key": "web:6sense.com",
-   "reason": "homepage could not be read",
-   "text": ""
-  },
-  {
-   "key": "web:ada.cx",
-   "reason": "homepage could not be read",
-   "text": ""
-  },
-  {
-   "key": "web:apollo.io",
-   "reason": "safety: spam on its own page",
-   "text": ""
-  },
-  {
    "key": "web:carry.md",
    "reason": "names no job it does for someone",
    "text": "   Carry Automatically back up ChatGPT, Claude, Gemini and Grok conversations as Markdown in a folder you own. Search sa"
-  },
-  {
-   "key": "web:drata.com",
-   "reason": "homepage could not be read",
-   "text": ""
   },
   {
    "key": "web:erase.com",
@@ -3707,13 +3672,13 @@
    "text": "     Why AI Overviews can surface your personal information, and how to stop it by Erase.com"
   },
   {
-   "key": "web:freshworks.com",
-   "reason": "homepage could not be read",
+   "key": "web:goodcall.com",
+   "reason": "safety: spam on its own page",
    "text": ""
   },
   {
-   "key": "web:goodcall.com",
-   "reason": "safety: spam on its own page",
+   "key": "web:harvardmagazine.com",
+   "reason": "safety: cheat on its own page",
    "text": ""
   },
   {
@@ -3727,29 +3692,9 @@
    "text": ""
   },
   {
-   "key": "web:loopio.com",
-   "reason": "homepage could not be read",
-   "text": ""
-  },
-  {
-   "key": "web:regie.ai",
-   "reason": "safety: spam on its own page",
-   "text": ""
-  },
-  {
    "key": "web:roblox.com",
    "reason": "names no job it does for someone",
    "text": "   Roblox Roblox is the ultimate virtual universe that lets you create, share experiences with friends, and be anything "
-  },
-  {
-   "key": "web:smith.ai",
-   "reason": "safety: spam on its own page",
-   "text": ""
-  },
-  {
-   "key": "web:stampli.com",
-   "reason": "its own homepage describes itself as a erp, not a worker",
-   "text": "Connect Procurement, Accounts Payable, Vendor Management, Expenses, and Payments in one ERP-integrated Procure-to-Pay pl"
   },
   {
    "key": "web:therightsmonster.org",
@@ -3768,8 +3713,13 @@
   },
   {
    "key": "gh:odysseus-dev/odysseus",
+   "reason": "safety: spam on its own page",
+   "text": ""
+  },
+  {
+   "key": "gh:tangency-labs/solidcraft",
    "reason": "names no job it does for someone",
-   "text": "odysseus Self-hosted AI workspace.   Odysseus Odysseus \u2014 a self-hosted AI workspace: chat, agents, tools, model serving,"
+   "text": "solidcraft SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation thr"
   },
   {
    "key": "gh:mempalace/mempalace",
@@ -3795,6 +3745,11 @@
    "key": "gh:copilotkit/openbot",
    "reason": "names no job it does for someone",
    "text": "OpenBot The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into ever"
+  },
+  {
+   "key": "gh:earthtojake/text-to-cad",
+   "reason": "developer tooling (codex)",
+   "text": ""
   },
   {
    "key": "gh:czzzzzzj/mdldm-maitian",
@@ -3853,8 +3808,8 @@
   },
   {
    "key": "gh:bigbodycobain/shadowbroker",
-   "reason": "safety: malware on its own page",
-   "text": ""
+   "reason": "names no job it does for someone",
+   "text": "Shadowbroker Open-source intelligence for the global theater. Track everything from the corporate/private jets of the we"
   },
   {
    "key": "gh:helixdb/helix-foundry",
@@ -4012,8 +3967,13 @@
    "text": "Agent Agent! now supports macOS 14.6 or later, Apple Silicon and Intel, latest release. The Best AI agent for Mac: drive"
   },
   {
+   "key": "gh:wodrake/erp-agent-open-source",
+   "reason": "names no job it does for someone",
+   "text": "ERP-AGENT-open-source    "
+  },
+  {
    "key": "gh:sunmughan/meta-automation",
-   "reason": "safety: stealth on its own page",
+   "reason": "safety: cheat on its own page",
    "text": ""
   },
   {
