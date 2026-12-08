@@ -332,10 +332,10 @@ NEFARIOUS_RX = re.compile(
     r"mass (dm|messag\w+)|auto-?(like|follow|comment)r?s?|cheat(s|ing)?|aimbot|crack(ed|ing)?)\b", re.I)
 DEFENSIVE = re.compile(r"\b(prevent\w*|detect\w*|avoid\w*|stop\w*|block\w*|protect\w*|anti|against|fight\w*|reduc\w*|"
                        r"flag\w*|catch\w*|filter\w*|combat\w*|identif\w*|screen\w*|no|zero|without|free (of|from)|"
-                       r"fraud|secur\w*|compliant|compliance|risk\w*|monitor\w*|report\w*|mark\w* as|land\w* in|out of|not|never)\b[^.|\n]{0,50}$", re.I)
+                       r"fraud|secur\w*|compliant|compliance|risk\w*|monitor\w*|report\w*|mark\w* as|land\w* in|out of|not|never|or|whether|if)\b[^.|\n]{0,50}$", re.I)
 
 
-DEFENSIVE_AFTER = re.compile(r"^[^.|\n]{0,24}\b(detect\w*|prevent\w*|protect\w*|filter\w*|monitor\w*|screen\w*|check\w*|free|complaints?|rate|score|folder|trap)\b", re.I)
+DEFENSIVE_AFTER = re.compile(r"^[^.|\n]{0,24}\b(detect\w*|prevent\w*|protect\w*|filter\w*|monitor\w*|screen\w*|check\w*|free|complaints?|rate|score|folder|trap|triage\w*|mitigat\w*|fraud|and fraud|\+ fraud|response|alerts?|calls?)\b", re.I)
 
 
 def nefarious_hit(text):

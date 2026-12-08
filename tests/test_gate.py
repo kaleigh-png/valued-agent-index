@@ -25,6 +25,7 @@ AGENTS = [  # must be accepted, and each names a job
     "AI assistant that drafts cold emails that stay out of spam and books meetings",
     "AI hiring assistant with cheating detection for video interviews",
     "AI procurement assistant for purchase orders, with ERP integrations",
+    "AI receptionist that tells a new customer from something urgent, or spam",
 ]
 DEV_TOOLS = [  # agents, but for developers: left out
     "Open-source coding agent for your terminal",
