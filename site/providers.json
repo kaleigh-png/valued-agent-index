@@ -6,7 +6,6 @@
       "managed",
       "host"
     ],
-    "operator": true,
     "description": "Runs verified AI agents for you inside your own workspace, with a named person behind each one.",
     "icp": "Government contractors, local agencies and nonprofits, staffing and recruiting teams, MSPs, and small professional-services firms.",
     "url": "https://brine.ai",
@@ -65,6 +64,7 @@
         "name": "Marketing manager",
         "who": "Small firms and founders"
       }
-    ]
+    ],
+    "disclosure": "The person who runs this site co-founded Brine. Brine is listed like any other provider: no rank, no routing preference, no say in who else is listed, and the same published rate."
   }
 ]

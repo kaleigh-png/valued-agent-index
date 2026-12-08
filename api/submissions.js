@@ -9,7 +9,7 @@ export async function GET(request) {
   try {
     const store = db();
     const out = {};
-    for (const kind of ['claim', 'manage', 'pulse']) {
+    for (const kind of ['claim', 'manage', 'quote', 'pulse']) {
       out[kind] = (await store.lrange(`submissions:${kind}`, 0, -1)).map(parse);
     }
     out.stories_pending = Object.values((await store.hgetall(PENDING)) || {}).map(parse).filter(Boolean)

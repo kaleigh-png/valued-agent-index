@@ -20,7 +20,8 @@ Nothing is built. Small functions in `api/` handle everything people send in.
 project; a copy is in the untracked `.env.local`). It shows pending stories (approve,
 reject, add an editor's note), published stories (post a reply, unpublish), error reports
 and replies (publish a correction and close), jobs people named, help requests with the
-providers they chose, claims, Pulse subscribers, and the reject log.
+providers they chose, quote requests, claims, Pulse subscribers, partner programs found,
+and the reject log.
 
 Rules for the editor:
 - Approve a story only after confirming the sender's email. Every story shows who wrote it.
@@ -54,6 +55,16 @@ listed agents they run) and `agents_run` (`{name, who, url}` for agents not on t
 provider page has the same sections and nothing else: who they are, jobs they take on, agents
 they run, and approved stories that name them as the provider. Edit the file by hand after
 confirming a claim; it is never scraped.
+
+## Agreements (how the site makes money)
+`data/agreements.json`: `standard_rate` (one line, shown on the deals page when set) and
+`agreements`, one per agent:
+`{"agent": "<agent id>", "vendor": "Maker", "kind": "referral" | "reseller", "rate": "20% of first-year spend", "since": "2026-12-08", "buy_url": "https://... (tracked link, referral)", "terms_url": "https://..."}`.
+A referral entry with `buy_url` puts "Buy through this site" on the agent page; a `reseller`
+entry puts "Request a quote" there. Both show the rate and the maker's direct link. The
+workflow copies the file to `site/` on every run; to publish a new agreement right away,
+copy it yourself and push. `/admin` → "Partner programs found" lists makers whose public
+pages mention a partner, affiliate or reseller program and whether an agreement exists.
 
 ## The job map
 `data/jobs.json`: functions, industries (tags) and jobs, each with a regex that tags agents

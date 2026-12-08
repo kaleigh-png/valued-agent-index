@@ -332,7 +332,7 @@ def merge(mentions):
 
 # ----------------------------------------------------------- evidence fetch
 SITE_PATHS = ["", "/pricing", "/security", "/trust", "/privacy", "/docs",
-              "/customers", "/case-studies", "/changelog"]
+              "/customers", "/case-studies", "/changelog", "/partners", "/affiliates"]
 
 
 def strip_html(html):
@@ -729,6 +729,9 @@ def main():
             "why": ag.get("_why"),
             "checks": checks, "score": sum(1 for c in checks.values() if c["answer"]),
             "get_it": get_it(pages, checks, repo),
+            # Not scored, not shown to buyers: a public partner, affiliate, referral or
+            # reseller program, for the editor's list of makers to approach.
+            "partner_program": find(pages, r"(partner|affiliate|referral|reseller|resale|channel)\s+program|become an? (partner|reseller|affiliate)|partner with us|refer (a|your) (friend|team|colleague|client)", negation_guard=False) or no(),
         })
 
     # Editor's blocklist: data/blocklist.json, [{"id": "...", "reason": "..."}].

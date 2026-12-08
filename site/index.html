@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Valued Agent Reseller: AI agents by the job they do</title>
-<meta name="description" content="Find an AI agent by the job you want done, read what it did for people like you, and get help running it. Operated by Brine AI, which is listed like any other provider.">
+<meta name="description" content="Find an AI agent by the job you want done, read what it did for people like you, and buy it or get help running it. Every agent that passes the gate is listed; the site earns only when you buy through it, at a rate shown on the button.">
 <link rel="canonical" href="https://valuedagentreseller.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Valued Agent Reseller">
@@ -176,6 +176,11 @@ form.jobbox{display:flex;flex-direction:row;gap:8px;max-width:620px;margin:30px 
 .ahead p{font-size:19px;color:var(--muted);max-width:52ch;margin:14px 0 0;line-height:1.45}
 .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px;align-items:center}
 .acts a.txt{font-size:15px;margin-left:6px}
+.earn{flex-basis:100%;font-size:13.5px;color:var(--muted);margin-top:-2px}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:22px}
+.ways>div{background:var(--soft);border-radius:14px;padding:18px 16px}
+.ways b{display:block;font-size:16px;margin-bottom:6px}
+.ways p{margin:0;font-size:14.5px;color:var(--muted)}
 .big{text-align:right}
 .big b{display:block;font-size:84px;font-weight:600;letter-spacing:-.05em;line-height:.9;font-variant-numeric:tabular-nums}
 .big span{font-size:14px;color:var(--muted)}
@@ -346,7 +351,7 @@ footer .wrap{padding-block:22px;display:flex;justify-content:space-between;gap:1
 
 <footer><div class="wrap">
   <span id="footStamp" class="tnum"></span>
-  <span>Operated by <a href="https://brine.ai" target="_blank" rel="noopener">Brine AI</a> · <a href="#method">How it works</a></span>
+  <span>Independently run · <a href="#deals">How we make money</a> · <a href="#method">How it works</a></span>
 </div></footer>
 
 <script>
@@ -616,7 +621,7 @@ function viewProvider(slug){
   const jobs = (p.jobs||[]).map(jobLink).join('');
   $('#app').innerHTML = `<a class="back" href="#claim">‹ For providers</a>
     <section class="phero">
-      <div class="eyebrow">${(p.kinds||[]).map(k => esc(KIND[k]||k)).join(' · ')}${p.operator ? ' · Operates this site' : ''}</div>
+      <div class="eyebrow">${(p.kinds||[]).map(k => esc(KIND[k]||k)).join(' · ')}</div>
       <h1>${esc(p.name)}</h1>
       ${p.description ? `<p>${esc(p.description)}</p>` : ''}
       <dl class="pfacts">
@@ -636,7 +641,7 @@ function viewProvider(slug){
     <section class="sec-block"><h2>Stories about their work</h2>
       ${stories.length ? `<div class="stories" style="margin-top:18px">${stories.map(storyCard).join('')}</div>` : `<p class="muted">None yet. Customers write them. <a href="#share">Share one ›</a></p>`}
     </section>
-    ${p.operator ? `<p class="muted small" style="margin-top:40px">${esc(p.name)} operates this site and is listed like any other provider. It gets no rank, no routing preference and no say in who else is listed. <a href="#method">How it works ›</a></p>` : ''}
+    ${p.disclosure ? `<p class="muted small" style="margin-top:40px">${esc(p.disclosure)} <a href="#method">How it works ›</a></p>` : ''}
     <section class="pcta"><h2>Talk to ${esc(p.name)}</h2><div class="acts" style="justify-content:center">${mail}${site}</div></section>`;
   $('#pmg').onclick = () => { S.pickProvider = p.slug; S.pick = null; S.pickJob = null; };
   window.scrollTo(0,0);
@@ -707,6 +712,8 @@ function bindReport(agentId, storyId, kind, opener){
     } catch { msg.textContent = "That didn't send. Try again."; }
   };
 }
+const dealFor = id => (S.agr && S.agr.agreements || []).find(d => d.agent === id);
+const KINDN = { referral: 'Referral', reseller: 'Resale' };
 function viewAgent(id){
   const a = S.agents.find(x => x.id === id);
   if (!a) { $('#app').innerHTML = `<a class="back" href="#list">‹ This week</a><div class="empty"><h3>This agent isn't on this week's list</h3></div>`; return; }
@@ -716,6 +723,7 @@ function viewAgent(id){
   const yesno = b => b ? '<span class="yes">Yes</span>' : '<span class="no">No</span>';
   const proof = v => `<div class="proof">“${esc(v.quote)}”<cite><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(host(v.url))}${esc(new URL(v.url).pathname.slice(0,48))}</a></cite></div>`;
   const runners = provs(a.id,'managed');
+  const deal = dealFor(a.id);
   $('#app').innerHTML = `
     <a class="back" href="#list">‹ This week</a>
     <section class="ahead">
@@ -725,11 +733,14 @@ function viewAgent(id){
         <p>${esc(a.description)}</p>
         ${(a.jobs||[]).length ? `<div class="jobtags">${a.jobs.map(jobLink).join('')}</div>` : ''}
         <div class="acts">
-          <a class="btn" href="#manage" id="mg">Get help with this agent</a>
-          ${g.open_source && a.repo_url ? `<a class="btn sec" href="${esc(a.repo_url)}" target="_blank" rel="noopener">Run it yourself ›</a>` : a.url ? `<a class="btn sec" href="${esc(a.url)}" target="_blank" rel="noopener">Get it from the maker ›</a>` : ''}
+          ${deal && deal.buy_url ? `<a class="btn" href="${esc(deal.buy_url)}" target="_blank" rel="noopener">Buy through this site ›</a>` : ''}
+          ${deal && (deal.kind||'').includes('reseller') ? `<a class="btn${deal.buy_url ? ' sec' : ''}" href="#quote" id="qb">Request a quote</a>` : ''}
+          <a class="btn${deal ? ' sec' : ''}" href="#manage" id="mg">Get help with this agent</a>
+          ${g.open_source && a.repo_url ? `<a class="btn sec" href="${esc(a.repo_url)}" target="_blank" rel="noopener">Run it yourself ›</a>` : a.url ? `<a class="btn sec" href="${esc(a.url)}" target="_blank" rel="noopener">${deal ? 'Buy direct from the maker ›' : 'Get it from the maker ›'}</a>` : ''}
           <button class="linkbtn" type="button" id="cmpb" style="font-size:15px">${inCmp ? '✓ Comparing' : 'Compare'}</button>
           ${a.url && a.url !== a.repo_url ? `<a class="txt" href="${esc(a.url)}" target="_blank" rel="noopener">Website ›</a>` : ''}
           ${a.repo_url && !(g.open_source && a.repo_url) ? `<a class="txt" href="${esc(a.repo_url)}" target="_blank" rel="noopener">Code ›</a>` : ''}
+          ${deal ? `<div class="earn">We earn ${esc(deal.rate || 'a published rate')} when you buy through this site. The maker's own price is never hidden. <a href="#deals">How we make money ›</a></div>` : ''}
         </div>
       </div>
       <div class="big"><b>${a.score}</b><span>of 12 checks passed</span><div class="ubig" id="ubig">${userBig(a.id)}</div></div>
@@ -750,6 +761,7 @@ function viewAgent(id){
     <section class="sec-block" id="getit"><h2>How to get it <span class="tag-ns">Not scored</span></h2>
       <div class="callout"><div><h3>Have someone run it</h3><p>${runners.length ? `Listed providers who run it: ${runners.map(plink).join(', ')}.` : (g.listed_managers||[]).length ? esc(g.listed_managers.join(', ')) : 'A provider sets it up and keeps it running. Your request goes to the providers you pick.'}</p></div><a class="btn" href="#manage" id="mg2">Pick a provider</a></div>
       <div class="rows">
+        <div class="r"><div><div class="k">Buy through this site</div><div class="h">${deal ? `${esc(KINDN[deal.kind] || deal.kind)} agreement with ${esc(deal.vendor || a.name)} since ${esc(deal.since || '')}. We earn ${esc(deal.rate || 'a published rate')}. ${deal.terms_url ? `<a href="${esc(deal.terms_url)}" target="_blank" rel="noopener">Terms ›</a>` : ''} <a href="#deals">All agreements ›</a>` : 'No agreement with this maker. Buy direct; we earn nothing.'}</div></div>${yesno(!!deal)}</div>
         <div class="r"><div><div class="k">Do it yourself</div><div class="h">${g.open_source ? `Open source${a.license ? ` (${esc(a.license)})` : ''}${g.self_host ? ' · runs in your environment' : ''}. ${a.repo_url ? `<a href="${esc(a.repo_url)}" target="_blank" rel="noopener">Get the code ›</a>` : ''}` : 'Not open source. Use the maker\'s own version.'}</div></div>${yesno(g.open_source)}</div>
         <div class="r"><div><div class="k">Hosted on</div><div class="h">${[g.hosted_by_maker.answer ? "The maker's cloud" : null, ...g.marketplaces.map(esc), ...provs(a.id,'host').map(plink)].filter(Boolean).join(' · ') || 'No hosted version found.'}</div></div>${yesno(g.hosted_by_maker.answer || g.marketplaces.length || provs(a.id,'host').length)}</div>
         <div class="r"><div><div class="k">Bring it to your platform</div><div class="h">${[g.open_source ? 'Open source' : null, g.self_host ? 'Self-host' : null, ...g.bring_your_own].filter(Boolean).map(esc).join(' · ') || 'No integration paths found.'}</div></div></div>
@@ -767,7 +779,7 @@ function viewAgent(id){
       ${reportForm(a.id, '', 'error')}
     </section>`;
   const pickMe = () => { S.pick = a.id; S.pickProvider = null; S.pickJob = null; };
-  $('#mg').onclick = pickMe; $('#mg2').onclick = pickMe; $('#sharea').onclick = pickMe;
+  $('#mg').onclick = pickMe; $('#mg2').onclick = pickMe; $('#sharea').onclick = pickMe; if ($('#qb')) $('#qb').onclick = pickMe;
   $('#cmpb').onclick = () => { toggleCmp(a.id); $('#cmpb').textContent = S.cmp.includes(a.id) ? '✓ Comparing' : 'Compare'; };
   bindReviews(a);
   bindReport(a.id, '', 'error', '#rp-open');
@@ -825,6 +837,36 @@ function viewStory(id){
 }
 
 /* ---------- method + forms ---------- */
+function viewDeals(){
+  const A = S.agr || { standard_rate: '', agreements: [] };
+  const rows = A.agreements.map(d => { const a = S.agents.find(x => x.id === d.agent); return `<tr><td>${a ? `<a href="#agent-${esc(a.id)}">${esc(a.name)}</a>` : esc(d.vendor || d.agent)}</td><td>${esc(d.vendor || '')}</td><td>${esc(KINDN[d.kind] || d.kind || '')}</td><td>${esc(d.rate || '')}</td><td>${esc(d.since || '')}</td><td>${d.terms_url ? `<a href="${esc(d.terms_url)}" target="_blank" rel="noopener">Terms ›</a>` : ''}</td></tr>`; }).join('');
+  $('#app').innerHTML = `<div class="page">
+    <div class="eyebrow">Agreements v${esc(A.version || '1')}</div>
+    <h1 style="margin-top:12px">How we make money</h1>
+    <p class="muted" style="font-size:19px;margin-top:16px">Every agent that passes the gate is listed, whether or not its maker pays us. We earn one way: when you buy through a button on this site, from a maker we hold an agreement with. The rate is on the button, and the maker's own link is always next to ours.</p>
+    <h2>Two ways to buy</h2>
+    <div class="ways">
+      <div><b>Referral</b><p>You buy from the maker at the maker's price. The maker pays us a share. Nothing changes for you.</p></div>
+      <div><b>Resale</b><p>We are the vendor of record: one quote, one invoice, one contract, for teams that can't onboard a new vendor for every tool. <a href="#quote">Request a quote ›</a></p></div>
+    </div>
+    ${A.standard_rate ? `<h2>The rate</h2><p>Every maker and provider pays the same rate: ${esc(A.standard_rate)}. Nobody pays more to be seen, because paying more buys nothing.</p>` : ''}
+    <h2>Agreements</h2>
+    ${rows ? `<table class="rejtable"><tr><th>Agent</th><th>Maker</th><th>Kind</th><th>We earn</th><th>Since</th><th></th></tr>${rows}</table>` : '<p class="muted">None yet. Every link on the site today goes to the maker, and we earn nothing.</p>'}
+    <h2>What the money never buys</h2>
+    <ul><li>A place on the list. The gate is the same for everyone and the reject log is public.</li><li>A higher rank. Order is checks passed, then mentions, then stars gained.</li><li>A hidden price. The direct link is on every page.</li><li>A help request. Those go to the providers you tick, and only to them.</li></ul>
+    <p class="muted small">Who runs the site, and its interest in one listed provider, is on <a href="#method">How it works</a>.</p>
+  </div>`;
+}
+function viewQuote(){
+  formShell('Buy through this site', 'Request a quote', 'For teams that need one vendor of record: one quote, one invoice, one contract. We earn the published rate, and the maker\'s own price is never hidden.',
+    `<label for="qagent">Agent<select id="qagent"><option value="general" ${S.pick ? '' : 'selected'}>Not sure yet</option>${agentOptions(S.pick)}</select></label>
+     <div class="two"><label for="qco">Company<input id="qco" required autocomplete="organization"></label><label for="qem">Work email<input id="qem" type="email" required autocomplete="email"></label></div>
+     <div class="two"><label for="qvol">Seats or volume<input id="qvol" maxlength="200" placeholder="12 users, or 2,000 runs a month"></label><label for="qwhen">When<select id="qwhen"><option>This month</option><option>This quarter</option><option>Exploring</option></select></label></div>
+     <label for="qneeds">What procurement needs<textarea id="qneeds" rows="3" maxlength="1000" placeholder="Vendor registration, a contract vehicle, a security questionnaire, net-30 terms."></textarea></label>
+     <label for="qnotes">Anything else<textarea id="qnotes" rows="2" maxlength="1000"></textarea></label>
+     <button class="btn" type="submit">Request a quote</button>`,
+    'What happens next', ['We reply within two business days with a quote, or with the maker\'s direct link if we can\'t resell this one.', 'The request goes to us and no one else.', 'What we earn is on the agent page and on <a href="#deals">How we make money</a>.'], 'quote', "Sent. We'll reply within two business days.");
+}
 function viewMethod(){
   const groups = [...new Set(S.run.checks.map(c => c.group))];
   const rej = S.rejects && S.rejects.rejected ? S.rejects.rejected : null;
@@ -834,7 +876,7 @@ function viewMethod(){
     <h1 style="margin-top:12px">How it works</h1>
     <p class="muted" style="font-size:19px;margin-top:16px">You start from a job. The site shows the agents that say they do it, what they pass, and what happened when someone ran one.</p>
     <h2>Who runs this</h2>
-    <p>Brine AI operates the site and pays for it. Brine is listed as a provider like any other: it gets no rank, no routing preference, and no say in who else is listed. No one pays for placement. Help requests go to the providers you pick, and only to them.</p>
+    <p>The site is independently owned and run. The person who runs it co-founded Brine, a listed provider. Brine is listed like any other provider: no rank, no routing preference, no say in who else is listed, and the same published rate as everyone else. No one pays for placement. Help requests go to the providers you pick, and only to them. The site earns money one way, when you buy through it: <a href="#deals">how we make money</a>.</p>
     <h2>Who gets listed</h2>
     <p>An agent here is software that does a job for someone, at work or in their life. Developer tools, lists, frameworks, courses, benchmarks and news articles don't count. It joins when its code or its homepage is mentioned ${(S.run.min_sources_applied || S.run.min_sources_requested) === 1 ? 'on GitHub, Hacker News, Reddit or Product Hunt' : `on at least ${S.run.min_sources_applied || S.run.min_sources_requested} of GitHub, Hacker News, Reddit and Product Hunt`} in the last ${S.run.window_days} days, or when a maker lists it and it passes the same gate. The gate is a fixed set of rules, checked against a fixed set of test cases before every run, and the run stops if one flips. Agents built to deceive, evade or abuse are never listed.</p>
     <h2>The jobs</h2>
@@ -855,7 +897,7 @@ function viewMethod(){
     <p>Every candidate the gate rejected on the last run, with the reason. ${rej ? `${rej.length.toLocaleString()} on ${esc(String(S.rejects.run_at).slice(0,10))}.` : ''}</p>
     ${rej ? `<details class="plain"><summary>Show the reject log</summary><table class="rejtable">${rej.slice(0,400).map(r => `<tr><td>${esc(r.key)}</td><td>${esc(r.reason)}</td></tr>`).join('')}</table>${rej.length > 400 ? `<p class="muted small">First 400 of ${rej.length}. The full log is in <a href="/rejects.json">rejects.json</a>.</p>` : ''}</details>` : '<p class="muted">The log appears after the next run.</p>'}
     <h2>The rules</h2>
-    <ul><li>No one pays for rank. Providers, hosts and makers never change a score.</li><li>User reviews and stories are shown next to the score and never change it.</li><li>Makers can add evidence, not edit answers or scores.</li><li>Method changes get a new version number and date.</li><li>The scraper reads public pages only, through each source's own API where there is one, and respects robots.txt. It stores agent and company data, not people's names or handles.</li><li>The job box keeps your email only if you ask to be told when an agent exists, and uses it for nothing else.</li></ul>
+    <ul><li>No one pays for rank. Providers, hosts and makers never change a score.</li><li>Every agent that passes the gate is listed, whether or not its maker has an agreement with us. The site earns only when you buy through it, at a rate shown on the button, and the maker's own link is always beside ours.</li><li>User reviews and stories are shown next to the score and never change it.</li><li>Makers can add evidence, not edit answers or scores.</li><li>Method changes get a new version number and date.</li><li>The scraper reads public pages only, through each source's own API where there is one, and respects robots.txt. It stores agent and company data, not people's names or handles.</li><li>The job box keeps your email only if you ask to be told when an agent exists, and uses it for nothing else.</li></ul>
     <h2>Known limits</h2>
     <p>Checks match text, so unusual wording can read as No, and an aside can occasionally read as Yes. Job tags come from an agent's own description, so an agent can do more than it says. Makers can fix both by claiming their listing.</p>
     <h2>Disputes</h2>
@@ -894,13 +936,13 @@ function viewManage(){
   const list = (S.providers||[]).filter(p => (p.kinds||[]).some(k => k === 'managed' || k === 'host'));
   const pv = S.pickProvider;
   const jobName = S.pickJob ? (jobById(S.pickJob)||{}).name : '';
-  formShell('Help with an agent', 'Get help', 'Your request goes to the providers you tick, and only to them. Brine operates this site and is listed like any other provider.',
+  formShell('Help with an agent', 'Get help', 'Your request goes to the providers you tick, and only to them.',
     `<label for="magent">Agent<select id="magent"><option value="general" ${S.pick ? '' : 'selected'}>Not sure yet</option>${agentOptions(S.pick)}</select></label>
      <label for="mjob">The job you want done<textarea id="mjob" rows="3" required placeholder="Chase overdue invoices and post the replies to our accounting system">${esc(jobName)}</textarea></label>
      <div class="two"><label for="mco">Company<input id="mco" required autocomplete="organization"></label><label for="mem">Work email<input id="mem" type="email" required autocomplete="email"></label></div>
      <fieldset style="border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px"><legend style="font-size:14px;font-weight:500;margin-bottom:4px">Send it to</legend>
        <label class="check"><input type="checkbox" name="prov" value="any" ${pv ? '' : 'checked'}>Every listed provider</label>
-       ${list.map(p => `<label class="check"><input type="checkbox" name="prov" value="${esc(p.slug)}" ${pv === p.slug ? 'checked' : ''}>${esc(p.name)}${p.operator ? ' <span class="hint">(operates this site)</span>' : ''}</label>`).join('')}
+       ${list.map(p => `<label class="check"><input type="checkbox" name="prov" value="${esc(p.slug)}" ${pv === p.slug ? 'checked' : ''}>${esc(p.name)}${p.disclosure ? ' <span class="hint">(co-founded by the person who runs this site)</span>' : ''}</label>`).join('')}
      </fieldset>
      <input type="hidden" id="providers" value="">
      <button class="btn" type="submit">Send request</button>`,
@@ -1045,6 +1087,8 @@ function route(){
   else if (h === 'share') viewShare();
   else if (h === 'compare') viewCompare();
   else if (h === 'method') viewMethod();
+  else if (h === 'deals') viewDeals();
+  else if (h === 'quote') viewQuote();
   else if (h === 'claim') viewClaim();
   else if (h === 'manage') viewManage();
   else if (h === 'pulse') viewPulse();
@@ -1052,9 +1096,9 @@ function route(){
   renderTray();
   if (!h.startsWith('agent-') && !h.startsWith('provider-') && !h.startsWith('job-') && !h.startsWith('story-')) window.scrollTo(0,0);
 }
-Promise.all(['agents.json','run.json','history.json','jobs.json'].map(f => fetch(f).then(r => r.json())).concat([fetch('providers.json').then(r => r.ok ? r.json() : []).catch(() => [])]))
-  .then(([agents, run, hist, jobs, providers]) => {
-    S.agents = agents; S.run = run; S.hist = hist; S.jobs = jobs; S.providers = Array.isArray(providers) ? providers : [];
+Promise.all(['agents.json','run.json','history.json','jobs.json'].map(f => fetch(f).then(r => r.json())).concat([fetch('providers.json').then(r => r.ok ? r.json() : []).catch(() => []), fetch('agreements.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))]))
+  .then(([agents, run, hist, jobs, providers, agr]) => {
+    S.agents = agents; S.run = run; S.hist = hist; S.jobs = jobs; S.providers = Array.isArray(providers) ? providers : []; S.agr = agr && Array.isArray(agr.agreements) ? agr : { standard_rate: '', agreements: [] };
     S.cmp = (store.get('vaq-cmp') || []).filter(id => agents.some(a => a.id === id)).slice(0,3);
     $('#footStamp').textContent = `List published ${nice(hist.latest)}`;
     $('#trayClear').onclick = () => { S.cmp = []; store.set('vaq-cmp', []); renderTray(); };

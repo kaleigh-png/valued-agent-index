@@ -34,7 +34,7 @@ th{color:var(--muted);font-weight:500}
 </head>
 <body><div class="wrap">
 <h1>Editor</h1>
-<div class="nav"><a href="#pending">Pending stories</a><a href="#reports">Reports</a><a href="#jobs">Jobs named</a><a href="#help">Help requests</a><a href="#claims">Claims</a><a href="#next">Next publish</a><a href="#why">This week's list</a><a href="#rej">Rejected</a></div>
+<div class="nav"><a href="#pending">Pending stories</a><a href="#reports">Reports</a><a href="#jobs">Jobs named</a><a href="#help">Help requests</a><a href="#quotes">Quotes</a><a href="#claims">Claims</a><a href="#partners">Partner programs</a><a href="#next">Next publish</a><a href="#why">This week's list</a><a href="#rej">Rejected</a></div>
 <form class="key" id="f"><input class="k" id="k" type="password" placeholder="Admin key" autocomplete="off"><button type="submit">Load</button></form>
 <p class="msg" id="m"></p>
 <div id="out"></div>
@@ -42,6 +42,17 @@ th{color:var(--muted);font-weight:500}
 <div id="diff" class="msg">Loading…</div>
 <h2 id="why">This week's list: why each agent is in</h2>
 <div id="list" class="msg">Loading…</div>
+<h2 id="partners">Partner programs found: makers to approach</h2>
+<div id="partnersBox" class="msg">Loading…</div>
+<script>
+(async () => {
+  const [ag, agr] = await Promise.all([fetch('/agents.json').then(r => r.json()).catch(() => []), fetch('/agreements.json').then(r => r.json()).catch(() => ({agreements: []}))]);
+  const have = new Set((agr.agreements||[]).map(d => d.agent));
+  const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const rows = ag.filter(a => a.partner_program && a.partner_program.answer).map(a => `<tr><td><a href="/#agent-${esc(a.id)}">${esc(a.name)}</a></td><td><a href="${esc(a.partner_program.url)}" target="_blank" rel="noopener">${esc(a.partner_program.quote)}</a></td><td>${have.has(a.id) ? 'signed' : ''}</td></tr>`);
+  document.getElementById('partnersBox').outerHTML = rows.length ? `<table><tr><th>agent</th><th>what their page says</th><th>agreement</th></tr>${rows.join('')}</table>` : '<p class="msg">None found on this week\'s list. The flag fills in after the next scrape.</p>';
+})();
+</script>
 <h2 id="rej">Rejected on the last run</h2>
 <div id="rejbox" class="msg">Loading…</div>
 <script>
@@ -93,6 +104,8 @@ async function load(key){
     <h2 id="help">Help requests (${(data.manage||[]).length})</h2>
     <p class="msg">Each goes only to the providers the person ticked. “any” means every listed provider.</p>
     ${(data.manage||[]).length ? `<table><tr><th>when</th><th>agent</th><th>job</th><th>company</th><th>email</th><th>to</th></tr>${data.manage.map(r => `<tr><td>${esc(d(r.ts))}</td><td>${esc(r.magent)}</td><td>${esc(r.mjob)}</td><td>${esc(r.mco)}</td><td>${esc(r.mem)}</td><td>${esc(r.providers || r.provider || '')}</td></tr>`).join('')}</table>` : '<p class="msg">None yet.</p>'}
+    <h2 id="quotes">Quote requests (${(data.quote||[]).length})</h2>
+    ${(data.quote||[]).length ? `<table><tr><th>when</th><th>agent</th><th>company</th><th>email</th><th>volume</th><th>when</th><th>procurement needs</th><th>notes</th></tr>${data.quote.map(r => `<tr><td>${esc(d(r.ts))}</td><td>${esc(r.qagent)}</td><td>${esc(r.qco)}</td><td><a href="mailto:${esc(r.qem)}">${esc(r.qem)}</a></td><td>${esc(r.qvol)}</td><td>${esc(r.qwhen)}</td><td>${esc(r.qneeds)}</td><td>${esc(r.qnotes)}</td></tr>`).join('')}</table>` : '<p class="msg">None yet.</p>'}
     <h2 id="claims">Claims (${(data.claim||[]).length})</h2>
     ${(data.claim||[]).length ? `<table><tr><th>when</th><th>role</th><th>agent</th><th>company</th><th>email</th><th>site</th><th>who they work with</th><th>about</th><th>evidence</th><th>providers may contact</th></tr>${data.claim.map(r => `<tr><td>${esc(d(r.ts))}</td><td>${esc(r.role)}</td><td>${esc(r.agent)}</td><td>${esc(r.co)}</td><td>${esc(r.em)}</td><td>${esc(r.web)}</td><td>${esc(r.icp)}</td><td>${esc(r.about)}</td><td>${esc(r.ev)}</td><td>${r.run_ok === 'yes' ? 'yes' : ''}</td></tr>`).join('')}</table>` : '<p class="msg">None yet.</p>'}
     <h2>Pulse subscribers (${(data.pulse||[]).length})</h2>

@@ -1,8 +1,11 @@
 # Valued Agent Reseller
 
-A neutral site for finding an AI agent by the job you want done, reading what it did for
-people like you, and getting someone to run it. Operated by Brine AI, which is listed as a
-provider like any other and gets no preference anywhere on the site.
+An independent site for finding an AI agent by the job you want done, reading what it did
+for people like you, and buying it or getting someone to run it. Every agent that passes the
+gate is listed. The site earns only when someone buys through it, from a maker it holds an
+agreement with, at a rate shown on the button next to the maker's own link (the Wirecutter
+model). The person who runs it co-founded Brine, a listed provider; that is disclosed on the
+method page and Brine gets no preference anywhere.
 
 ## What's on it
 - **Jobs.** The front page is a job box ("What job do you want off your plate?") over a
@@ -17,6 +20,9 @@ provider like any other and gets no preference anywhere on the site.
 - **Providers.** `site/providers.json`. Help requests go only to the providers the person
   ticks. There is no default provider.
 - **How it works.** Rules, checks, the public reject log and the corrections log.
+- **How we make money** (`#deals`). The two ways to buy (referral, resale), every agreement
+  with its rate (`data/agreements.json`), and what the money never buys. `#quote` takes
+  resale requests.
 
 ## How the list is built
 1. **Sources.** GitHub (agent topics plus job-themed searches), Hacker News, Reddit, Product
@@ -54,6 +60,8 @@ corrections and shows every submission. See `SETUP.md`.
 
 ## Rules the code enforces
 - No rank, routing or listing preference for Brine or anyone else.
+- Listing never depends on an agreement. A buy button appears only where one exists, with
+  the rate on it and the maker's direct link beside it.
 - Help requests reach only the providers the person ticked.
 - The job box keeps an email only when the person asks to be told when an agent exists.
 - Stories and reviews never change a score and are labelled by who wrote them.

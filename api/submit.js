@@ -1,4 +1,4 @@
-// Form submissions: claim a listing, get help with an agent, Agent Pulse.
+// Form submissions: claim a listing, get help with an agent, request a quote, Agent Pulse.
 // Each kind is a Redis list (newest first). Pulse emails also go in a set.
 // A help request names the providers it goes to; there is no default provider.
 import { db, limiter, json, ipOf, str, isEmail } from './_store.js';
@@ -7,6 +7,7 @@ const KINDS = {
   claim:  { fields: { role: 80, agent: 80, co: 120, em: 200, web: 300, icp: 160, about: 600, ev: 2000, run_ok: 10 }, required: ['co', 'em'], email: 'em' },
   manage: { fields: { magent: 80, mjob: 1000, mco: 120, mem: 200, providers: 300 }, required: ['mjob', 'mco', 'mem', 'providers'], email: 'mem' },
   pulse:  { fields: { pem: 200, pind: 80 }, required: ['pem'], email: 'pem' },
+  quote:  { fields: { qagent: 80, qco: 120, qem: 200, qvol: 200, qwhen: 40, qneeds: 1000, qnotes: 1000 }, required: ['qco', 'qem'], email: 'qem' },
 };
 
 export async function POST(request) {

@@ -51,6 +51,7 @@ jobs:
           mkdir -p site/next
           cp data/agents.json data/run.json data/rejects.json site/next/
           cp data/jobs.json site/jobs.json
+          cp data/agreements.json site/agreements.json
 
       - name: Publish (Mondays, or when asked)
         if: ${{ github.event_name == 'schedule' || inputs.publish }}
