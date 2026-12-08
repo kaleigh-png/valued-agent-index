@@ -22,6 +22,9 @@ AGENTS = [  # must be accepted, and each names a job
     "HubSpot Breeze: AI agents that qualify leads, answer customer support questions and keep the CRM current",
     "Copilot for Sales: drafts emails and updates the CRM from your meetings",
     "Smith.ai: AI receptionist that answers calls and books appointments",
+    "AI assistant that drafts cold emails that stay out of spam and books meetings",
+    "AI hiring assistant with cheating detection for video interviews",
+    "AI procurement assistant for purchase orders, with ERP integrations",
 ]
 DEV_TOOLS = [  # agents, but for developers: left out
     "Open-source coding agent for your terminal",

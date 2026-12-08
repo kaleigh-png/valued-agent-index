@@ -44,7 +44,7 @@ jobs:
           PRODUCT_HUNT_TOKEN: ${{ secrets.PRODUCT_HUNT_TOKEN }}
         run: |
           pip install requests
-          python scraper.py --min-sources 1
+          python scraper.py --min-sources 1 --board-size 150
 
       - name: Write the preview (what Monday would publish)
         run: |

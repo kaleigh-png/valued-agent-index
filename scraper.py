@@ -284,7 +284,7 @@ NOT_AGENT_RX = re.compile(
     r"gateway|router|proxy|runtime|harness|headless browser|mcp server|search engine|protocol|"
     r"orchestrat\w+|observability|tracing|memory layer|infrastructure|execution rails|rails for agents|"
     r"platform for (humans and )?agents|agent platform|built for agents|agent[- ]ready|org-?os|world model|design system|deployment platform|"
-    r"\berp\b|\bcad\b|webui|web ui|desktop companion|companion (app|for)|toolbox|agent brain|"
+    r"\berp (system|software|suite)\b|\bcad (software|program)\b|webui|web ui|desktop companion|companion (app|for)|toolbox|agent brain|"
     r"penetration test\w*|pentest\w*|red[- ]team\w*|offensive security|"
     r"(cli|server|tool|tools|memory|sandbox|workspace|dashboard|ui|interface|model router) for (every |your |any |all |ai |coding |llm )*agents?)\b", re.I)
 # The list is for people choosing a worker for their job or their life, so an agent
@@ -330,6 +330,24 @@ NEFARIOUS_RX = re.compile(
     r"credential (stealer|harvest\w*|dump\w*)|phishing|spam(ming|mer)?|fake (reviews?|followers|engagement|accounts?)|"
     r"account (farming|creation bot)|sockpuppets?|botnet|ddos|exploit kit|carding|scalper|sniper bot|"
     r"mass (dm|messag\w+)|auto-?(like|follow|comment)r?s?|cheat(s|ing)?|aimbot|crack(ed|ing)?)\b", re.I)
+DEFENSIVE = re.compile(r"\b(prevent\w*|detect\w*|avoid\w*|stop\w*|block\w*|protect\w*|anti|against|fight\w*|reduc\w*|"
+                       r"flag\w*|catch\w*|filter\w*|combat\w*|identif\w*|screen\w*|no|zero|without|free (of|from)|"
+                       r"fraud|secur\w*|compliant|compliance|risk\w*|monitor\w*|report\w*|mark\w* as|land\w* in|out of|not|never)\b[^.|\n]{0,50}$", re.I)
+
+
+DEFENSIVE_AFTER = re.compile(r"^[^.|\n]{0,24}\b(detect\w*|prevent\w*|protect\w*|filter\w*|monitor\w*|screen\w*|check\w*|free|complaints?|rate|score|folder|trap)\b", re.I)
+
+
+def nefarious_hit(text):
+    """A match on NEFARIOUS_RX that is not in a defensive context ('prevents spam', 'cheating detection')."""
+    for m in NEFARIOUS_RX.finditer(text or ""):
+        before = text[max(0, m.start() - 60):m.start()]
+        after = text[m.end():m.end() + 30]
+        if not DEFENSIVE.search(before) and not DEFENSIVE_AFTER.search(after):
+            return m
+    return None
+
+
 ARTICLE_RX = re.compile(r"/(blog|news|post|posts|p|article|articles|story|stories|changelog|releases?|docs?|"
                         r"research|press|newsroom|announc\w*|updates?|engineering|learn|guide|guides|"
                         r"\d{4})(/|$)", re.I)
@@ -345,7 +363,7 @@ def reject(key, reason, text=""):
 def why_not_agent(text):
     """None if the text describes an agent; otherwise the reason it does not."""
     text = text or ""
-    n = NEFARIOUS_RX.search(text)
+    n = nefarious_hit(text)
     if n:
         return f"safety: {n.group(0).lower()}"
     m = NOT_AGENT_RX.search(text)
@@ -782,7 +800,7 @@ def main():
         print(f"[{i}/{len(rows)}] {ag['key']}", file=sys.stderr)
         repo = ag["repo"] or {}
         pages = collect_pages(ag)
-        hit = next((h for h in (NEFARIOUS_RX.search(pg["text"][:6000]) for pg in pages if pg["kind"] in ("readme", "home")) if h), None)
+        hit = next((h for h in (nefarious_hit(pg["text"][:6000]) for pg in pages if pg["kind"] in ("readme", "home", "product")) if h), None)
         if hit:
             reject(ag["key"], f"safety: {hit.group(0).lower()} on its own page"); continue
         meta = ag.get("_meta") or {}
@@ -800,7 +818,7 @@ def main():
         listed = next((m["title"] for m in ag["mentions"] if m["source"] == "listed" and ":" in m["title"]), None)
         desc = repo.get("description") or (listed.split(":", 1)[1].strip() if listed else None) or meta.get("description") or next((m["title"] for m in ag["mentions"]), "")
         name = repo.get("name") or (listed.split(":", 1)[0].strip() if listed else None) or meta.get("name") or ag["key"].split(":", 1)[1]
-        if not repo and not pages:
+        if not repo and not pages and not listed:
             reject(ag["key"], "homepage could not be read"); continue
         if not repo and meta.get("description"):
             r = why_not_agent(" ".join([meta.get("name", ""), meta["description"], next((m["title"] for m in ag["mentions"]), "")]))
