@@ -12,7 +12,7 @@ model). No provider, Brine included, gets preference anywhere.
   jobs its own description names (`jobmap.py`). Typing a job filters the map; pressing
   "Find an agent" also records the job, anonymously, as a demand signal.
 - **Agents.** The weekly list of most-discussed worker agents, each scored on twelve
-  yes/no checks with a public quote for every Yes. "Most discussed" means exactly that.
+  yes/no checks with a public quote for every Yes, ordered by checks passed.
 - **Stories.** A job someone automated, the agent, how it runs, where, who helped, and who
   wrote it (customer, maker or consultant). A person approves each one on `/admin`.
   Anyone named can reply under it.
@@ -25,11 +25,14 @@ model). No provider, Brine included, gets preference anywhere.
   and get a share (`partner_share`, blank until set).
 
 ## How the list is built
-1. **Sources.** GitHub (agent topics plus job-themed searches), Hacker News, Reddit, Product
-   Hunt (needs `PRODUCT_HUNT_TOKEN`) and `data/listings.json` (claimed listings approved by
-   hand), over the last 14 days.
-2. **Gate.** Fixed rules, no model anywhere: an agent names a job it does for someone
-   (`JOB_RX`); developer tooling (`DEV_RX`), lists, frameworks, courses and infrastructure
+1. **Sources.** GitHub (agent topics plus job-themed searches), Hacker News, Reddit (including
+   business subreddits), trade-press RSS (TechCrunch, VentureBeat, MarTech and the Industry
+   Dive titles; an article counts only when it links to a vendor it names), Product Hunt
+   (needs `PRODUCT_HUNT_TOKEN`) and `data/listings.json` (products listed by hand: the seed
+   of resellable AI products such as HubSpot Breeze, Agentforce and Fin, plus approved
+   claims), over the last 14 days.
+2. **Gate.** Fixed rules, no model anywhere: a product calls itself an agent, assistant, AI or
+   automation and names a job it does for someone (`JOB_RX`); developer tooling (`DEV_RX`), lists, frameworks, courses and infrastructure
    (`NOT_AGENT_RX`) are dropped; anything built to deceive or evade is blocked
    (`NEFARIOUS_RX`); articles count only as mentions. `tests/test_gate.py` runs 51 fixed
    cases before every scrape and stops the job if one flips. Every rejection goes to

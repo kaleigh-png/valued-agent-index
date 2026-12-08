@@ -1,0 +1,230 @@
+[
+  {
+    "url": "https://www.hubspot.com/products/artificial-intelligence",
+    "title": "HubSpot Breeze: AI agents that qualify leads, answer customer support questions and keep the CRM current"
+  },
+  {
+    "url": "https://www.salesforce.com/agentforce/",
+    "title": "Salesforce Agentforce: AI agents for sales, customer service and marketing inside Salesforce"
+  },
+  {
+    "url": "https://www.gong.io",
+    "title": "Gong: AI that records sales calls, writes the notes and flags deals at risk"
+  },
+  {
+    "url": "https://www.clay.com",
+    "title": "Clay: AI research agent that enriches leads and writes outreach for sales teams"
+  },
+  {
+    "url": "https://www.apollo.io",
+    "title": "Apollo: AI sales assistant that finds prospects, writes outreach and books meetings"
+  },
+  {
+    "url": "https://www.outreach.io",
+    "title": "Outreach: AI sales agents that run follow-ups and forecast the sales pipeline"
+  },
+  {
+    "url": "https://www.clari.com",
+    "title": "Clari: AI that forecasts the sales pipeline and flags deals at risk"
+  },
+  {
+    "url": "https://6sense.com",
+    "title": "6sense: AI that finds in-market buyers and runs outreach for sales and marketing"
+  },
+  {
+    "url": "https://www.jasper.ai",
+    "title": "Jasper: AI marketing assistant that drafts campaigns and content in your brand voice"
+  },
+  {
+    "url": "https://www.copy.ai",
+    "title": "Copy.ai: AI agents that run go-to-market outreach and marketing campaigns"
+  },
+  {
+    "url": "https://www.regie.ai",
+    "title": "Regie.ai: AI sales agents that prospect, write outreach and book meetings"
+  },
+  {
+    "url": "https://writer.com",
+    "title": "Writer: AI agents for marketing content, customer support and operations in the enterprise"
+  },
+  {
+    "url": "https://surferseo.com",
+    "title": "Surfer: AI that researches, writes and optimizes SEO content"
+  },
+  {
+    "url": "https://www.intercom.com/fin",
+    "title": "Fin by Intercom: AI agent that resolves customer support tickets"
+  },
+  {
+    "url": "https://www.zendesk.com/service/ai/",
+    "title": "Zendesk AI agents: resolve customer service tickets across email, chat and voice"
+  },
+  {
+    "url": "https://www.freshworks.com/freddy-ai/",
+    "title": "Freddy AI by Freshworks: AI agent for customer support and IT help desk tickets"
+  },
+  {
+    "url": "https://www.ada.cx",
+    "title": "Ada: AI customer service agent that resolves support conversations"
+  },
+  {
+    "url": "https://sierra.ai",
+    "title": "Sierra: AI agents for customer service, by phone and chat"
+  },
+  {
+    "url": "https://decagon.ai",
+    "title": "Decagon: AI agents for enterprise customer support"
+  },
+  {
+    "url": "https://forethought.ai",
+    "title": "Forethought: AI agent that answers and triages customer support tickets"
+  },
+  {
+    "url": "https://www.paradox.ai",
+    "title": "Paradox: AI recruiting assistant that screens candidates and schedules interviews"
+  },
+  {
+    "url": "https://www.hirevue.com",
+    "title": "HireVue: AI hiring assistant for candidate screening, assessments and video interviews"
+  },
+  {
+    "url": "https://eightfold.ai",
+    "title": "Eightfold: AI agents for recruiting, talent matching and hiring"
+  },
+  {
+    "url": "https://www.fountain.com",
+    "title": "Fountain: AI recruiting agent for high-volume hourly hiring and onboarding"
+  },
+  {
+    "url": "https://leena.ai",
+    "title": "Leena AI: AI assistant that answers HR, IT and finance questions for employees"
+  },
+  {
+    "url": "https://www.moveworks.com",
+    "title": "Moveworks: AI assistant that resolves IT and HR help desk requests"
+  },
+  {
+    "url": "https://www.vic.ai",
+    "title": "Vic.ai: AI that processes invoices and automates accounts payable"
+  },
+  {
+    "url": "https://www.stampli.com",
+    "title": "Stampli: AI assistant for accounts payable, invoices and payments"
+  },
+  {
+    "url": "https://tipalti.com",
+    "title": "Tipalti: AI-powered accounts payable, invoices and supplier payments"
+  },
+  {
+    "url": "https://digits.com",
+    "title": "Digits: AI accounting that does the bookkeeping and closes the books"
+  },
+  {
+    "url": "https://rossum.ai",
+    "title": "Rossum: AI that reads invoices and automates document data entry"
+  },
+  {
+    "url": "https://nanonets.com",
+    "title": "Nanonets: AI agents that extract data from invoices, receipts and documents"
+  },
+  {
+    "url": "https://www.harvey.ai",
+    "title": "Harvey: AI assistant for legal work, contracts and due diligence"
+  },
+  {
+    "url": "https://ironcladapp.com",
+    "title": "Ironclad: AI contracts assistant that reviews, redlines and manages contracts"
+  },
+  {
+    "url": "https://www.spellbook.legal",
+    "title": "Spellbook: AI assistant that drafts and reviews contracts for lawyers"
+  },
+  {
+    "url": "https://www.vanta.com",
+    "title": "Vanta: AI agent that automates SOC 2, ISO 27001 and HIPAA compliance"
+  },
+  {
+    "url": "https://drata.com",
+    "title": "Drata: AI-powered compliance automation for SOC 2 and ISO 27001 audits"
+  },
+  {
+    "url": "https://secureframe.com",
+    "title": "Secureframe: AI compliance assistant for SOC 2, HIPAA and GDPR audits"
+  },
+  {
+    "url": "https://loopio.com",
+    "title": "Loopio: AI that drafts RFP responses and security questionnaires"
+  },
+  {
+    "url": "https://www.responsive.io",
+    "title": "Responsive: AI agents that answer RFPs, RFIs and security questionnaires"
+  },
+  {
+    "url": "https://autogenai.com",
+    "title": "AutogenAI: AI that writes bids, proposals and grant applications"
+  },
+  {
+    "url": "https://ziphq.com",
+    "title": "Zip: AI agents for procurement intake, vendors and purchase orders"
+  },
+  {
+    "url": "https://www.levelpath.com",
+    "title": "Levelpath: AI procurement assistant for intake, vendors and sourcing"
+  },
+  {
+    "url": "https://otter.ai",
+    "title": "Otter: AI meeting assistant that takes meeting notes and tracks follow-ups"
+  },
+  {
+    "url": "https://fireflies.ai",
+    "title": "Fireflies: AI assistant that records meetings and writes meeting notes"
+  },
+  {
+    "url": "https://fathom.video",
+    "title": "Fathom: AI notetaker that writes meeting notes and updates the CRM"
+  },
+  {
+    "url": "https://www.read.ai",
+    "title": "Read AI: AI assistant for meetings, email and messages that writes notes and follow-ups"
+  },
+  {
+    "url": "https://www.lindy.ai",
+    "title": "Lindy: AI assistants that handle email, scheduling and customer support"
+  },
+  {
+    "url": "https://www.usemotion.com",
+    "title": "Motion: AI assistant that plans your calendar, tasks and meetings"
+  },
+  {
+    "url": "https://reclaim.ai",
+    "title": "Reclaim: AI calendar assistant that schedules meetings, tasks and habits"
+  },
+  {
+    "url": "https://superhuman.com",
+    "title": "Superhuman: AI email assistant that triages your inbox and drafts replies"
+  },
+  {
+    "url": "https://www.fyxer.com",
+    "title": "Fyxer: AI executive assistant that organizes your inbox, drafts emails and writes meeting notes"
+  },
+  {
+    "url": "https://www.abridge.com",
+    "title": "Abridge: AI that writes clinical notes from patient visits"
+  },
+  {
+    "url": "https://www.suki.ai",
+    "title": "Suki: AI assistant for clinical notes and medical billing codes"
+  },
+  {
+    "url": "https://smith.ai",
+    "title": "Smith.ai: AI receptionist that answers calls, books appointments and qualifies leads"
+  },
+  {
+    "url": "https://synthflow.ai",
+    "title": "Synthflow: AI voice agents that answer calls, book appointments and qualify leads"
+  },
+  {
+    "url": "https://www.goodcall.com",
+    "title": "Goodcall: AI phone agent that answers calls and takes bookings for local businesses"
+  }
+]

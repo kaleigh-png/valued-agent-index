@@ -75,9 +75,12 @@ type into the box that match nothing are the backlog for the next version.
 ## The two knobs that grow the list
 - **Product Hunt.** Set `PRODUCT_HUNT_TOKEN` on the GitHub repo (Settings → Secrets →
   Actions). A developer token is free at https://www.producthunt.com/v2/oauth/applications.
-- **Claimed listings.** Approve a maker or provider claim by adding it to
-  `data/listings.json`: `[{"url": "https://...", "title": "Name: what it does", "repo": "owner/name"}]`.
-  It then goes through the same gate and checks as everything else.
+- **Listed products.** `data/listings.json` holds the resellable AI products the scraper
+  would never find on GitHub (HubSpot Breeze, Agentforce, Fin and the rest) and approved
+  claims: `[{"url": "https://...", "title": "Name: what it does, naming the job", "repo": "owner/name (optional)"}]`.
+  The title's name and job line are what the page shows; each goes through the same gate and
+  checks as everything else, so write the title to pass them (it must call itself an agent,
+  assistant or AI and name a job).
 
 ## Not connected yet
 - **Pulse emails** are collected but nothing sends them. That needs an email service.

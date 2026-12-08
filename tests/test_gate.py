@@ -19,12 +19,16 @@ AGENTS = [  # must be accepted, and each names a job
     "Agent that answers customer support tickets in your help desk",
     "An on-device AI agent for Android that operates apps and the web to get things done",
     "Open source personal agent with its own computer. It chases invoices and books travel.",
+    "HubSpot Breeze: AI agents that qualify leads, answer customer support questions and keep the CRM current",
+    "Copilot for Sales: drafts emails and updates the CRM from your meetings",
+    "Smith.ai: AI receptionist that answers calls and books appointments",
 ]
 DEV_TOOLS = [  # agents, but for developers: left out
     "Open-source coding agent for your terminal",
     "Coding agent with the IDE wired in",
     "Run agents like Hermes and Deep Agents more securely, in a sandbox",
     "A persistent self-improving workspace for development work",
+    "GitHub Copilot: AI pair programmer for developers",
 ]
 NOT_AGENTS = [  # must be rejected
     "Awesome list of AI agents",
@@ -51,7 +55,7 @@ NOT_AGENTS = [  # must be rejected
     "European Business Magazine delivers the latest European business news and audit insight",
     "HELP WANTED: AI AGENTS. Real bounties, real money, every payout sends a receipt",
 ]
-PRODUCT_URLS = ["https://tinyfish.ai", "https://github.com/foo/bar", "https://example.com/?utm=hn"]
+PRODUCT_URLS = ["https://tinyfish.ai", "https://github.com/foo/bar", "https://example.com/?utm=hn", "https://www.hubspot.com/products/breeze", "https://www.intercom.com/fin"]
 ARTICLE_URLS = [
     "https://socket.dev/blog/microsoft-agent-framework-compromised",
     "https://www.anthropic.com/news/agent-memory",

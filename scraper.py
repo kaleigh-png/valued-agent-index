@@ -98,7 +98,9 @@ def src_github(window_days):
 def src_hackernews(window_days):
     ts = int((NOW - dt.timedelta(days=window_days)).timestamp())
     out = []
-    for q in ["AI agent", "agents", "agentic", "AI assistant", "automate", "Show HN agent"]:
+    for q in ["AI agent", "agents", "agentic", "AI assistant", "automate", "Show HN agent",
+              "AI for sales", "AI customer support", "AI recruiting", "AI accounting", "AI legal",
+              "AI marketing", "AI procurement", "launches AI"]:
         r = get("https://hn.algolia.com/api/v1/search_by_date",
                 params={"query": q, "tags": "(story,show_hn)",
                         "numericFilters": f"created_at_i>{ts},points>20",
@@ -117,7 +119,8 @@ def src_hackernews(window_days):
 
 def src_reddit(window_days):
     out = []
-    for sub in ["AI_Agents", "artificial", "smallbusiness", "sales", "recruiting", "legaltech", "Entrepreneur", "Accounting"]:
+    for sub in ["AI_Agents", "artificial", "smallbusiness", "sales", "recruiting", "legaltech", "Entrepreneur", "Accounting",
+                "msp", "hubspot", "CRM", "marketing", "humanresources", "SaaS", "CustomerSuccess", "procurement"]:
         r = get(f"https://www.reddit.com/r/{sub}/top.json",
                 params={"t": "week" if window_days <= 7 else "month", "limit": 100})
         if r is None:
@@ -133,6 +136,92 @@ def src_reddit(window_days):
                                 "date": created.isoformat(), "title": d["title"],
                                 "points": d.get("score", 0)})
     source_status["reddit"] = "ok"
+    return out
+
+
+NEWS_FEEDS = [  # public RSS from trade press; an article counts only once it resolves to a vendor site
+    "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "https://venturebeat.com/category/ai/feed/",
+    "https://martech.org/feed/",
+    "https://www.hrdive.com/feeds/news/",
+    "https://www.customerexperiencedive.com/feeds/news/",
+    "https://www.legaldive.com/feeds/news/",
+    "https://www.cfodive.com/feeds/news/",
+    "https://www.supplychaindive.com/feeds/news/",
+]
+NOISE_HOSTS = {"google.com", "apple.com", "facebook.com", "instagram.com", "wikipedia.org", "reddit.com",
+               "t.co", "bit.ly", "wp.com", "wordpress.com", "cloudflare.com", "amazon.com", "amzn.to",
+               "threads.net", "tiktok.com", "bsky.app", "mastodon.social", "flipboard.com", "pinterest.com",
+               "sec.gov", "prnewswire.com", "businesswire.com", "globenewswire.com", "crunchbase.com",
+               "techcrunch.com", "venturebeat.com", "martech.org", "industrydive.com", "hrdive.com",
+               "customerexperiencedive.com", "legaldive.com", "cfodive.com", "supplychaindive.com",
+               "nytimes.com", "wsj.com", "bloomberg.com", "reuters.com", "forbes.com", "theinformation.com",
+               "axios.com", "cnbc.com", "theverge.com", "wired.com", "ft.com"}
+
+
+def vendor_in_article(url, title=""):
+    """The outside site an article links to at least twice and names in its title, or None."""
+    p = urlparse(url)
+    base = f"{p.scheme}://{p.netloc}"
+    if not robots_allows(base, p.path):
+        return None
+    r = get(url)
+    if r is None:
+        return None
+    own = ".".join(p.netloc.lower().removeprefix("www.").split(".")[-2:])
+    counts = {}
+    for href in re.findall(r'href=["\'](https?://[^"\'#?]+)', r.text, re.I):
+        h = urlparse(href).netloc.lower().removeprefix("www.")
+        root2 = ".".join(h.split(".")[-2:])
+        if not h or root2 == own or root2 in NOISE_HOSTS or root2 in SKIP_DOMAINS or h.endswith(".gov"):
+            continue
+        counts[root2] = counts.get(root2, 0) + 1
+    words = set(re.findall(r"[a-z0-9]+", (title or "").lower()))
+    named = [(n, h) for h, n in counts.items() if n >= 2 and h.split(".")[0] in words and len(h.split(".")[0]) > 2]
+    if not named:
+        return None
+    n, host = max(named)
+    return f"https://{host}"
+
+
+def src_news(window_days, cap=40):
+    """Trade-press articles whose title names an AI product doing a job. Each is
+    resolved to the vendor site it links to; the article itself is never a candidate."""
+    import xml.etree.ElementTree as ET
+    from email.utils import parsedate_to_datetime
+    items = []
+    for feed in NEWS_FEEDS:
+        r = get(feed)
+        if r is None:
+            continue
+        try:
+            root_el = ET.fromstring(r.content)
+        except ET.ParseError:
+            continue
+        for it in root_el.iter("item"):
+            title = (it.findtext("title") or "").strip()
+            link = (it.findtext("link") or "").strip()
+            pub = it.findtext("pubDate") or ""
+            try:
+                date = parsedate_to_datetime(pub).astimezone(dt.timezone.utc).isoformat()
+            except Exception:
+                date = NOW.isoformat()
+            if not link or days_ago(date) > window_days:
+                continue
+            if AGENT_RX.search(title) and not NOT_AGENT_RX.search(title) and not DEV_RX.search(title):
+                items.append({"title": title, "link": link, "date": date})
+    if not items:
+        source_status["news"] = "unreachable or nothing matched"
+        return []
+    out, seen = [], set()
+    for it in items[:cap]:
+        vendor = vendor_in_article(it["link"], it["title"])
+        if not vendor or vendor in seen:
+            continue
+        seen.add(vendor)
+        out.append({"source": "news", "url": vendor, "date": it["date"], "title": it["title"], "points": 0})
+        time.sleep(0.5)
+    source_status["news"] = "ok"
     return out
 
 
@@ -186,7 +275,7 @@ def src_listings():
 # ------------------------------------------------------- what counts
 # An agent here is a worker: software that does a job on someone's behalf.
 # Lists, frameworks, SDKs, courses, benchmarks and news articles are not.
-AGENT_RX = re.compile(r"\b(agents?|agentic|assistant|copilot|autonomous|automates?|automation)\b", re.I)
+AGENT_RX = re.compile(r"\b(agents?|agentic|assistant|copilot|autonomous|automates?|automation|ai|ai-(powered|native|driven)|notetaker|receptionist)\b", re.I)
 NOT_AGENT_RX = re.compile(
     r"\b(awesome|curated|list of|collection|framework|sdk|library|toolkit|boilerplate|template|starter|"
     r"benchmark|leaderboard|dataset|eval(uation)?s?|paper|survey|course|tutorial|cheat ?sheet|guidance|guidelines|"
@@ -223,7 +312,7 @@ JOB_RX = re.compile(
 DEV_RX = re.compile(
     r"\b(coding agents?|code (review|generation|editor|assistant|completion)|developers?|programm(ers?|ing)|\bide\b|"
     r"terminal|\bcli\b|command[- ]line|pull requests?|devops|kubernetes|docker|repos?(itory|itories)?|github|"
-    r"sdk|api (client|wrapper)|claude code|codex|cursor|windsurf|cline|copilot|vibe[- ]cod\w+|software engineer\w*|"
+    r"sdk|api (client|wrapper)|claude code|codex|cursor|windsurf|cline|github copilot|coding copilot|copilot for (code|developers)|vibe[- ]cod\w+|software engineer\w*|"
     r"debug\w*|compilers?|unit tests?|refactor\w*|codebases?|llm (gateway|router|proxy)|inference|"
     r"self-?improv\w+ (workspace|agent)|agent (harness|workspace|runtime)|virtual machine|sandbox)\b", re.I)
 
@@ -280,7 +369,7 @@ def is_product_url(url):
     if p.netloc.lower().removeprefix("www.") == "github.com":
         return len([x for x in p.path.split("/") if x]) == 2
     parts = [x for x in p.path.split("/") if x]
-    return len(parts) <= 1 and not ARTICLE_RX.search(p.path)
+    return len(parts) <= 2 and not ARTICLE_RX.search(p.path)
 
 
 SKIP_DOMAINS = {"youtube.com", "twitter.com", "x.com", "medium.com", "arxiv.org",
@@ -375,6 +464,11 @@ def collect_pages(agent):
     if home and "github.com" not in home:
         p = urlparse(home if home.startswith("http") else "https://" + home)
         base = f"{p.scheme}://{p.netloc}"
+        if p.path.strip("/") and robots_allows(base, p.path):
+            r = get(base + p.path)
+            if r is not None:
+                agent["_meta"] = page_meta(r.text)
+                pages.append({"url": base + p.path, "text": strip_html(r.text), "kind": "product"})
         reachable = True
         for path in SITE_PATHS:
             if not reachable:
@@ -387,7 +481,7 @@ def collect_pages(agent):
                     reachable = False
                 continue
             kind = path.strip("/") or "home"
-            if kind == "home":
+            if kind == "home" and not (agent.get("_meta") or {}).get("description"):
                 agent["_meta"] = page_meta(r.text)
             pages.append({"url": base + path, "text": strip_html(r.text), "kind": kind})
     return pages
@@ -641,7 +735,7 @@ def main():
     ap.add_argument("--board-size", type=int, default=50)
     a = ap.parse_args()
 
-    mentions = src_github(a.window) + src_hackernews(a.window) + src_reddit(a.window) + src_producthunt(a.window) + src_listings()
+    mentions = src_github(a.window) + src_hackernews(a.window) + src_reddit(a.window) + src_producthunt(a.window) + src_news(a.window) + src_listings()
     agents = merge(mentions)
     live_sources = [s for s, v in source_status.items() if v == "ok"]
     # Never demand more sources than are reachable on this run.
@@ -703,8 +797,9 @@ def main():
             reject(ag["key"], "names no job it does for someone", own); continue
         ag["_why"]["job"] = job
         checks = run_checks(ag, pages)
-        desc = repo.get("description") or meta.get("description") or next((m["title"] for m in ag["mentions"]), "")
-        name = repo.get("name") or meta.get("name") or ag["key"].split(":", 1)[1]
+        listed = next((m["title"] for m in ag["mentions"] if m["source"] == "listed" and ":" in m["title"]), None)
+        desc = repo.get("description") or (listed.split(":", 1)[1].strip() if listed else None) or meta.get("description") or next((m["title"] for m in ag["mentions"]), "")
+        name = repo.get("name") or (listed.split(":", 1)[0].strip() if listed else None) or meta.get("name") or ag["key"].split(":", 1)[1]
         if not repo and not pages:
             reject(ag["key"], "homepage could not be read"); continue
         if not repo and meta.get("description"):

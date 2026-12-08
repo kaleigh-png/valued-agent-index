@@ -425,7 +425,7 @@ function viewHome(){
       <div class="notify" id="notify" hidden><input id="jmail" type="email" placeholder="you@company.com" aria-label="Email"><button class="btn sec sm" type="button" id="jtell">Tell me when one exists</button></div>
     </section>
     <div id="map">${jobMap(S.hq, S.hq ? matchJobs(S.hq) : [])}</div>
-    <section class="weekstrip"><div class="head"><h2>Most discussed this week</h2><a href="#list">All ${S.agents.length} ›</a></div>
+    <section class="weekstrip"><div class="head"><h2>This week's list</h2><a href="#list">All ${S.agents.length} ›</a></div>
       <div class="list" style="margin-top:16px">${top.map(a => row(a, movement(a.id, a.rank))).join('')}</div></section>`;
   const jq = $('#jq'), note = $('#jnote'), map = $('#map');
   let t;
@@ -512,7 +512,7 @@ function viewList(){
   const nf = S.must.length + (S.sort !== 'rank');
   $('#app').innerHTML = `
     <section class="hero" style="padding-bottom:20px">
-      <h1>Most discussed this week</h1>
+      <h1>This week's list</h1>
       <div class="periods" role="group" aria-label="Time period">${PERIODS.map(([k,l,b]) => { const ok = !b || (dayAt(b) && dayAt(b) !== S.hist.latest); return `<button type="button" data-p="${k}" aria-pressed="${S.period===k}" ${ok?'':'disabled'} title="${ok?'':'Available from '+esc(availableFrom(b))}">${l}</button>`; }).join('')}</div>
       <div class="periodnote" id="pnote"></div>
     </section>
@@ -897,7 +897,7 @@ function viewMethod(){
     <p>Each check is Yes or No. A Yes needs a quote on a public page. Unknown counts as No.</p>
     <div class="rubric">${groups.map(g => `<div><b>${esc(g)}</b><ol>${S.run.checks.filter(c=>c.group===g).map(c=>`<li>${esc(c.question)}</li>`).join('')}</ol></div>`).join('')}</div>
     <h2>Order</h2>
-    <ul><li>“Most discussed” means exactly that: the list is ordered by checks passed, then by how many people mentioned it, then by stars gained. It is not a judgment of which agent is best.</li><li>Ties go to name A to Z.</li></ul>
+    <ul><li>The list is ordered by checks passed, then by how many people mentioned it, then by stars gained. It is not a judgment of which is best.</li><li>Ties go to name A to Z.</li></ul>
     <h2>Weekly, with a person in the loop</h2>
     <p>The scraper runs every day. The list is published once a week, after a person looks at what is new, what moved, and anything odd. Every run is saved, so the archive shows past lists exactly as they stood.</p>
     <h2>Stories</h2>
