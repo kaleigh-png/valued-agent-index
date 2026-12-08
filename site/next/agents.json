@@ -1,5 +1,148 @@
 [
  {
+  "id": "lindy-ai",
+  "name": "Lindy",
+  "owner": null,
+  "description": "AI assistants that handle email, scheduling and customer support",
+  "url": "https://www.lindy.ai",
+  "repo_url": null,
+  "license": null,
+  "industry": "Customer support",
+  "jobs": [
+   "inbox-calendar",
+   "support-tickets"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Lindy: AI assistants that handle email, scheduling and customer support",
+    "url": "https://www.lindy.ai",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.lindy.ai",
+   "https://www.lindy.ai/pricing",
+   "https://www.lindy.ai/security",
+   "https://www.lindy.ai/trust",
+   "https://www.lindy.ai/privacy",
+   "https://www.lindy.ai/docs",
+   "https://www.lindy.ai/case-studies",
+   "https://www.lindy.ai/changelog",
+   "https://www.lindy.ai/partners",
+   "https://www.lindy.ai/affiliates"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "handle email"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://www.lindy.ai/pricing",
+    "quote": "$ 49.99 /mo 5,000 credits / mo 5,000 credits $49.99 6,000 credits $59.99 7,000 credits $69.99 8,000 credits\u2026"
+   },
+   "free": {
+    "answer": true,
+    "url": "https://www.lindy.ai",
+    "quote": "\u2026Engineering blog Blog topics AI Productivity AI Automation AI Tools AI Agents Log in Log in Try for free Hire Lindy, get it done."
+   },
+   "docs": {
+    "answer": true,
+    "url": "https://www.lindy.ai/docs",
+    "quote": "Public documentation page"
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.lindy.ai",
+    "quote": "\u2026management Anything else See every role \u2192 Pricing Enterprise Resources Resources Chrome Extension Case Studies Docs Blog Engineering blog Blog topics AI Productivity AI Automation AI Tools AI Agents Log in Log in Try for free Hire Lindy, get it done."
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": true,
+    "url": "https://www.lindy.ai/changelog",
+    "quote": "Follow Lindy Browser Search or enter a URL Search \u2713 Click \u2713 Type \u2713 New \u00b7 November 20, 2026 Let Lindy handle browser tasks Hand Lindy a task on a website."
+   },
+   "no_training": {
+    "answer": true,
+    "url": "https://www.lindy.ai",
+    "quote": "SOC 2 Type II, GDPR and PIPEDA, encrypted in transit and at rest, and never used to train models."
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.lindy.ai/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://www.lindy.ai",
+    "quote": "SOC 2 Type II, GDPR and PIPEDA, encrypted in transit and at rest, and never used to train models."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://www.lindy.ai",
+    "quote": "Activity log Synced Call notes saved \u00b7 Ana Whitmore Deal moved \u00b7 Proposal sent Follow-up set \u00b7 Thursday + more CRM keeper I update your CRM after every call and email thread, so nothing slips."
+   },
+   "human_approval": {
+    "answer": true,
+    "url": "https://www.lindy.ai/changelog",
+    "quote": "Choose your workspace, review the requested access, and approve the connection."
+   }
+  },
+  "score": 10,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "MCP server",
+    "Codex"
+   ],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 1
+ },
+ {
   "id": "warmbly-warmbly",
   "name": "warmbly",
   "owner": "warmbly",
@@ -13,8 +156,8 @@
    "content"
   ],
   "type": "Agent",
-  "stars": 1165,
-  "star_gain_7d": 37,
+  "stars": 1172,
+  "star_gain_7d": 44,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -134,7 +277,289 @@
    "listed_managers": [],
    "listed_resellers": []
   },
-  "rank": 1
+  "partner_program": {
+   "answer": true,
+   "url": "https://warmbly.com",
+   "quote": "-- asks the partner program to record the click and swaps via for the click id (wb click) in the address bar, so a reload records nothing twice."
+  },
+  "rank": 2
+ },
+ {
+  "id": "fyxer-com",
+  "name": "Fyxer",
+  "owner": null,
+  "description": "AI executive assistant that organizes your inbox, drafts emails and writes meeting notes",
+  "url": "https://www.fyxer.com",
+  "repo_url": null,
+  "license": null,
+  "industry": "General purpose",
+  "jobs": [
+   "inbox-calendar",
+   "assistant",
+   "meeting-notes"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Fyxer: AI executive assistant that organizes your inbox, drafts emails and writes meeting notes",
+    "url": "https://www.fyxer.com",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.fyxer.com",
+   "https://www.fyxer.com/pricing",
+   "https://www.fyxer.com/security",
+   "https://www.fyxer.com/privacy",
+   "https://www.fyxer.com/case-studies",
+   "https://www.fyxer.com/changelog"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "calendar"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://www.fyxer.com/pricing",
+    "quote": "With monthly billing, Pro is $49 per seat per month and Team is $99."
+   },
+   "free": {
+    "answer": true,
+    "url": "https://www.fyxer.com",
+    "quote": "\u2026all your work How it works For teams About us Customer stories Pricing Log in Speak to sales Start for free: Start with: Stop asking around."
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.fyxer.com",
+    "quote": "Fyxer The AI assistant across all your work How it works For teams About us Customer stories Pricing Log in Speak to sales Start for free: Start with: Stop asking around."
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.fyxer.com/case-studies",
+    "quote": "\u2026reactive to proactive work How Paradigm stopped losing action items in meetings Healthcare 50% faster onboarding for new hires How Bruntwork onboards staff 50% faster Global staffing Ready to try Fyxer?"
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": true,
+    "url": "https://www.fyxer.com/pricing",
+    "quote": "Your data is never used to train third-party models, and you can opt out of Fyxer's own model training at any time."
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.fyxer.com/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://www.fyxer.com/pricing",
+    "quote": "Fyxer is built around privacy and security, with SOC 2 Type II, ISO/IEC 27001, and GDPR compliance."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://www.fyxer.com/pricing",
+    "quote": "Connect and manage at scale Full API, automated provisioning and audit logs."
+   },
+   "human_approval": {
+    "answer": true,
+    "url": "https://www.fyxer.com/security",
+    "quote": "Your data never trains third-party AI models, and nothing is ever sent automatically; every action requires your approval."
+   }
+  },
+  "score": 9,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": true,
+    "url": "https://www.fyxer.com",
+    "quote": "\u2026PerfectTed Paradigm eXp Realty See more \u2192 Company About Fyxer Blog Press Changelog Careers Affiliate program Support Help center Learning hub \u00a9 Fyxer AI Limited."
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://www.fyxer.com",
+    "quote": "Just @Fyxer The AI assistant for client-facing teams sales teams marketing teams finance teams agency teams client-facing teams Get started for free Google Microsoft 7-day free trial with your work email Moniker & Co."
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.fyxer.com",
+   "quote": "\u2026PerfectTed Paradigm eXp Realty See more \u2192 Company About Fyxer Blog Press Changelog Careers Affiliate program Support Help center Learning hub \u00a9 Fyxer AI Limited."
+  },
+  "rank": 3
+ },
+ {
+  "id": "nanonets-com",
+  "name": "Nanonets",
+  "owner": null,
+  "description": "AI agents that extract data from invoices, receipts and documents",
+  "url": "https://nanonets.com",
+  "repo_url": null,
+  "license": null,
+  "industry": "Finance",
+  "jobs": [
+   "bills",
+   "insurance",
+   "purchasing"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Nanonets: AI agents that extract data from invoices, receipts and documents",
+    "url": "https://nanonets.com",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://nanonets.com",
+   "https://nanonets.com/pricing",
+   "https://nanonets.com/privacy",
+   "https://nanonets.com/customers"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "accounts payable"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://nanonets.com/pricing",
+    "quote": "Then $100/month for 100 credits."
+   },
+   "free": {
+    "answer": true,
+    "url": "https://nanonets.com",
+    "quote": "Explore Trail Nanonets Products Solutions Customers Pricing Resources Get started for free Book a demo Turn your business processes into AI agents Nanonets converts policies, procedures, systems, knowledge into AI agents that run your business."
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://nanonets.com",
+    "quote": "Used by 35% of the Fortune 500 and 10,000+ enterprises case study \u2197 case study \u2197 case study \u2197 case study \u2197 AI agents work tirelessly, so your team doesn't have to."
+   },
+   "result": {
+    "answer": true,
+    "url": "https://nanonets.com",
+    "quote": "Automated Excise Stamp Processing Teams using Nanonets see 0 % Straight-through processing 0 % Reduction in associated costs 0 \u00d7 Quicker turnaround times Works where you live."
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": true,
+    "url": "https://nanonets.com/privacy",
+    "quote": "\u2026deliver the feature the customer requested, is stored within that customer's own tenant, and is never used to serve any other customer or to build a general-purpose model."
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://nanonets.com",
+    "quote": "SOC 2 Type II Certified for ongoing security controls."
+   },
+   "your_env": {
+    "answer": true,
+    "url": "https://nanonets.com",
+    "quote": "Private deployment VPC, single-tenant cloud, or on-prem."
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://nanonets.com",
+    "quote": "We include all default controls that you'd expect, including SAML SSO, audit logs, IP allow-listing, data lifecycle management, and much more."
+   },
+   "human_approval": {
+    "answer": true,
+    "url": "https://nanonets.com",
+    "quote": "Exception - Requires human review Day 30 rulebook Exception - Agent clears it 03 Self-corrections surfaced autonomously Conflicts are rarely obvious until the right edge case exposes them."
+   }
+  },
+  "score": 9,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://nanonets.com/privacy",
+    "quote": "Where you ask us to, we may share your business contact information with an implementation or reseller partner working on your account."
+   },
+   "referral_program": {
+    "answer": true,
+    "url": "https://nanonets.com/privacy",
+    "quote": "In order to enhance our ability to provide relevant marketing, offers and services to you and update our records, we may obtain information about you from other sources, such as public databases, joint marketing partners, affiliate programs, data providers, social media platforms, as well as from other third parties."
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://nanonets.com",
+    "quote": "Explore Trail Nanonets Products Solutions Customers Pricing Resources Get started for free Book a demo Turn your business processes into AI agents Nanonets converts policies, procedures, systems, knowledge into AI agents that run your business."
+   },
+   "marketplaces": [
+    "Microsoft AppSource"
+   ],
+   "bring_your_own": [
+    "MCP server",
+    "LangChain / LangGraph"
+   ],
+   "self_host": true,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://nanonets.com/privacy",
+   "quote": "In order to enhance our ability to provide relevant marketing, offers and services to you and update our records, we may obtain information about you from other sources, such as public databases, joint marketing partners, affiliate programs, data providers, social media platforms, as well as from other third parties."
+  },
+  "rank": 4
  },
  {
   "id": "foreactlabs-openexecutive",
@@ -149,8 +574,8 @@
    "assistant"
   ],
   "type": "Agent",
-  "stars": 5877,
-  "star_gain_7d": 21,
+  "stars": 5878,
+  "star_gain_7d": 22,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -175,11 +600,13 @@
    "https://openexecutive.ai/docs",
    "https://openexecutive.ai/customers",
    "https://openexecutive.ai/case-studies",
-   "https://openexecutive.ai/changelog"
+   "https://openexecutive.ai/changelog",
+   "https://openexecutive.ai/partners",
+   "https://openexecutive.ai/affiliates"
   ],
   "why": {
    "kind": "GitHub repo",
-   "matched": "agents",
+   "matched": "ai",
    "topics": [
     "multi-agent"
    ],
@@ -277,7 +704,1119 @@
    "listed_managers": [],
    "listed_resellers": []
   },
-  "rank": 2
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 5
+ },
+ {
+  "id": "clay-com",
+  "name": "Clay",
+  "owner": null,
+  "description": "AI research agent that enriches leads and writes outreach for sales teams",
+  "url": "https://www.clay.com",
+  "repo_url": null,
+  "license": null,
+  "industry": "Sales & marketing",
+  "jobs": [
+   "research",
+   "find-leads",
+   "outreach"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Clay: AI research agent that enriches leads and writes outreach for sales teams",
+    "url": "https://www.clay.com",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.clay.com",
+   "https://www.clay.com/pricing",
+   "https://www.clay.com/privacy",
+   "https://www.clay.com/docs",
+   "https://www.clay.com/customers",
+   "https://www.clay.com/changelog",
+   "https://www.clay.com/partners",
+   "https://www.clay.com/affiliates"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "leads"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://www.clay.com/pricing",
+    "quote": "Bring your own API key Flex Monthly only $50/mo 180K/yr ($54/mo) 480K/yr ($135/mo) 720K/yr ($180/mo) 1.2M/yr ($261/mo) 2.4M/yr ($486/mo) 3K\u2026"
+   },
+   "free": {
+    "answer": true,
+    "url": "https://www.clay.com",
+    "quote": "Back Product Product Solutions Solutions Resources Resources Company Company Pricing Pricing \u2318 K Log in Get a demo Start free trial Product Product Solutions Solutions Resources Resources Company Company Pricing Pricing Log\u2026"
+   },
+   "docs": {
+    "answer": true,
+    "url": "https://www.clay.com/docs",
+    "quote": "Public documentation page"
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.clay.com",
+    "quote": "Case studies How top GTM teams grow with Clay Learn to build on Clay University Link long form description will go in this slot here."
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.clay.com",
+    "quote": "Terrapinn generates +19% more revenue per rep and reduced acquisition cost by 90% using Claygent to find and qualify leads."
+   },
+   "updated": {
+    "answer": true,
+    "url": "https://www.clay.com/changelog",
+    "quote": "December 9, 2026 Build an Agentic Lead Router with Jev and Clay OUR COMPANY About Link long form description will go in this slot here."
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://www.clay.com/pricing",
+    "quote": "\u2026run history\u2026"
+   },
+   "human_approval": {
+    "answer": true,
+    "url": "https://www.clay.com/changelog",
+    "quote": "Slack Approval Workflow for Enrichments Enable human-in-the-loop data enrichment pipelines with manual approval controls AI-Augmented Company Data for Advanced\u2026"
+   }
+  },
+  "score": 8,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://www.clay.com",
+    "quote": "Partner with Clay Become a partner Link long form description will go in this slot here."
+   },
+   "referral_program": {
+    "answer": true,
+    "url": "https://www.clay.com/privacy",
+    "quote": "In order to enhance our ability to provide relevant marketing, offers and services to you and update our records, we may obtain information about you from other sources, such as public databases, joint marketing partners, affiliate programs, data providers, social media platforms, as well as from other third parties."
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://www.clay.com",
+    "quote": "Back Product Product Solutions Solutions Resources Resources Company Company Pricing Pricing \u2318 K Log in Get a demo Start free trial Product Product Solutions Solutions Resources Resources Company Company Pricing Pricing Log\u2026"
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "Cursor",
+    "Codex",
+    "REST API"
+   ],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.clay.com",
+   "quote": "Partner with Clay Become a partner Link long form description will go in this slot here."
+  },
+  "rank": 6
+ },
+ {
+  "id": "intercom-com",
+  "name": "Fin by Intercom",
+  "owner": null,
+  "description": "AI agent that resolves customer support tickets",
+  "url": "https://www.intercom.com/fin",
+  "repo_url": null,
+  "license": null,
+  "industry": "Customer support",
+  "jobs": [
+   "support-tickets"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Fin by Intercom: AI agent that resolves customer support tickets",
+    "url": "https://www.intercom.com/fin",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.intercom.com/fin",
+   "https://www.intercom.com",
+   "https://www.intercom.com/pricing",
+   "https://www.intercom.com/security",
+   "https://www.intercom.com/privacy",
+   "https://www.intercom.com/docs",
+   "https://www.intercom.com/customers",
+   "https://www.intercom.com/partners",
+   "https://www.intercom.com/affiliates"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "customer support"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://www.intercom.com",
+    "quote": "$19 Per Seat/Mo + $0.99 Per Outcome Start free trial Contact sales Outcome-based pricing you control."
+   },
+   "free": {
+    "answer": true,
+    "url": "https://www.intercom.com/fin",
+    "quote": "Learn more Log in Contact sales Start free trial View demo Contact sales Intercom \u2192 Product Customer Agent overview \u2192 One agent for every role\u2026"
+   },
+   "docs": {
+    "answer": true,
+    "url": "https://www.intercom.com/docs",
+    "quote": "Public documentation page"
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.intercom.com",
+    "quote": "\u2026case studies\u2026"
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.intercom.com/fin",
+    "quote": "Apex 2.0: Our most capable answer generation model yet +8.6% Confirmed resolutions vs Apex 1.0 Apex Flash 2.0: The next generation of our model for Voice +24% Faster vs Apex Flash 1.0 Apex for Procedures: Built for complex multi-step work +15% Confirmed resolutions\u2026"
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": true,
+    "url": "https://www.intercom.com/security",
+    "quote": "Third-party AI providers are contractually restricted from using your data for training, with zero data retention once an output is generated."
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.intercom.com/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://www.intercom.com/fin",
+    "quote": "Fin has the reliability global enterprises depend on, and the certs you expect: SOC2 and ISO 27001, ISO 42001 and AIUC-1, ISO 27701 and HIPAA."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 8,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://www.intercom.com/partners",
+    "quote": "Partner Program\u2026"
+   },
+   "referral_program": {
+    "answer": true,
+    "url": "https://www.intercom.com/privacy",
+    "quote": "\u2026Referral Program\u2026"
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://www.intercom.com/fin",
+    "quote": "Learn more Log in Contact sales Start free trial View demo Contact sales Intercom \u2192 Product Customer Agent overview \u2192 One agent for every role\u2026"
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "REST API"
+   ],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.intercom.com/privacy",
+   "quote": "\u2026Referral Program\u2026"
+  },
+  "rank": 7
+ },
+ {
+  "id": "jasper-ai",
+  "name": "Jasper",
+  "owner": null,
+  "description": "AI marketing assistant that drafts campaigns and content in your brand voice",
+  "url": "https://www.jasper.ai",
+  "repo_url": null,
+  "license": null,
+  "industry": "Sales & marketing",
+  "jobs": [
+   "content"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Jasper: AI marketing assistant that drafts campaigns and content in your brand voice",
+    "url": "https://www.jasper.ai",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.jasper.ai",
+   "https://www.jasper.ai/pricing",
+   "https://www.jasper.ai/security",
+   "https://www.jasper.ai/trust",
+   "https://www.jasper.ai/privacy",
+   "https://www.jasper.ai/case-studies",
+   "https://www.jasper.ai/partners",
+   "https://www.jasper.ai/affiliates"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "marketing"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://www.jasper.ai/pricing",
+    "quote": "Includes personalized AI features with additional control, security, team training & tech support.) Pro: $59/month billed yearly or $69/month billed monthly (cancel anytime)."
+   },
+   "free": {
+    "answer": true,
+    "url": "https://www.jasper.ai",
+    "quote": "\u2026Free Trial\u2026"
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.jasper.ai",
+    "quote": "Blog Blog Customer Stories Customer Stories Webinars & Events Webinars & Events Learn Learn Level up your skills with guides, tools, and trainings designed to help you get more from Jasper."
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.jasper.ai",
+    "quote": "weeks for development of a multi-platform campaign 68% faster production with lower costs Elaina Shekhter Chief Marketing & Strategy Officer \"Our marketing\u2026"
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": true,
+    "url": "https://www.jasper.ai/pricing",
+    "quote": "Jasper does not use your data to train AI models, and you keep full ownership of your content."
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.jasper.ai/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://www.jasper.ai/pricing",
+    "quote": "Jasper is SOC 2 Type II certified and complies with GDPR, CCPA, PCI, and DPA requirements, with annual third-party penetration testing."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://www.jasper.ai/pricing",
+    "quote": "Role-based access controls and an in-app AI audit log are also included, so admins can govern who has access and how the platform is used across their team."
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 8,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://www.jasper.ai",
+    "quote": "\u2026Trust Foundation LLM-Optimized Architecture Security Governance Compliance Ethics at Jasper Become a Partner Become a Solutions Partner Become a Tech Partner Pricing Enterprise Get A Demo Get A Demo Get A Demo Start Free Trial Start Free Trial Start Free Trial Get a Demo Start Free Trial \u00a9 2026 Jasper AI, INC."
+   },
+   "referral_program": {
+    "answer": true,
+    "url": "https://www.jasper.ai/privacy",
+    "quote": "For partners Reseller Agreement End User License Agreement Marketing Affiliate Program Agreement Privacy Policy Version 2 Effective May 30, 2025 To submit a Data Subject Request or other privacy request, please go here ."
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://www.jasper.ai",
+    "quote": "Get a Demo Start Free Trial =992, \"Hero Mobile\" (628x477) below 992 (falls back to \"Hero\" with Fit Cover if the mobile\u2026"
+   },
+   "marketplaces": [
+    "Zapier"
+   ],
+   "bring_your_own": [
+    "MCP server",
+    "Cursor"
+   ],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.jasper.ai",
+   "quote": "\u2026Trust Foundation LLM-Optimized Architecture Security Governance Compliance Ethics at Jasper Become a Partner Become a Solutions Partner Become a Tech Partner Pricing Enterprise Get A Demo Get A Demo Get A Demo Start Free Trial Start Free Trial Start Free Trial Get a Demo Start Free Trial \u00a9 2026 Jasper AI, INC."
+  },
+  "rank": 8
+ },
+ {
+  "id": "zendesk-com",
+  "name": "Zendesk AI agents",
+  "owner": null,
+  "description": "resolve customer service tickets across email, chat and voice",
+  "url": "https://www.zendesk.com/service/ai/",
+  "repo_url": null,
+  "license": null,
+  "industry": "Customer support",
+  "jobs": [
+   "support-tickets"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Zendesk AI agents: resolve customer service tickets across email, chat and voice",
+    "url": "https://www.zendesk.com/service/ai/",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.zendesk.com/service/ai/",
+   "https://www.zendesk.com",
+   "https://www.zendesk.com/pricing",
+   "https://www.zendesk.com/security",
+   "https://www.zendesk.com/privacy",
+   "https://www.zendesk.com/customers",
+   "https://www.zendesk.com/partners"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "customer service"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://www.zendesk.com/pricing",
+    "quote": "$19/month\u2026"
+   },
+   "free": {
+    "answer": true,
+    "url": "https://www.zendesk.com/service/ai/",
+    "quote": "Watch now Pricing Try for free View demo AI-POWERED CUSTOMER SERVICE Zendesk AI for customer service Zendesk AI is the intelligence powering our Resolution Platform - designed for outcomes from day one."
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.zendesk.com/service/ai/",
+    "quote": "\u2026Customer stories\u2026"
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.zendesk.com/service/ai/",
+    "quote": "It has turned our agents from widget movers into problem solvers.\u201d Corrine Porcaro Senior Director of Service Quality at Best Egg Read customer story 80 % automation rate 99 % reduction in repetitive emails \u201cZendesk\u2019s AI Agents automatically detect intent and respond to frequent email questions."
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": true,
+    "url": "https://www.zendesk.com/service/ai/",
+    "quote": "Generative AI features in Zendesk are currently powered by OpenAI (using zero data retention endpoints) or models hosted on Microsoft Azure, Amazon Bedrock, or Google Cloud Platform (where the model provider never has access to prompts or outputs)."
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.zendesk.com/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://www.zendesk.com/security",
+    "quote": "Learn more Security Compliance SOC 2 Type II We undergo routine audits to receive updated SOC 2 Type II reports, available upon request and under NDA."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://www.zendesk.com/pricing",
+    "quote": "\u2014 \u2014 \u2014 Audit logs View a detailed list of critical changes that have been made."
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 8,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://www.zendesk.com/privacy",
+    "quote": "\u2026Reseller\u2026"
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://www.zendesk.com/pricing",
+    "quote": "$19 agent/month paid yearly Start free trial Buy now Starting with the basics Email and ticketing system Ticket routing Prebuilt analytics\u2026"
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.zendesk.com/partners",
+   "quote": "Watch now Pricing Try for free View demo Partner programs A partnership with Zendesk will empower your business from the get-go."
+  },
+  "rank": 9
+ },
+ {
+  "id": "fireflies-ai",
+  "name": "Fireflies",
+  "owner": null,
+  "description": "AI assistant that records meetings and writes meeting notes",
+  "url": "https://fireflies.ai",
+  "repo_url": null,
+  "license": null,
+  "industry": "General purpose",
+  "jobs": [
+   "inbox-calendar",
+   "meeting-notes"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Fireflies: AI assistant that records meetings and writes meeting notes",
+    "url": "https://fireflies.ai",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://fireflies.ai",
+   "https://fireflies.ai/pricing",
+   "https://fireflies.ai/security",
+   "https://fireflies.ai/privacy",
+   "https://fireflies.ai/customers"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "meetings"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://fireflies.ai/pricing",
+    "quote": "\u2026Android , iOS ) Chrome extension API access Pro For professional individuals and small teams $18 $10 per seat / month, billed annually Get Started Unlimited transcription Unlimited AI summaries 8,000 mins of storage/seat 20 AI credits Everything in Free, plus.."
+   },
+   "free": {
+    "answer": true,
+    "url": "https://fireflies.ai",
+    "quote": "Watch replay \u2192 Product Solutions Integration Resources Enterprise Pricing Request demo Open App Open App Meet Fred Your AI Teammate For Meetings Emails Messages Tasks Your AI Teammate For Meetings, Emails, Messages, Tasks Fred waving Get Started For Free Request Demo USED ACROSS 1 MILLION+ COMPANIES Fred Remembers."
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://fireflies.ai/customers",
+    "quote": "Armando Mann VP @Dropbox, Salesforce Unlock the Knowledge Buried Inside Your Conversations Try Fireflies For Free Explore More Customer Stories Product Features Notetaker Fireflies Talk AI Assistant Personal Assistant Daily Brief Email\u2026"
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": true,
+    "url": "https://fireflies.ai",
+    "quote": "GDPR & Data Privacy Fireflies does not use your meetings, transcripts, or conversations to train AI models, and our AI vendors are contractually barred from training on them."
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://fireflies.ai/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://fireflies.ai",
+    "quote": "SOC 2 Type II Fireflies follows industry standards for data security, privacy, and confidentiality."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://fireflies.ai/pricing",
+    "quote": "Rules engine SSO + SCIM Audit Logs ( API ) HIPAA-ready (Enterprise, with BAA) Private storage Custom data retention Transcript\u2026"
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 7,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://fireflies.ai",
+    "quote": "Watch replay \u2192 Product Solutions Integration Resources Enterprise Pricing Request demo Open App Open App Meet Fred Your AI Teammate For Meetings Emails Messages Tasks Your AI Teammate For Meetings, Emails, Messages, Tasks Fred waving Get Started For Free Request Demo USED ACROSS 1 MILLION+ COMPANIES Fred Remembers."
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 10
+ },
+ {
+  "id": "reclaim-ai",
+  "name": "Reclaim",
+  "owner": null,
+  "description": "AI calendar assistant that schedules meetings, tasks and habits",
+  "url": "https://reclaim.ai",
+  "repo_url": null,
+  "license": null,
+  "industry": "Personal & everyday",
+  "jobs": [
+   "inbox-calendar",
+   "health"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Reclaim: AI calendar assistant that schedules meetings, tasks and habits",
+    "url": "https://reclaim.ai",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://reclaim.ai",
+   "https://reclaim.ai/pricing",
+   "https://reclaim.ai/security",
+   "https://reclaim.ai/privacy",
+   "https://reclaim.ai/customers"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "calendar"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://reclaim.ai/pricing",
+    "quote": "\u2022 Additional 3 AUs in Starter: $8/month \u2022 Additional 6 AUs in Starter: $16/month \u2022 Additional 9 AUs in Starter: $24/month \u2022 Additional 12 AUs in Starter: $32/month Each additional 3-pack of AUs you purchase includes a free Starter seat you can assign to a member of your team."
+   },
+   "free": {
+    "answer": true,
+    "url": "https://reclaim.ai",
+    "quote": "Get started free Book a demo 100% free plan We don't train AI on your data 4.8 stars on G2 Grafana Settings Team Help Focus Time Habits\u2026"
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://reclaim.ai",
+    "quote": "\u2026managers are able to keep up with direct reports through regular flexible meetings, and automatically plan and prioritize projects across our teams.\" Improves employee time management by 44% with AI scheduling Read case study Increases focus time by 9.8 hours/week for employees with AI Read case study Create a happier\u2026"
+   },
+   "result": {
+    "answer": true,
+    "url": "https://reclaim.ai",
+    "quote": "7.6h more focus time/week 2.3 fewer meetings/week 49% less time waste 7.6h more focus time/week 2.3 fewer meetings/week 49% less time waste Teams stay focused, reduce time loss, and meet when it matters."
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": true,
+    "url": "https://reclaim.ai",
+    "quote": "Get started free Book a demo 100% free plan We don't train AI on your data 4.8 stars on G2 Grafana Settings Team Help Focus Time Habits Tasks Smart Meetings Scheduling\u2026"
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://reclaim.ai/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://reclaim.ai",
+    "quote": "\u2026more lunch breaks/week Enterprise security, support & scalability Visit our trust center \u2192 SOC 2 Type II Proud to hold the highest standards for security & compliance."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 7,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://reclaim.ai",
+    "quote": "Claude Cowork Integrations Slack Zoom Google Tasks Todoist Asana Jira ClickUp Linear Raycast Company Contact Sales Contact Support About Careers Customers Managed Partner program Affiliate program Resources Blog Glossary Webinars & demos Help docs Pomodoro Timer Meeting\u2026"
+   },
+   "referral_program": {
+    "answer": true,
+    "url": "https://reclaim.ai",
+    "quote": "\u2026Affiliate Program\u2026"
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://reclaim.ai",
+    "quote": "Get started free Book a demo 100% free plan We don't train AI on your data 4.8 stars on G2 Grafana Settings\u2026"
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "MCP server",
+    "Claude Code"
+   ],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://reclaim.ai",
+   "quote": "\u2026Affiliate Program\u2026"
+  },
+  "rank": 11
+ },
+ {
+  "id": "rossum-ai",
+  "name": "Rossum",
+  "owner": null,
+  "description": "AI that reads invoices and automates document data entry",
+  "url": "https://rossum.ai",
+  "repo_url": null,
+  "license": null,
+  "industry": "Finance",
+  "jobs": [
+   "paperwork",
+   "invoices"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Rossum: AI that reads invoices and automates document data entry",
+    "url": "https://rossum.ai",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://rossum.ai",
+   "https://rossum.ai/pricing",
+   "https://rossum.ai/customers",
+   "https://rossum.ai/case-studies",
+   "https://rossum.ai/partners"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "document"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://rossum.ai/pricing",
+    "quote": "Starter Starting at $18,000 per year For scale ups who need to automate data capture to keep growing Get A Quote Includes: Unlimited\u2026"
+   },
+   "free": {
+    "answer": true,
+    "url": "https://rossum.ai/pricing",
+    "quote": "How does the 14-day free trial work?"
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://rossum.ai",
+    "quote": "\u2026Customer Stories\u2026"
+   },
+   "result": {
+    "answer": true,
+    "url": "https://rossum.ai",
+    "quote": "Learn More Retail & CPG Manufacturing Logistics & Transportation Business Services Technology Health & Wellness How Wolt accelerated Accounts Payable AI automation and reduced error rates by 44% Increased efficiency 100K invoices every year Minizing mistakes 44% fewer error rates \u201cWith\u2026"
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://rossum.ai/pricing",
+    "quote": "That\u2019s why we\u2019ve built robust security measures right into our platform, and meet the highest industry standards (ISO 27001, SOC2, HIPAA, TX-RAMP,etc), ensuring the confidentiality of your documents."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://rossum.ai",
+    "quote": "\u2026audit trail\u2026"
+   },
+   "human_approval": {
+    "answer": true,
+    "url": "https://rossum.ai/pricing",
+    "quote": "\u2026human in the loop\u2026"
+   }
+  },
+  "score": 7,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://rossum.ai/partners",
+    "quote": "Rossum Partner Program - Join our Network Go to the content Go to main menu Get all the latest content on coupa.com , where you can also learn more about everything that Coupa offers."
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://rossum.ai/partners",
+   "quote": "Rossum Partner Program - Join our Network Go to the content Go to main menu Get all the latest content on coupa.com , where you can also learn more about everything that Coupa offers."
+  },
+  "rank": 12
+ },
+ {
+  "id": "writer-com",
+  "name": "Writer",
+  "owner": null,
+  "description": "AI agents for marketing content, customer support and operations in the enterprise",
+  "url": "https://writer.com",
+  "repo_url": null,
+  "license": null,
+  "industry": "Sales & marketing",
+  "jobs": [
+   "markets",
+   "content",
+   "support-tickets"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Writer: AI agents for marketing content, customer support and operations in the enterprise",
+    "url": "https://writer.com",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://writer.com",
+   "https://writer.com/pricing",
+   "https://writer.com/security",
+   "https://writer.com/trust",
+   "https://writer.com/privacy",
+   "https://writer.com/customers",
+   "https://writer.com/partners"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "marketing"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": true,
+    "url": "https://writer.com",
+    "quote": "Try for free Request a demo Product Models WRITER Agent Control Center Enterprise Brain WRITER for Slack\u2026"
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://writer.com",
+    "quote": "Customers Measurable outcomes from enterprise growth leaders See the case study See the case study WRITER Agent Your top performer\u2019s process becomes a team workflow WRITER is designed for marketing and revenue to scale work together, not solo."
+   },
+   "result": {
+    "answer": true,
+    "url": "https://writer.com/customers",
+    "quote": "\u202685% savings\u2026"
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": true,
+    "url": "https://writer.com/pricing",
+    "quote": "With WRITER, you retain full ownership of your data, and we take a zero data retention approach."
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://writer.com/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://writer.com/pricing",
+    "quote": "We adhere to global privacy laws and industry-recognized security standards with measures to help you meet your compliance obligations, including GDPR, HIPAA, SOC 2 Type II, and PCI."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://writer.com/security",
+    "quote": "Access controls Role-based permissions and least-privilege access helps ensure every action is appropriately authorized, while audit logs surface how Writer is used across your organization."
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 7,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://writer.com/partners",
+    "quote": "\u2026& support Hands-on training Enterprise Account Strategy Partner success & technical support Joint thought leadership Sandbox accounts for new opportunities Apply Now Technology partners Join our tech partner program and enhance the power of your platform Integrate enterprise-grade agentic AI content directly\u2026"
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://writer.com/partners",
+   "quote": "\u2026& support Hands-on training Enterprise Account Strategy Partner success & technical support Joint thought leadership Sandbox accounts for new opportunities Apply Now Technology partners Join our tech partner program and enhance the power of your platform Integrate enterprise-grade agentic AI content directly\u2026"
+  },
+  "rank": 13
  },
  {
   "id": "hkuds-vibe-trading",
@@ -294,8 +1833,8 @@
    "household"
   ],
   "type": "Agent",
-  "stars": 39825,
-  "star_gain_7d": 385,
+  "stars": 39832,
+  "star_gain_7d": 392,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -417,72 +1956,492 @@
    "listed_managers": [],
    "listed_resellers": []
   },
-  "rank": 3
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 14
  },
  {
-  "id": "db-aeon-joshu-oss",
-  "name": "joshu-oss",
-  "owner": "db-aeon",
-  "description": "Open source AI assistant based on Hermes",
-  "url": "https://www.joshu.me",
-  "repo_url": "https://github.com/db-aeon/joshu-oss",
-  "license": "NOASSERTION",
-  "industry": "General purpose",
+  "id": "clari-com",
+  "name": "Clari",
+  "owner": null,
+  "description": "AI that forecasts the sales pipeline and flags deals at risk",
+  "url": "https://www.clari.com",
+  "repo_url": null,
+  "license": null,
+  "industry": "Sales & marketing",
   "jobs": [
-   "assistant"
+   "finance-reports",
+   "crm"
   ],
   "type": "Agent",
-  "stars": 120,
-  "star_gain_7d": 0,
-  "momentum_basis": "measured",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
   "sources": [
-   "github"
+   "listed"
   ],
-  "mentions_14d": 1,
+  "mentions_14d": 2,
   "mention_links": [
    {
-    "source": "github",
-    "title": "db-aeon/joshu-oss",
-    "url": "https://github.com/db-aeon/joshu-oss",
-    "date": "2026-12-06"
+    "source": "listed",
+    "title": "Clari: AI that forecasts the sales pipeline and flags deals at risk",
+    "url": "https://www.clari.com",
+    "date": "2026-12-08"
    }
   ],
   "pages_checked": [
-   "https://github.com/db-aeon/joshu-oss/blob/main/README.md",
-   "https://www.joshu.me",
-   "https://www.joshu.me/security",
-   "https://www.joshu.me/privacy",
-   "https://www.joshu.me/docs"
+   "https://www.clari.com",
+   "https://www.clari.com/pricing",
+   "https://www.clari.com/security",
+   "https://www.clari.com/trust",
+   "https://www.clari.com/privacy",
+   "https://www.clari.com/docs",
+   "https://www.clari.com/customers",
+   "https://www.clari.com/case-studies",
+   "https://www.clari.com/changelog",
+   "https://www.clari.com/partners",
+   "https://www.clari.com/affiliates"
   ],
   "why": {
-   "kind": "GitHub repo",
-   "matched": "assistant",
-   "topics": [
-    "agentic-ai",
-    "hermes-agent"
-   ],
-   "job": "executive assistant"
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "sales"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": true,
+    "url": "https://www.clari.com/docs",
+    "quote": "Public documentation page"
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.clari.com",
+    "quote": "\u2026Customer Stories\u2026"
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.clari.com",
+    "quote": "01 97% FORECAST ACCURACY 02 360\u00b0 VIEW OF THE CUSTOMER 03 60% Less time to close a deal 04 30% Higher Sales Efficiency \"What it means to have a single source of truth to a RevOps person is essentially priceless."
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.clari.com/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://www.clari.com/security",
+    "quote": "SOC 2 Type 2 The Salesloft and Drift platform services undergo SOC 2 Type 2 examinations, which test our\u2026"
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": true,
+    "url": "https://www.clari.com",
+    "quote": "\u2026Human Review\u2026"
+   }
+  },
+  "score": 6,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://www.clari.com",
+    "quote": "\u2026Reports Events Helpful Customer Stories Company About Us Why Salesloft Leadership Newsroom Become a Partner - Careers Diversity \u00a9 2026 Salesloft, Inc."
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://www.clari.com/privacy",
+    "quote": "The identity of these third parties generally falls into categories such as cloud service providers, infrastructure providers, communication platforms, analytics providers, customer support tools, and other specialized service providers."
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.clari.com",
+   "quote": "\u2026Reports Events Helpful Customer Stories Company About Us Why Salesloft Leadership Newsroom Become a Partner - Careers Diversity \u00a9 2026 Salesloft, Inc."
+  },
+  "rank": 15
+ },
+ {
+  "id": "decagon-ai",
+  "name": "Decagon",
+  "owner": null,
+  "description": "AI agents for enterprise customer support",
+  "url": "https://decagon.ai",
+  "repo_url": null,
+  "license": null,
+  "industry": "Customer support",
+  "jobs": [
+   "support-tickets"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Decagon: AI agents for enterprise customer support",
+    "url": "https://decagon.ai",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://decagon.ai",
+   "https://decagon.ai/security",
+   "https://decagon.ai/privacy",
+   "https://decagon.ai/docs",
+   "https://decagon.ai/case-studies",
+   "https://decagon.ai/partners"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "customer support"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": true,
+    "url": "https://decagon.ai/docs",
+    "quote": "Public documentation page"
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://decagon.ai",
+    "quote": "See all customer stories I wanted a partner who was going to sit side by side with us and both guide us, but then also challenge us to think differently to create the future together."
+   },
+   "result": {
+    "answer": true,
+    "url": "https://decagon.ai",
+    "quote": "See all customer stories 70% chat and voice resolution 95% cost reduction $1M revenue from fully AI-handled conversations 3x increase in CSAT 80% deflection rate 65%\u2026"
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://decagon.ai/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://decagon.ai/security",
+    "quote": "Read more SOC 2 Type II GDPR CCPA HIPAA EU AI Act ISO 27001:2002 PCI DS 4.0.1 Visit our Trust Center Provide instant,\u2026"
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://decagon.ai/security",
+    "quote": "Audit logs Comprehensive, tamper-protected logs capture key events, from logins to unusual activity, accessible only to senior engineering leadership."
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 6,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://decagon.ai/partners",
+    "quote": "Become a partner Grow your business alongside ours Decagon connects to the models, data, and systems an enterprise already uses."
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://decagon.ai/partners",
+   "quote": "Become a partner Grow your business alongside ours Decagon connects to the models, data, and systems an enterprise already uses."
+  },
+  "rank": 16
+ },
+ {
+  "id": "eightfold-ai",
+  "name": "Eightfold",
+  "owner": null,
+  "description": "AI agents for recruiting, talent matching and hiring",
+  "url": "https://eightfold.ai",
+  "repo_url": null,
+  "license": null,
+  "industry": "HR & recruiting",
+  "jobs": [
+   "screen-applicants"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Eightfold: AI agents for recruiting, talent matching and hiring",
+    "url": "https://eightfold.ai",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://eightfold.ai",
+   "https://eightfold.ai/security",
+   "https://eightfold.ai/trust",
+   "https://eightfold.ai/customers",
+   "https://eightfold.ai/partners"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "hr"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://eightfold.ai",
+    "quote": "See all connectors Customers Customers Eightfold customers Customer stories Community 160+ hours saved in 2 months."
+   },
+   "result": {
+    "answer": true,
+    "url": "https://eightfold.ai",
+    "quote": "\u202630% faster\u2026"
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": true,
+    "url": "https://eightfold.ai/security",
+    "quote": "The Eightfold platform does not use identifiable customer data to train its models."
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://eightfold.ai/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://eightfold.ai/security",
+    "quote": "Get the details See the certifications No training on your identifiable data FedRAMP Moderate authorized 325+ NIST 800-53 controls SOC 2 Type II and four ISO certifications 48 hour vulnerability remediation from validated finding Human\u2026"
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": true,
+    "url": "https://eightfold.ai/security",
+    "quote": "\u2026authorized 325+ NIST 800-53 controls SOC 2 Type II and four ISO certifications 48 hour vulnerability remediation from validated finding Human in the loop, not automated hiring decisions Table of contents Your data Compliance Architecture Assurance Responsible AI Privacy Reviewers FAQ your data Your data stays yours."
+   }
+  },
+  "score": 6,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://eightfold.ai/partners",
+    "quote": "Log in to our Partner Portal Join our global network of talent partners Become a partner Eightfold is the agentic talent intelligence company that gives every HR leader, recruiter, and people manager the intelligence to see, develop, and deploy the full depth of talent around them."
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://eightfold.ai/partners",
+   "quote": "Log in to our Partner Portal Join our global network of talent partners Become a partner Eightfold is the agentic talent intelligence company that gives every HR leader, recruiter, and people manager the intelligence to see, develop, and deploy the full depth of talent around them."
+  },
+  "rank": 17
+ },
+ {
+  "id": "otter-ai",
+  "name": "Otter",
+  "owner": null,
+  "description": "AI meeting assistant that takes meeting notes and tracks follow-ups",
+  "url": "https://otter.ai",
+  "repo_url": null,
+  "license": null,
+  "industry": "General purpose",
+  "jobs": [
+   "inbox-calendar",
+   "meeting-notes",
+   "outreach"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Otter: AI meeting assistant that takes meeting notes and tracks follow-ups",
+    "url": "https://otter.ai",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://otter.ai",
+   "https://otter.ai/pricing",
+   "https://otter.ai/security",
+   "https://otter.ai/trust",
+   "https://otter.ai/privacy",
+   "https://otter.ai/docs",
+   "https://otter.ai/customers",
+   "https://otter.ai/case-studies",
+   "https://otter.ai/changelog",
+   "https://otter.ai/partners",
+   "https://otter.ai/affiliates"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "meeting"
   },
   "checks": {
    "pricing": {
     "answer": true,
-    "url": "https://www.joshu.me",
-    "quote": "$75 / month After your 7-day free trial."
+    "url": "https://otter.ai",
+    "quote": "\u2026$19.99/month\u2026"
    },
    "free": {
     "answer": true,
-    "url": "https://github.com/db-aeon/joshu-oss/blob/main/README.md",
-    "quote": "If you would rather not run a server, joshu.me hosts a box for you with a 14-day free trial."
+    "url": "https://otter.ai",
+    "quote": "View our blog Download Stay connected across devices Desktop app iOS app Android app Chrome extension Enterprise Pricing Schedule demo Log in Start for free Log in Menu Close Use Cases Something for everyone Sales Automatic follow-ups, notes capture, and CRM sync."
    },
    "docs": {
     "answer": true,
-    "url": "https://www.joshu.me/docs",
+    "url": "https://otter.ai/docs",
     "quote": "Public documentation page"
    },
    "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
+    "answer": true,
+    "url": "https://otter.ai",
+    "quote": "Resources Learn, explore, level up Resource Library Dig into case studies, webinars, guides, and more."
    },
    "result": {
     "answer": false,
@@ -490,18 +2449,161 @@
     "quote": null
    },
    "updated": {
-    "answer": true,
-    "url": "https://github.com/db-aeon/joshu-oss",
-    "quote": "Last code push 2026-12-06"
+    "answer": false,
+    "url": null,
+    "quote": null
    },
    "no_training": {
-    "answer": true,
-    "url": "https://www.joshu.me",
-    "quote": "We do not train models on your data."
+    "answer": false,
+    "url": null,
+    "quote": null
    },
    "security_page": {
     "answer": true,
-    "url": "https://www.joshu.me/security",
+    "url": "https://otter.ai/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://otter.ai/pricing",
+    "quote": "\u2026activity logs,\u2026"
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 6,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://otter.ai",
+    "quote": "Partnerships Build, resell, or refer customers as an Otter partner."
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://otter.ai/privacy",
+    "quote": "\u2026Information Information Received from Third Parties (such as your username and email address) Cloud service providers Providers of integrated third-party programs, apps, or platforms Contractual necessity."
+   },
+   "marketplaces": [
+    "Zapier"
+   ],
+   "bring_your_own": [
+    "MCP server"
+   ],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 18
+ },
+ {
+  "id": "salesforce-com",
+  "name": "Salesforce Agentforce",
+  "owner": null,
+  "description": "AI agents for sales, customer service and marketing inside Salesforce",
+  "url": "https://www.salesforce.com/agentforce/",
+  "repo_url": null,
+  "license": null,
+  "industry": "Sales & marketing",
+  "jobs": [
+   "support-tickets",
+   "content"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Salesforce Agentforce: AI agents for sales, customer service and marketing inside Salesforce",
+    "url": "https://www.salesforce.com/agentforce/",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.salesforce.com/agentforce/",
+   "https://www.salesforce.com",
+   "https://www.salesforce.com/pricing",
+   "https://www.salesforce.com/security",
+   "https://www.salesforce.com/trust",
+   "https://www.salesforce.com/privacy",
+   "https://www.salesforce.com/docs",
+   "https://www.salesforce.com/customers",
+   "https://www.salesforce.com/partners"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "sales"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": true,
+    "url": "https://www.salesforce.com/agentforce/",
+    "quote": "Try Salesforce for Free Back Try Salesforce for Free Explore free trial offers for Salesforce data, analytics, and CRM products \u2014 for any size business, in any industry."
+   },
+   "docs": {
+    "answer": true,
+    "url": "https://www.salesforce.com/docs",
+    "quote": "Public documentation page"
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.salesforce.com/agentforce/",
+    "quote": "Agentforce Builder Agentforce Voice Agentforce Dev Tools AgentExchange Regrello Customer Stories Use Cases Agentforce Pricing Sales Back Sales Boost pipeline, win rate, and revenue with Sales Cloud."
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.salesforce.com",
+    "quote": "Explore Data 360 System of Context Stat 30 % reduction in call handling time Source: Volkswagen customer story Learn more State of the Agentic Enterprise Report Give every human and AI agent trusted enterprise context Having access to data isn\u2019t enough."
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.salesforce.com/security",
     "quote": "Public security page / policy"
    },
    "certification": {
@@ -511,8 +2613,8 @@
    },
    "your_env": {
     "answer": true,
-    "url": "https://github.com/db-aeon/joshu-oss/blob/main/README.md",
-    "quote": "\u2026[Self-host\u2026"
+    "url": "https://www.salesforce.com/pricing",
+    "quote": "See all Analytics pricing MuleSoft Connect any app, data, or device \u2014 in the cloud or on-premises."
    },
    "audit_logs": {
     "answer": false,
@@ -525,33 +2627,451 @@
     "quote": null
    }
   },
-  "score": 7,
+  "score": 6,
   "get_it": {
    "reseller_program": {
+    "answer": true,
+    "url": "https://www.salesforce.com/agentforce/",
+    "quote": "About our partners AgentExchange (formerly AppExchange) Partner Agents Partner Apps Slack Solutions Implementation Partners Partner Program Pricing Back Pricing Find pricing options for each Salesforce product."
+   },
+   "referral_program": {
     "answer": false,
     "url": null,
     "quote": null
    },
-   "referral_program": {
-    "answer": true,
-    "url": "https://www.joshu.me",
-    "quote": "\u2026AI scheduling assistant Best AI executive assistants Lindy alternatives Company About News Affiliate program Contact Open source Portable Soul Works with Email Phone Desktop Gmail Outlook Google Calendar Calendly Slack Microsoft Teams Zoom Telegram WhatsApp Google Drive Dropbox Notion HubSpot Salesforce All connectors\u2026"
-   },
    "hosted_by_maker": {
     "answer": true,
-    "url": "https://www.joshu.me",
-    "quote": "\u2026executive assistant that does the work joshu Connectors Data Guides Manual News Pricing \u2605 120 Start free trial Open menu \u52a9\u624b Assistant in Japanese Joshu , the AI executive assistant that books the meeting ."
+    "url": "https://www.salesforce.com",
+    "quote": "Salesforce products used Agentforce Data Cloud Service Marketing Mulesoft Salesforce Platform Salesforce recognized as a Leader across 397 G2 Grid\u00ae Reports Salesforce leads the categories that define enterprise AI, from AI agent builders to customer support agents to AI SDRs."
    },
    "marketplaces": [],
    "bring_your_own": [
-    "Docker"
+    "MCP server",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "REST API"
    ],
    "self_host": true,
    "open_source": false,
    "listed_managers": [],
    "listed_resellers": []
   },
-  "rank": 4
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.salesforce.com/agentforce/",
+   "quote": "About our partners AgentExchange (formerly AppExchange) Partner Agents Partner Apps Slack Solutions Implementation Partners Partner Program Pricing Back Pricing Find pricing options for each Salesforce product."
+  },
+  "rank": 19
+ },
+ {
+  "id": "spellbook-legal",
+  "name": "Spellbook",
+  "owner": null,
+  "description": "AI assistant that drafts and reviews contracts for lawyers",
+  "url": "https://www.spellbook.legal",
+  "repo_url": null,
+  "license": null,
+  "industry": "Legal",
+  "jobs": [
+   "contracts"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Spellbook: AI assistant that drafts and reviews contracts for lawyers",
+    "url": "https://www.spellbook.legal",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.spellbook.legal",
+   "https://www.spellbook.legal/pricing",
+   "https://www.spellbook.legal/security",
+   "https://www.spellbook.legal/changelog",
+   "https://www.spellbook.legal/partners"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "contract"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": true,
+    "url": "https://www.spellbook.legal/pricing",
+    "quote": "Rebecca Gwilt, Co-founder, Elevare Law Start free trial Start free trial Associate \u200b One instruction, every document Draft and redline across a whole document set at once, without formatting breaking along the way."
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.spellbook.legal",
+    "quote": "\u2026Customer Stories\u2026"
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.spellbook.legal",
+    "quote": "$21M One customer\u2019s legal savings Keep contract work in-house Save on outside counsel \u200b 4\u00d7 Faster contract turnaround Deals close in days, not weeks Sign deals faster \u200b 100 Contracts per lawyer,\u2026"
+   },
+   "updated": {
+    "answer": true,
+    "url": "https://www.spellbook.legal/changelog",
+    "quote": "Back to page Blog Latest from Spellbook December 4, 2026 A Contract Renaissance: Behind the new Brand This week, we stepped into a new identity for Spellbook, inspired by the deep history of contracts and the fantasy worlds that sparked our name."
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.spellbook.legal/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://www.spellbook.legal/security",
+    "quote": "Back to page Enterprise-grade security for law firms and in-house legal teams SOC 2 Type II HIPAA GDPR EU AI ACT TX-RAMP Level 2 Learn more in the Trust Center \u200b Learn more in the Trust\u2026"
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 6,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://www.spellbook.legal",
+    "quote": "Customers Company Back Company Careers News & Press Contact Us Join our community Become a Partner Academic Partnerships Featured Blog Watch Kate run through Comprehensive Reviews Login Login Book a demo Book a demo Start using Spellbook today Need to discuss your specific use case?"
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://www.spellbook.legal/pricing",
+    "quote": "Rebecca Gwilt, Co-founder, Elevare Law Start free trial Start free trial Associate \u200b One instruction, every document Draft and redline across a whole document set at once, without formatting breaking along the way."
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.spellbook.legal",
+   "quote": "Customers Company Back Company Careers News & Press Contact Us Join our community Become a Partner Academic Partnerships Featured Blog Watch Kate run through Comprehensive Reviews Login Login Book a demo Book a demo Start using Spellbook today Need to discuss your specific use case?"
+  },
+  "rank": 20
+ },
+ {
+  "id": "synthflow-ai",
+  "name": "Synthflow",
+  "owner": null,
+  "description": "AI voice agents that answer calls, book appointments and qualify leads",
+  "url": "https://synthflow.ai",
+  "repo_url": null,
+  "license": null,
+  "industry": "Sales & marketing",
+  "jobs": [
+   "inbox-calendar",
+   "find-leads"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Synthflow: AI voice agents that answer calls, book appointments and qualify leads",
+    "url": "https://synthflow.ai",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://synthflow.ai",
+   "https://synthflow.ai/pricing",
+   "https://synthflow.ai/security",
+   "https://synthflow.ai/privacy",
+   "https://synthflow.ai/partners"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "appointments"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://synthflow.ai",
+    "quote": "\u2026Customer story\u2026"
+   },
+   "result": {
+    "answer": true,
+    "url": "https://synthflow.ai/security",
+    "quote": "Routine voice requests automated Up to 65% Up to 65% of routine voice requests automated across Freshworks deployments, with a 75% reduction in wait times Stores in the US, on Zoom Phone 700+ Synthflow\u2019s AI voice agents answer customer\u2026"
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": true,
+    "url": "https://synthflow.ai/security",
+    "quote": "Synthflow does not use customer data, including conversation data and customer\u2011provided knowledge, to train its AI models."
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://synthflow.ai/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://synthflow.ai",
+    "quote": "SOC 2 Type II Audited An independent audit of how Synthflow keeps data safe, tested over time."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://synthflow.ai/security",
+    "quote": "6801 Bank and lender customers\u2019 financial data SOC 2 Type 2 report, encryption, access controls, audit logs Your safeguards program; oversight of service providers Synthflow\u2019s SOC 2 Type 2 report, ISO/IEC 27001 certificate and agreements show its controls, and the table shows who owns each duty in a deployment."
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 6,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://synthflow.ai/partners",
+    "quote": "Partner Program\u2026"
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://synthflow.ai/partners",
+    "quote": "Resellers and system integrators CX Providers Solution Partners Managed services Consultancies Resellers and system integrators deliver Synthflow as part of broader customer experience or automation projects."
+   },
+   "marketplaces": [
+    "Zapier"
+   ],
+   "bring_your_own": [
+    "MCP server",
+    "REST API"
+   ],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://synthflow.ai/partners",
+   "quote": "Partner Program\u2026"
+  },
+  "rank": 21
+ },
+ {
+  "id": "tipalti-com",
+  "name": "Tipalti",
+  "owner": null,
+  "description": "AI-powered accounts payable, invoices and supplier payments",
+  "url": "https://tipalti.com",
+  "repo_url": null,
+  "license": null,
+  "industry": "Finance",
+  "jobs": [
+   "markets",
+   "bills",
+   "invoices"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Tipalti: AI-powered accounts payable, invoices and supplier payments",
+    "url": "https://tipalti.com",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://tipalti.com",
+   "https://tipalti.com/pricing",
+   "https://tipalti.com/privacy",
+   "https://tipalti.com/customers"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "accounts payable"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://tipalti.com/pricing",
+    "quote": "Plans starting at $99 /month Includes unlimited users, a self-service supplier portal, and core automation features Additional\u2026"
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://tipalti.com",
+    "quote": "\u2026Customer Stories\u2026"
+   },
+   "result": {
+    "answer": true,
+    "url": "https://tipalti.com",
+    "quote": "I\u2019m so glad we rolled out Tipalti.\u201d Dayane Piassi Casagrande Senior AP Accountant Read Story Explore all Stories Proven business impact Up to 80% reduction in time spent managing payables $100B+ total payment volume annually $31k+ average monthly customer savings Result is based on a survey of Tipalti\u2026"
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": true,
+    "url": "https://tipalti.com/privacy",
+    "quote": "We do not use your personal information to train generalized large language models."
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://tipalti.com/pricing",
+    "quote": "\u2026across 62 countries against 3,000+ rules Full audit trails OFAC/AML screening Fraud detection SOC 2 Type II SAML/SSO Add-on Modules End-to-end automation for finance operations with these additional modules: Expenses Procurement Treasury Request a Quote Automation Pays."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://tipalti.com/pricing",
+    "quote": "\u2026compliance: US, UK, EU, and Canada Validate tax IDs across 62 countries against 3,000+ rules Full audit trails OFAC/AML screening Fraud detection SOC 2 Type II SAML/SSO Add-on Modules End-to-end automation for finance operations with these additional modules: Expenses Procurement Treasury Request a Quote Automation\u2026"
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 6,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://tipalti.com",
+    "quote": "\u2026Ratings & Reviews Tipalti Insiders Program For Partners Empower your clients with automation Become a Partner Partner Portal Learning Center Insights and tools to elevate your expertise Blog Resources & Guides Webinars & Events Payee FAQs Customer stories Create Music Group \u201cA primary benefit of joining Create is your\u2026"
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://tipalti.com",
+   "quote": "\u2026Ratings & Reviews Tipalti Insiders Program For Partners Empower your clients with automation Become a Partner Partner Portal Learning Center Insights and tools to elevate your expertise Blog Resources & Guides Webinars & Events Payee FAQs Customer stories Create Music Group \u201cA primary benefit of joining Create is your\u2026"
+  },
+  "rank": 22
  },
  {
   "id": "sipeed-picoclaw",
@@ -683,7 +3203,1797 @@
    "listed_managers": [],
    "listed_resellers": []
   },
-  "rank": 5
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 23
+ },
+ {
+  "id": "ibuilder-massing",
+  "name": "massing",
+  "owner": "ibuilder",
+  "description": "Open, self-hosted, IFC-native AEC platform: web BIM viewer + modeling, a ~100-module GC portal (RFIs, pay apps, CPM, construction accounting \u2014 double-entry GL/WIP \u2192 QuickBooks, e-sign), AI assist, IDS authoring, estimating + embodied carbon, a development proforma, and operate/dispose (CMMS, facility condition, rent roll, waterfall).",
+  "url": "https://massing.build",
+  "repo_url": "https://github.com/ibuilder/massing",
+  "license": "MIT",
+  "industry": "Finance",
+  "jobs": [
+   "rfps",
+   "books",
+   "paperwork"
+  ],
+  "type": "Agent",
+  "stars": 144,
+  "star_gain_7d": 6,
+  "momentum_basis": "estimated",
+  "sources": [
+   "github"
+  ],
+  "mentions_14d": 1,
+  "mention_links": [
+   {
+    "source": "github",
+    "title": "ibuilder/massing",
+    "url": "https://github.com/ibuilder/massing",
+    "date": "2026-12-02"
+   }
+  ],
+  "pages_checked": [
+   "https://github.com/ibuilder/massing/blob/main/README.md",
+   "https://github.com/ibuilder/massing/blob/main/SECURITY.md",
+   "https://massing.build"
+  ],
+  "why": {
+   "kind": "GitHub repo",
+   "matched": "ai",
+   "topics": [],
+   "job": "rfis"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": true,
+    "url": "https://github.com/ibuilder/massing",
+    "quote": "Open-source license: MIT (free to use)"
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "result": {
+    "answer": true,
+    "url": "https://massing.build",
+    "quote": "Deferring advanced features rather than deleting them measures 30\u201350% faster first-task completion (Nielsen Norman Group)."
+   },
+   "updated": {
+    "answer": true,
+    "url": "https://github.com/ibuilder/massing",
+    "quote": "Last code push 2026-12-02"
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://github.com/ibuilder/massing/blob/main/SECURITY.md",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": true,
+    "url": "https://github.com/ibuilder/massing/blob/main/README.md",
+    "quote": "\u2026self-hosted,\u2026"
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://github.com/ibuilder/massing/blob/main/SECURITY.md",
+    "quote": "Left unset the endpoint stays open (rate-limited, size-capped, and every audit row it writes records signature verified: false ) \u2014 it is the one anonymous surface that writes to the audit trail."
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 6,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "MCP server",
+    "Claude Code",
+    "Docker",
+    "Python package",
+    "npm package"
+   ],
+   "self_host": true,
+   "open_source": true,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 24
+ },
+ {
+  "id": "copy-ai",
+  "name": "Copy.ai",
+  "owner": null,
+  "description": "AI agents that run go-to-market outreach and marketing campaigns",
+  "url": "https://www.copy.ai",
+  "repo_url": null,
+  "license": null,
+  "industry": "Sales & marketing",
+  "jobs": [
+   "markets",
+   "outreach",
+   "content"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Copy.ai: AI agents that run go-to-market outreach and marketing campaigns",
+    "url": "https://www.copy.ai",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.copy.ai",
+   "https://www.copy.ai/pricing",
+   "https://www.copy.ai/security",
+   "https://www.copy.ai/case-studies",
+   "https://www.copy.ai/changelog"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "outreach"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://www.copy.ai/pricing",
+    "quote": "\u2026$29/mo\u2026"
+   },
+   "free": {
+    "answer": true,
+    "url": "https://www.copy.ai",
+    "quote": "\u2026Approach for Getting Rid of GTM Bloat AI Copilots & The Illusion of Progress Login Contact Sales Try for free Goodbye AI Copilots Goodbye Point Solutions The First AI-Native GTM Platform Infuse AI across your go-to-market engine with a single platform \u2014 not dozens of copilots and point solutions."
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.copy.ai/case-studies",
+    "quote": "Case Studies Platform Overview How it Works Platform Components Powering GTM AI Workflows What are Workflows?"
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": true,
+    "url": "https://www.copy.ai/security",
+    "quote": "Download Our SOC 2 Report Now Download Our SOC 2 Report Now Contact Sales We don't train on your data Your prompts and ideas fuel your success, not our AI models."
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.copy.ai/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 5,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "Cursor"
+   ],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 25
+ },
+ {
+  "id": "digits-com",
+  "name": "Digits",
+  "owner": null,
+  "description": "AI accounting that does the bookkeeping and closes the books",
+  "url": "https://digits.com",
+  "repo_url": null,
+  "license": null,
+  "industry": "Finance",
+  "jobs": [
+   "books",
+   "bills",
+   "invoices"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Digits: AI accounting that does the bookkeeping and closes the books",
+    "url": "https://digits.com",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://digits.com",
+   "https://digits.com/pricing",
+   "https://digits.com/security",
+   "https://digits.com/customers",
+   "https://digits.com/case-studies",
+   "https://digits.com/partners"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "accounting"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://digits.com",
+    "quote": "\u2026News and all things business finance AI-Native Accounting Exploring AI's impact on accounting Case Studies Real results, powered by Digits Between Two Founders Fernside chats with founders Help Center Use Digits with ease Pricing Sign in Get started Sign in Why Digits?"
+   },
+   "result": {
+    "answer": true,
+    "url": "https://digits.com/customers",
+    "quote": "Case Studies How Adept: Accounting Principles & Solutions Reduced Bookkeeping by 75% with Digits Adept: Accounting Principles & Solutions replaced time-intensive bookkeeping with Digits, cutting manual workload by 75%."
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://digits.com/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://digits.com/pricing",
+    "quote": "Your data is protected with SOC 2 Type II controls, encryption in transit and at rest, and a dedicated encryption key per organization."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://digits.com/pricing",
+    "quote": "Their work sits in the same audit trail as your team\u2019s, ready for you to approve."
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 5,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 26
+ },
+ {
+  "id": "gong-io",
+  "name": "Gong",
+  "owner": null,
+  "description": "AI that records sales calls, writes the notes and flags deals at risk",
+  "url": "https://www.gong.io",
+  "repo_url": null,
+  "license": null,
+  "industry": "Sales & marketing",
+  "jobs": [],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Gong: AI that records sales calls, writes the notes and flags deals at risk",
+    "url": "https://www.gong.io",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.gong.io",
+   "https://www.gong.io/pricing",
+   "https://www.gong.io/security",
+   "https://www.gong.io/customers",
+   "https://www.gong.io/case-studies"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "sales"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.gong.io",
+    "quote": "Book a demo Explore the platform Trusted by 5,000+ revenue teams Winning GTM teams run on Gong Play video: Anthropic Customer Story - Homepage 64% increase in productivity 46% decrease in ramp time Gong is the easy button\u2026"
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.gong.io",
+    "quote": "Tips and tricks December 4, 2026 GongCue: a small model that makes fast, reliable decisions about sales conversations GongCue is Gong\u2019s 9B decision model for fast, calibrated analysis of sales calls, with evidence lines and roughly 11\u00d7 faster multi-question processing."
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": true,
+    "url": "https://www.gong.io/security",
+    "quote": "Understand how insights are generated \u2014 and trust that your data is never used to train generative models."
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.gong.io/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://www.gong.io/security",
+    "quote": "See our certifications SOC 2 (Type 2) Service Controls ISO/IEC 42001:2023 Artificial Intelligence Management System ISO/IEC 27001:2022 Information Security Management System (ISMS) ISO/IEC 27017 Information security controls\u2026"
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 5,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://www.gong.io/security",
+    "quote": "\u2026SOC 2 (Type 2) Service Controls ISO/IEC 42001:2023 Artificial Intelligence Management System ISO/IEC 27001:2022 Information Security Management System (ISMS) ISO/IEC 27017 Information security controls for cloud services ISO/IEC 27018 Protection of PII in public clouds acting as PII processors ISO/IEC 27701 Privacy\u2026"
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "MCP server"
+   ],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 27
+ },
+ {
+  "id": "harvey-ai",
+  "name": "Harvey",
+  "owner": null,
+  "description": "AI assistant for legal work, contracts and due diligence",
+  "url": "https://www.harvey.ai",
+  "repo_url": null,
+  "license": null,
+  "industry": "Legal",
+  "jobs": [
+   "contracts",
+   "diligence",
+   "compliance"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Harvey: AI assistant for legal work, contracts and due diligence",
+    "url": "https://www.harvey.ai",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.harvey.ai",
+   "https://www.harvey.ai/pricing",
+   "https://www.harvey.ai/security",
+   "https://www.harvey.ai/privacy",
+   "https://www.harvey.ai/customers"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "legal"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.harvey.ai",
+    "quote": "Claudia Junker General Counsel Deutsche Telekom AG Customer Story \u2192 \u201c What we have seen at Reed Smith with :Harvey: is by far the most successful firm technology adoption story I have ever been a part of."
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": true,
+    "url": "https://www.harvey.ai/pricing",
+    "quote": "Harvey doesn't use inputs, outputs or uploaded documents to train underlying models."
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.harvey.ai/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://www.harvey.ai",
+    "quote": "More About Security SOC2 II Details \u2192 CCPA Details \u2192 GDPR Details \u2192 AIUC-1 Details \u2192 FedRAMP Class D Details \u2192 ISO 27001 Details \u2192 ISO 27701 Details \u2192 ISO 42001 Details \u2192 Unlock Professional Class AI for Your Organization Request a Demo Copyright \u00a9 2026 Harvey AI Corporation."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://www.harvey.ai",
+    "quote": "We include all default controls that enterprise teams expect: SAML SSO, audit logs, IP allow-listing, data lifecycle management, and more."
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 5,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "MCP server"
+   ],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 28
+ },
+ {
+  "id": "hubspot-com",
+  "name": "HubSpot Breeze",
+  "owner": null,
+  "description": "AI agents that qualify leads, answer customer support questions and keep the CRM current",
+  "url": "https://www.hubspot.com/products/artificial-intelligence",
+  "repo_url": null,
+  "license": null,
+  "industry": "Sales & marketing",
+  "jobs": [
+   "find-leads",
+   "support-tickets",
+   "crm"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "HubSpot Breeze: AI agents that qualify leads, answer customer support questions and keep the CRM current",
+    "url": "https://www.hubspot.com/products/artificial-intelligence",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.hubspot.com/products/artificial-intelligence",
+   "https://www.hubspot.com",
+   "https://www.hubspot.com/pricing",
+   "https://www.hubspot.com/security",
+   "https://www.hubspot.com/privacy",
+   "https://www.hubspot.com/customers",
+   "https://www.hubspot.com/case-studies",
+   "https://www.hubspot.com/partners",
+   "https://www.hubspot.com/affiliates"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "leads"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.hubspot.com/products/artificial-intelligence",
+    "quote": "Learn more about why how HubSpot\u2019s solution is different Case Studies Explore examples of companies like yours from all over the globe that use HubSpot to unite their teams, empower their businesses, and grow better."
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.hubspot.com/products/artificial-intelligence",
+    "quote": "After just one year, HubSpot customers acquire 129% more leads, close 36% more deals, and see a 37% improvement in ticket closure rates."
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.hubspot.com/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://www.hubspot.com/products/artificial-intelligence",
+    "quote": "We validate our safeguards through regular penetration testing, vulnerability scans, and independent security audits such as SOC 2 Type 2."
+   },
+   "your_env": {
+    "answer": true,
+    "url": "https://www.hubspot.com/privacy",
+    "quote": "\u2026services; or (iii) when an individual visits a customer\u2019s website, if the customer\u2019s website is self-hosted, if the customer uses our plug-ins, and the customer uses HubSpot scripts and content (such as embedded forms).; or (iv) third-party features and content from other companies."
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 5,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://www.hubspot.com/products/artificial-intelligence",
+    "quote": "Sustainability Community & Events UNBOUND Event Webinars HubSpot Community HubSpot User Groups Partners Solutions Partner Program Technology Partner Program Affiliate Partner Program Education Partner Program Startup Partner Program Education The Loop Marketing Playbook What Is Inbound Marketing?"
+   },
+   "referral_program": {
+    "answer": true,
+    "url": "https://www.hubspot.com/products/artificial-intelligence",
+    "quote": "\u2026target=\" blank\" rel=\"noopener noreferrer\" HubSpot for Startups opens in a new tab HubSpot for Startups Affiliate Program\" Affiliate Program Affiliate Program Facebook Instagram Youtube Twitter Linkedin Reddit Tiktok Copyright \u00a9 2026 HubSpot, Inc."
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://www.hubspot.com",
+    "quote": "\u2026Contact Us Investor Relations Management Team Back Get a demo of HubSpot's premium software Get started free with HubSpot's free tools Menu Close Search Products Products The HubSpot Customer Platform All of HubSpot's marketing, sales, and customer service software on one agentic platform."
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": true,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.hubspot.com/products/artificial-intelligence",
+   "quote": "Sustainability Community & Events UNBOUND Event Webinars HubSpot Community HubSpot User Groups Partners Solutions Partner Program Technology Partner Program Affiliate Partner Program Education Partner Program Startup Partner Program Education The Loop Marketing Playbook What Is Inbound Marketing?"
+  },
+  "rank": 29
+ },
+ {
+  "id": "ironcladapp-com",
+  "name": "Ironclad",
+  "owner": null,
+  "description": "AI contracts assistant that reviews, redlines and manages contracts",
+  "url": "https://ironcladapp.com",
+  "repo_url": null,
+  "license": null,
+  "industry": "Legal",
+  "jobs": [
+   "contracts"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Ironclad: AI contracts assistant that reviews, redlines and manages contracts",
+    "url": "https://ironcladapp.com",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://ironcladapp.com",
+   "https://ironcladapp.com/pricing",
+   "https://ironcladapp.com/security",
+   "https://ironcladapp.com/trust",
+   "https://ironcladapp.com/privacy",
+   "https://ironcladapp.com/docs",
+   "https://ironcladapp.com/customers",
+   "https://ironcladapp.com/case-studies",
+   "https://ironcladapp.com/changelog",
+   "https://ironcladapp.com/partners",
+   "https://ironcladapp.com/affiliates"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "contract"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": true,
+    "url": "https://ironcladapp.com/docs",
+    "quote": "Public documentation page"
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://ironcladapp.com",
+    "quote": "Customer Stories The best companies build on Ironclad."
+   },
+   "result": {
+    "answer": true,
+    "url": "https://ironcladapp.com/pricing",
+    "quote": "\u2026that\u2019s been cool.\u201d Daniela Lagoteta Legal and Compliance Analyst at Rippling \u201cWith Ironclad\u2019s Smart Import, uploading legacy contracts is 40-50% faster and we get 2-3 times more contract data than before.\u201d Gal Bruck Legal Consultant at Demostack \u201cThe majority of NDAs moved to using our template with no review needed."
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://ironcladapp.com/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://ironcladapp.com/security",
+    "quote": "SOC 1 & SOC 2 Type II Routine audits to receive a certified 3rd party SOC 1 & SOC 2 Type II report."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 5,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "Docker"
+   ],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 30
+ },
+ {
+  "id": "usemotion-com",
+  "name": "Motion",
+  "owner": null,
+  "description": "AI assistant that plans your calendar, tasks and meetings",
+  "url": "https://www.usemotion.com",
+  "repo_url": null,
+  "license": null,
+  "industry": "General purpose",
+  "jobs": [
+   "inbox-calendar"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Motion: AI assistant that plans your calendar, tasks and meetings",
+    "url": "https://www.usemotion.com",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.usemotion.com",
+   "https://www.usemotion.com/pricing",
+   "https://www.usemotion.com/security",
+   "https://www.usemotion.com/privacy"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "calendar"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": true,
+    "url": "https://www.usemotion.com",
+    "quote": "Try Motion for free Try Motion for free Start your free trial."
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.usemotion.com",
+    "quote": "Stop babysitting your project list and chasing your team for updates Projects in Motion get done 32% faster by eliminating idle time between tasks."
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": true,
+    "url": "https://www.usemotion.com/security",
+    "quote": "Additionally, our third-party LLM providers, including OpenAI, do not use your inputs or outputs to train or improve their models."
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.usemotion.com/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://www.usemotion.com",
+    "quote": "Try Motion for free Enterprise Grade Security Your data is fully private and secure We are SOC 2 Type 2 compliant, ensuring the highest security standards through an independent audit by a top security firm."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 5,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://www.usemotion.com/security",
+    "quote": "Logging and Monitoring We actively monitor and log various cloud services."
+   },
+   "marketplaces": [
+    "Zapier"
+   ],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 31
+ },
+ {
+  "id": "responsive-io",
+  "name": "Responsive",
+  "owner": null,
+  "description": "AI agents that answer RFPs, RFIs and security questionnaires",
+  "url": "https://www.responsive.io",
+  "repo_url": null,
+  "license": null,
+  "industry": "Security",
+  "jobs": [
+   "rfps",
+   "security-questionnaires"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Responsive: AI agents that answer RFPs, RFIs and security questionnaires",
+    "url": "https://www.responsive.io",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.responsive.io",
+   "https://www.responsive.io/pricing",
+   "https://www.responsive.io/security",
+   "https://www.responsive.io/partners"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "rfps"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": true,
+    "url": "https://www.responsive.io/pricing",
+    "quote": "Is a free trial available?"
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.responsive.io",
+    "quote": "Contact us Ask AI for a summary of Responsive Platform Overview Responsive AI Integrations Security Professional Services Customer Stories Build vs Buy Solutions RFPs Proposals DDQs Security Questionnaires RFIs RFQs AI RFP Software\u2026"
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.responsive.io",
+    "quote": "\u2026collaborative workflows so you can deliver winning responses to RFXs, questionnaires, and assessments 80% faster."
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.responsive.io/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://www.responsive.io/security",
+    "quote": "GDPR Compliant AICPA SOC2 Compliant ISO 27001 Certified ISO 27701 Certified ISO 42001 Certified CCPA Compliant STAR Level 1 Compliant Standards you can feel good about Security is in our DNA Your data\u2019s security is our top priority."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 5,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://www.responsive.io/partners",
+    "quote": "Become a partner Better together for the customers we share Why partner with Responsive?"
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.responsive.io/partners",
+   "quote": "Partner Programs Responsive Platform Solutions Pricing Enterprise Resources Log in Contact sales Request\u2026"
+  },
+  "rank": 32
+ },
+ {
+  "id": "vic-ai",
+  "name": "Vic.ai",
+  "owner": null,
+  "description": "AI that processes invoices and automates accounts payable",
+  "url": "https://www.vic.ai",
+  "repo_url": null,
+  "license": null,
+  "industry": "Finance",
+  "jobs": [
+   "invoices",
+   "bills"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Vic.ai: AI that processes invoices and automates accounts payable",
+    "url": "https://www.vic.ai",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.vic.ai",
+   "https://www.vic.ai/pricing",
+   "https://www.vic.ai/trust",
+   "https://www.vic.ai/customers",
+   "https://www.vic.ai/partners"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "invoices"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.vic.ai",
+    "quote": "Read More Learn Case Studies Datasheets Guides Videos Podcasts Glossary Connect Webinars Events Blog The future of finance is autonomous."
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.vic.ai",
+    "quote": "See if you're a good fit for Vic.ai 5 X Faster invoice processing 85 % No-touch rate by month 6 99 % Invoice accuracy rate without coding\u2026"
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.vic.ai/trust",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://www.vic.ai/trust",
+    "quote": "We maintain SOC 1 Type II and SOC 2 Type II certifications, and follow strict encryption, role-based access, and data-governance controls that align with industry requirements."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://www.vic.ai/trust",
+    "quote": "Vic.ai follows least-privileged access, role-based permissions, short-lived access tokens, encrypted VPN for elevated access, and continuous audit logging through AWS CloudTrail."
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 5,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://www.vic.ai",
+    "quote": "Read More Become a Partner News Vic.ai launches VicCard 2.0."
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.vic.ai",
+   "quote": "Read More Become a Partner News Vic.ai launches VicCard 2.0."
+  },
+  "rank": 33
+ },
+ {
+  "id": "ziphq-com",
+  "name": "Zip",
+  "owner": null,
+  "description": "AI agents for procurement intake, vendors and purchase orders",
+  "url": "https://ziphq.com",
+  "repo_url": null,
+  "license": null,
+  "industry": "General purpose",
+  "jobs": [
+   "purchasing",
+   "paperwork"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Zip: AI agents for procurement intake, vendors and purchase orders",
+    "url": "https://ziphq.com",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://ziphq.com",
+   "https://ziphq.com/trust",
+   "https://ziphq.com/customers",
+   "https://ziphq.com/partners"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "procurement"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://ziphq.com/customers",
+    "quote": "Customer stories Zip Spend Signal podcast: How Harvey automates 80% of tactical procurement \u2192 Products Solutions\u2026"
+   },
+   "result": {
+    "answer": true,
+    "url": "https://ziphq.com",
+    "quote": "OpenAI builds AI-first procurement Read the story 70% reduction time $125M supported savings from renewals $5B+ in real-time spend visibility Dollar Tree\u2026"
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://ziphq.com/trust",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://ziphq.com",
+    "quote": "Best in Business LinkedIn Top Startups Audit-ready, out of the box SOC 1 Type 2 SOC 2 Type 2 EU-US DPF GDPR ISO27001 See the latest from Zip Report Forrester TEI study finds Zip delivered\u2026"
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://ziphq.com/trust",
+    "quote": "Customer Audit Logs Audit logs are maintained in the Zip dashboard for customer actions and include the date, user, action, and target of the action."
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 5,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": true,
+    "url": "https://ziphq.com/partners",
+    "quote": "Become a referral partner How the referral program works Submit Zip reviews within days You get exclusivity Zip runs the deal You get paid Proof beats promises Provide your client with a reliable AI platform with a proven track record."
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://ziphq.com/partners",
+   "quote": "Become a referral partner Partner portal login Refer a client, earn 20% of their Year 1 ACV You make the introduction."
+  },
+  "rank": 34
+ },
+ {
+  "id": "debpalash-voicestudio",
+  "name": "VoiceStudio",
+  "owner": "debpalash",
+  "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+  "url": "https://voicestudio.sh",
+  "repo_url": "https://github.com/debpalash/VoiceStudio",
+  "license": "AGPL-3.0",
+  "industry": "General purpose",
+  "jobs": [
+   "meeting-notes"
+  ],
+  "type": "Agent",
+  "stars": 124596,
+  "star_gain_7d": 3591,
+  "momentum_basis": "estimated",
+  "sources": [
+   "github"
+  ],
+  "mentions_14d": 1,
+  "mention_links": [
+   {
+    "source": "github",
+    "title": "debpalash/VoiceStudio",
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://github.com/debpalash/VoiceStudio/blob/main/README.md",
+   "https://voicestudio.sh",
+   "https://voicestudio.sh/privacy",
+   "https://voicestudio.sh/docs",
+   "https://voicestudio.sh/partners"
+  ],
+  "why": {
+   "kind": "GitHub repo",
+   "matched": "ai",
+   "topics": [],
+   "job": "transcription"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://voicestudio.sh",
+    "quote": "\u2026125K GitHub stars 596K Downloads 103K Docker pulls Go Pro Commercial License Batch dubbing Watch folders Remote GPU workers Pro List price: $ 199 Launch price: $ 99 per user / year Lifetime List price: $ 499 Launch price: $ 199 per user \u00b7 one-time Try free for 7 days Compare plans Little questions, short answers."
+   },
+   "free": {
+    "answer": true,
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "quote": "Open-source license: AGPL-3.0 (free to use)"
+   },
+   "docs": {
+    "answer": true,
+    "url": "https://github.com/debpalash/VoiceStudio/blob/main/README.md",
+    "quote": "With a coding agent (Claude Code, Codex, Cursor, \u2026), paste: text Install the VoiceStudio app on this device and verify it works, following https://github.com/debpalash/VoiceStudio/blob/main/docs/install/agent.md Upgrading from 0.5.3 or older (the Tauri app)?"
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": true,
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "quote": "Last code push 2026-12-08"
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": true,
+    "url": "https://github.com/debpalash/VoiceStudio/blob/main/README.md",
+    "quote": "\u2026href=\"https://github.com/debpalash/VoiceStudio/pkgs/container/voicestudio\" Run locally on the CPU (Bash) sh export OMNIVOICE API KEY=\"$(openssl rand -hex 32)\" docker run -d\u2026"
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 5,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://voicestudio.sh/partners",
+    "quote": "Partners: integrate, sponsor and resell VoiceStudio Skip to content VoiceStudio ."
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Docker",
+    "npm package"
+   ],
+   "self_host": true,
+   "open_source": true,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 35
+ },
+ {
+  "id": "bilawalsidhu-gods-eye-view",
+  "name": "gods-eye-view",
+  "owner": "bilawalsidhu",
+  "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
+  "url": "https://godseyeview.ai/",
+  "repo_url": "https://github.com/bilawalsidhu/gods-eye-view",
+  "license": "NOASSERTION",
+  "industry": "Browser & computer use",
+  "jobs": [
+   "travel"
+  ],
+  "type": "Agent",
+  "stars": 68576,
+  "star_gain_7d": 2844,
+  "momentum_basis": "estimated",
+  "sources": [
+   "github"
+  ],
+  "mentions_14d": 1,
+  "mention_links": [
+   {
+    "source": "github",
+    "title": "bilawalsidhu/gods-eye-view",
+    "url": "https://github.com/bilawalsidhu/gods-eye-view",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://github.com/bilawalsidhu/gods-eye-view/blob/main/README.md",
+   "https://github.com/bilawalsidhu/gods-eye-view/blob/main/SECURITY.md",
+   "https://godseyeview.ai",
+   "https://godseyeview.ai/privacy"
+  ],
+  "why": {
+   "kind": "GitHub repo",
+   "matched": "ai",
+   "topics": [],
+   "job": "flight"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": true,
+    "url": "https://github.com/bilawalsidhu/gods-eye-view/blob/main/README.md",
+    "quote": "Six have a free tier."
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": true,
+    "url": "https://github.com/bilawalsidhu/gods-eye-view",
+    "quote": "Last code push 2026-12-08"
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://github.com/bilawalsidhu/gods-eye-view/blob/main/SECURITY.md",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": true,
+    "url": "https://github.com/bilawalsidhu/gods-eye-view/blob/main/README.md",
+    "quote": "bash git clone https://github.com/bilawalsidhu/gods-eye-view.git cd gods-eye-view docker compose up Open http://localhost:4173 as above."
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://godseyeview.ai/privacy",
+    "quote": "Security and audit logs."
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 5,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://github.com/bilawalsidhu/gods-eye-view/blob/main/README.md",
+    "quote": "\u2026[Hosted version\u2026"
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "MCP server",
+    "Claude Code",
+    "Codex",
+    "Docker"
+   ],
+   "self_host": true,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 36
  },
  {
   "id": "n8n-io-nod",
@@ -699,8 +5009,8 @@
    "invoices"
   ],
   "type": "Agent",
-  "stars": 7179,
-  "star_gain_7d": 1201,
+  "stars": 7184,
+  "star_gain_7d": 1206,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -821,7 +5131,12 @@
    "listed_managers": [],
    "listed_resellers": []
   },
-  "rank": 6
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 37
  },
  {
   "id": "shy3130-tick-stock-panel",
@@ -836,8 +5151,8 @@
    "markets"
   ],
   "type": "Agent",
-  "stars": 8810,
-  "star_gain_7d": 278,
+  "stars": 8814,
+  "star_gain_7d": 282,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -861,11 +5176,13 @@
    "https://tsp.shy313.com/docs",
    "https://tsp.shy313.com/customers",
    "https://tsp.shy313.com/case-studies",
-   "https://tsp.shy313.com/changelog"
+   "https://tsp.shy313.com/changelog",
+   "https://tsp.shy313.com/partners",
+   "https://tsp.shy313.com/affiliates"
   ],
   "why": {
    "kind": "GitHub repo",
-   "matched": "agent",
+   "matched": "ai",
    "topics": [
     "ai-agent"
    ],
@@ -959,7 +5276,12 @@
    "listed_managers": [],
    "listed_resellers": []
   },
-  "rank": 7
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 38
  },
  {
   "id": "melgarafael-deskcommcrm",
@@ -974,8 +5296,8 @@
    "crm"
   ],
   "type": "Agent",
-  "stars": 5703,
-  "star_gain_7d": 71,
+  "stars": 5705,
+  "star_gain_7d": 73,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -997,7 +5319,7 @@
   ],
   "why": {
    "kind": "GitHub repo",
-   "matched": "agents",
+   "matched": "ai",
    "topics": [
     "ai-agents"
    ],
@@ -1098,7 +5420,12 @@
    "listed_managers": [],
    "listed_resellers": []
   },
-  "rank": 8
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 39
  },
  {
   "id": "tnt-likely-panwatch",
@@ -1134,7 +5461,7 @@
   ],
   "why": {
    "kind": "GitHub repo",
-   "matched": "agent",
+   "matched": "ai",
    "topics": [
     "agent",
     "ai-agent",
@@ -1232,7 +5559,12 @@
    "listed_managers": [],
    "listed_resellers": []
   },
-  "rank": 9
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 40
  },
  {
   "id": "open-nvr-open-nvr",
@@ -1269,11 +5601,12 @@
    "https://opennvr.org",
    "https://opennvr.org/pricing",
    "https://opennvr.org/security",
-   "https://opennvr.org/privacy"
+   "https://opennvr.org/privacy",
+   "https://opennvr.org/partners"
   ],
   "why": {
    "kind": "GitHub repo",
-   "matched": "agent",
+   "matched": "ai",
    "topics": [
     "ai-agent"
    ],
@@ -1369,7 +5702,972 @@
    "listed_managers": [],
    "listed_resellers": []
   },
-  "rank": 10
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 41
+ },
+ {
+  "id": "fathom-video",
+  "name": "Fathom",
+  "owner": null,
+  "description": "AI notetaker that writes meeting notes and updates the CRM",
+  "url": "https://fathom.video",
+  "repo_url": null,
+  "license": null,
+  "industry": "Sales & marketing",
+  "jobs": [
+   "inbox-calendar",
+   "meeting-notes",
+   "crm"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Fathom: AI notetaker that writes meeting notes and updates the CRM",
+    "url": "https://fathom.video",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://fathom.video",
+   "https://fathom.video/pricing",
+   "https://fathom.video/privacy"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "meeting"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://fathom.video/pricing",
+    "quote": "Fathom Pricing 2026: Free Plan or Plans from $15/mo Sign up for free Book a demo Product overview Product Product MEETING INTELLIGENCE Product overview Fathom at a glance."
+   },
+   "free": {
+    "answer": true,
+    "url": "https://fathom.video",
+    "quote": "Get started - free forever SOC 2 Type II GDPR HIPAA Compliant SSO / SCIM Used at 500K+ companies Capture notes\u2026"
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "result": {
+    "answer": true,
+    "url": "https://fathom.video",
+    "quote": "Fathom teams \u200d work smarter 95% of users say Fathom helps them stay fully present in meetings 6+ hours saved per team member every week on follow-up work 3X Faster from meeting insights to actionable next steps Fathom teams \u200d work smarter 95% of users say\u2026"
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://fathom.video",
+    "quote": "Get started - free forever SOC 2 Type II GDPR HIPAA Compliant SSO / SCIM Used at 500K+ companies Capture notes your way \u2013 bot\u2026"
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 4,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://fathom.video",
+    "quote": "Built-In Solutions Resources Resource Hub Help Center Partner Program Launchpad TRY FATHOM TODAY Terms of Service Privacy Policy Security & Compliance Status Fathom\u2026"
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://fathom.video",
+    "quote": "LEARN MORE \u2192 Sign up for free Book a demo Product overview Product Product MEETING INTELLIGENCE Product overview Fathom at a glance."
+   },
+   "marketplaces": [
+    "Zapier"
+   ],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://fathom.video",
+   "quote": "Built-In Solutions Resources Resource Hub Help Center Partner Program Launchpad TRY FATHOM TODAY Terms of Service Privacy Policy Security & Compliance Status Fathom\u2026"
+  },
+  "rank": 42
+ },
+ {
+  "id": "levelpath-com",
+  "name": "Levelpath",
+  "owner": null,
+  "description": "AI procurement assistant for intake, vendors and sourcing",
+  "url": "https://www.levelpath.com",
+  "repo_url": null,
+  "license": null,
+  "industry": "General purpose",
+  "jobs": [
+   "purchasing",
+   "paperwork"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Levelpath: AI procurement assistant for intake, vendors and sourcing",
+    "url": "https://www.levelpath.com",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.levelpath.com",
+   "https://www.levelpath.com/security",
+   "https://www.levelpath.com/privacy",
+   "https://www.levelpath.com/customers",
+   "https://www.levelpath.com/partners"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "procurement"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.levelpath.com/customers",
+    "quote": "Customer Stories: AI Procurement in Action Levelpath Meet Ranger: See what autonomous procurement looks like in practice \u2192 Platform Back Ranger Overview The Autonomous Procurement platform."
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.levelpath.com/customers",
+    "quote": "\u202675% Faster\u2026"
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.levelpath.com/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://www.levelpath.com",
+    "quote": "Auditability Traceable across every action Every Ranger action is automatically logged, creating a clear audit trail across workflows."
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 4,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://www.levelpath.com/partners",
+    "quote": "Become a partner today."
+   },
+   "referral_program": {
+    "answer": true,
+    "url": "https://www.levelpath.com/partners",
+    "quote": "The Levelpath referral program rewards connections with a simple structure built to scale alongside your network."
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.levelpath.com/partners",
+   "quote": "Partner With Us Levelpath Meet Ranger: See what autonomous procurement looks like in practice \u2192 Platform Back Ranger Overview The Autonomous Procurement platform."
+  },
+  "rank": 43
+ },
+ {
+  "id": "moveworks-com",
+  "name": "Moveworks",
+  "owner": null,
+  "description": "AI assistant that resolves IT and HR help desk requests",
+  "url": "https://www.moveworks.com",
+  "repo_url": null,
+  "license": null,
+  "industry": "HR & recruiting",
+  "jobs": [
+   "support-tickets"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Moveworks: AI assistant that resolves IT and HR help desk requests",
+    "url": "https://www.moveworks.com",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.moveworks.com",
+   "https://www.moveworks.com/security",
+   "https://www.moveworks.com/privacy",
+   "https://www.moveworks.com/customers",
+   "https://www.moveworks.com/case-studies",
+   "https://www.moveworks.com/partners"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "hr"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.moveworks.com",
+    "quote": "\u2026Customer Stories\u2026"
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.moveworks.com/customers",
+    "quote": "Learn more 40% cost reduction in 1 year, saving $1.4M in ticket services \"Moveworks was able to automate a significant amount of the work and speed up the mean time to resolution for our employees."
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.moveworks.com/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://www.moveworks.com",
+    "quote": "Security that goes above and beyond Trust, security, and data privacy by design for responsible Al governance (ISO 27001, SOC 2, HIPAA, GDPR, FedRAMP, etc.)."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 4,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://www.moveworks.com",
+    "quote": "\u2026Academy Developers Help docs Frequently asked questions Company Contact us About us Partners Become a partner Trust and security Customers Newsroom Careers \u00a9 2026 Moveworks, Inc."
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://www.moveworks.com/security",
+    "quote": "\u2026cloud services\u2026"
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.moveworks.com",
+   "quote": "\u2026Academy Developers Help docs Frequently asked questions Company Contact us About us Partners Become a partner Trust and security Customers Newsroom Careers \u00a9 2026 Moveworks, Inc."
+  },
+  "rank": 44
+ },
+ {
+  "id": "outreach-io",
+  "name": "Outreach",
+  "owner": null,
+  "description": "AI sales agents that run follow-ups and forecast the sales pipeline",
+  "url": "https://www.outreach.io",
+  "repo_url": null,
+  "license": null,
+  "industry": "Sales & marketing",
+  "jobs": [
+   "outreach",
+   "finance-reports",
+   "crm"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Outreach: AI sales agents that run follow-ups and forecast the sales pipeline",
+    "url": "https://www.outreach.io",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.outreach.io",
+   "https://www.outreach.io/pricing",
+   "https://www.outreach.io/security",
+   "https://www.outreach.io/trust",
+   "https://www.outreach.io/customers",
+   "https://www.outreach.io/case-studies",
+   "https://www.outreach.io/partners"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "outreach"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.outreach.io",
+    "quote": "\u200b Why we're different \u200b Agentic Ecosystem \u200b Outreach Insights Group \u200b About our Partners \u200b Customer stories \u200b Outreach vs."
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.outreach.io",
+    "quote": "Request a demo Request a demo Explore AI Agents Explore AI Agents 90% Reduced prospecting time Read more 45% Increase in average deal size Read more 50% Less time prepping for meetings Read more The revenue execution gap Everyone\u2019s under pressure to adopt AI."
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.outreach.io/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://www.outreach.io/security",
+    "quote": "SOC 2 Type II ISO 27001 ISO 27701 ISO 42001 HIPAA Cloud Security Alliance (CSA) Security, Trust, Assurance, and Risk (STAR) Security Protecting our customers\u2019 data is the cornerstone of our security program."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 4,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://www.outreach.io",
+    "quote": "\u2026news See the latest updates \u200b Outreach Marketplace Browse Outreach Integrations Partners \u200b Become a Partner Marketplace, Referral and Services partners \u200b Partner Portal Log in to the Partner Portal Pricing Sign in Get a demo Get a demo Agentic AI Platform for Revenue Teams Stop buying software."
+   },
+   "referral_program": {
+    "answer": true,
+    "url": "https://www.outreach.io/partners",
+    "quote": "Apply to our Referral Program Apply to our Referral Program Services partners Turn your GTM expertise into new business Bring your expertise."
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://www.outreach.io/pricing",
+    "quote": "\u2026Self-Service Forecast Configuration Territory Management Multi-Currency Parallel Forecasts Advanced Managed Services Tailored, ongoing support designed around your business, helping you scale workflows, maintain the platform, and drive consistent adoption with confidence."
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.outreach.io",
+   "quote": "\u2026news See the latest updates \u200b Outreach Marketplace Browse Outreach Integrations Partners \u200b Become a Partner Marketplace, Referral and Services partners \u200b Partner Portal Log in to the Partner Portal Pricing Sign in Get a demo Get a demo Agentic AI Platform for Revenue Teams Stop buying software."
+  },
+  "rank": 45
+ },
+ {
+  "id": "secureframe-com",
+  "name": "Secureframe",
+  "owner": null,
+  "description": "AI compliance assistant for SOC 2, HIPAA and GDPR audits",
+  "url": "https://secureframe.com",
+  "repo_url": null,
+  "license": null,
+  "industry": "Legal",
+  "jobs": [
+   "compliance"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Secureframe: AI compliance assistant for SOC 2, HIPAA and GDPR audits",
+    "url": "https://secureframe.com",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://secureframe.com",
+   "https://secureframe.com/pricing",
+   "https://secureframe.com/security",
+   "https://secureframe.com/trust",
+   "https://secureframe.com/privacy",
+   "https://secureframe.com/customers",
+   "https://secureframe.com/partners"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "compliance"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://secureframe.com/pricing",
+    "quote": "\u2026$7,500/year\u2026"
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://secureframe.com",
+    "quote": "Send message Trusted and used by thousands of companies Why Coda is Sticking with Secureframe to Get HIPAA Compliant After Achieving SOC 2 Compliance Read the case study How Stream Saved Hundreds of Hours and Had Zero Delays Getting SOC 2 and ISO 27001 Compliant\u2026"
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://secureframe.com/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://secureframe.com",
+    "quote": "Securefame Defense Easily add frameworks that fit your growing needs Get and stay compliant to the most rigorous security and privacy standards\u2014including SOC 2, ISO 27001, HIPAA, PCI DSS, GDPR, NIST, and others."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 4,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://secureframe.com",
+    "quote": "\u2026Become a Partner\u2026"
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://secureframe.com/privacy",
+    "quote": "Partners : Secureframe may share business contact information, marketing information, troubleshooting and support data with business partners of ours (including referral partners, resellers, and managed service providers), for the purpose of assisting with sales, marketing and support activities."
+   },
+   "marketplaces": [
+    "Zapier"
+   ],
+   "bring_your_own": [
+    "REST API"
+   ],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://secureframe.com",
+   "quote": "\u2026Become a Partner\u2026"
+  },
+  "rank": 46
+ },
+ {
+  "id": "surferseo-com",
+  "name": "Surfer",
+  "owner": null,
+  "description": "AI that researches, writes and optimizes SEO content",
+  "url": "https://surferseo.com",
+  "repo_url": null,
+  "license": null,
+  "industry": "Sales & marketing",
+  "jobs": [
+   "content"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Surfer: AI that researches, writes and optimizes SEO content",
+    "url": "https://surferseo.com",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://surferseo.com",
+   "https://surferseo.com/pricing",
+   "https://surferseo.com/customers",
+   "https://surferseo.com/case-studies",
+   "https://surferseo.com/partners"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "seo"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://surferseo.com",
+    "quote": "Surfer's AI Search Analytics plan tracks five AI engines daily for $82/mo, billed yearly, with mention gap, sentiment and cited sources."
+   },
+   "free": {
+    "answer": true,
+    "url": "https://surferseo.com",
+    "quote": "Generate now \u00e2\u0086\u0092 Pricing Login Book a demo Start for Free SURFER AI VISIBILITY PLATFORM FOR YOU AND YOUR AGENTS Be the answer in Google \u00e2\u0080\u0093 everywhere buyers search."
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://surferseo.com",
+    "quote": "Solutions Solutions \u00e2\u0080\u0094 tailored to every business Enterprise CMOs & Marketing Managers Agencies SEO Specialists In-house Teams Content Managers & Writers eCommerce AI Strategists Brand & PR Managers Influencer & Affiliate Managers Case Studies \u00e2\u0080\u0094 real stories, real results."
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://surferseo.com",
+    "quote": "\u2026Content Content Editor Content Editor Content Audit Content Audit Topical Map Topical Map Other Activity Log MCP & API More tools Visibility Overview Export Share 7d 30d 90d Custom All prompts Compare All models Visibility score: 64 + 7 vs prev."
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 4,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": true,
+    "url": "https://surferseo.com",
+    "quote": "Plac Solny 14/3 50-062 Wroc\u00c5\u0082aw, Poland VAT ID: PL8971860264 English Fran\u00c3\u00a7ais Deutsch Office Address Affiliate Program AI Instructions Contact Platform Monitor AI Search Visibility Connect Surfer via MCP Improve\u2026"
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [
+    "Zapier"
+   ],
+   "bring_your_own": [
+    "MCP server"
+   ],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://surferseo.com",
+   "quote": "Plac Solny 14/3 50-062 Wroc\u00c5\u0082aw, Poland VAT ID: PL8971860264 English Fran\u00c3\u00a7ais Deutsch Office Address Affiliate Program AI Instructions Contact Platform Monitor AI Search Visibility Connect Surfer via MCP Improve\u2026"
+  },
+  "rank": 47
+ },
+ {
+  "id": "vanta-com",
+  "name": "Vanta",
+  "owner": null,
+  "description": "AI agent that automates SOC 2, ISO 27001 and HIPAA compliance",
+  "url": "https://www.vanta.com",
+  "repo_url": null,
+  "license": null,
+  "industry": "Legal",
+  "jobs": [
+   "compliance"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Vanta: AI agent that automates SOC 2, ISO 27001 and HIPAA compliance",
+    "url": "https://www.vanta.com",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://www.vanta.com",
+   "https://www.vanta.com/pricing",
+   "https://www.vanta.com/security",
+   "https://www.vanta.com/trust",
+   "https://www.vanta.com/privacy",
+   "https://www.vanta.com/customers",
+   "https://www.vanta.com/partners"
+  ],
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "soc 2"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.vanta.com",
+    "quote": "Steve Spence CEO Resources Customers Company Compliance resources All resources Customer stories Hear from leaders who trust Vanta Help center Find the help you need to get started with Vanta."
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.vanta.com",
+    "quote": "saved annually 20% faster deal cycles Automated 93% of questionnaires Saved hundreds of thousands It\u2019s all here Compliance, risk, and proof."
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.vanta.com/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://www.vanta.com",
+    "quote": "SOC 2, HIPAA, ISO 27001, PCI, and GDPR Compliance Platform Products Platform Compliance Get compliant quickly and painlessly with automation."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 4,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://www.vanta.com",
+    "quote": "AWS Continuous compliance for teams building with AWS Partners Partner program overview Set yourself apart with Vanta."
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://www.vanta.com/partners",
+    "quote": "Learn more Cloud service providers Build and scale securely on AWS with automated continuous monitoring that streamlines compliance and helps manage risk."
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "REST API"
+   ],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.vanta.com",
+   "quote": "AWS Continuous compliance for teams building with AWS Partners Partner program overview Set yourself apart with Vanta."
+  },
+  "rank": 48
  },
  {
   "id": "zhulinsen-daily-stock-analysis",
@@ -1385,8 +6683,8 @@
    "data-reports"
   ],
   "type": "Agent",
-  "stars": 76839,
-  "star_gain_7d": 1220,
+  "stars": 76860,
+  "star_gain_7d": 1241,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -1407,7 +6705,7 @@
   ],
   "why": {
    "kind": "GitHub repo",
-   "matched": "agent",
+   "matched": "ai",
    "topics": [
     "ai-agent"
    ],
@@ -1504,7 +6802,12 @@
    "listed_managers": [],
    "listed_resellers": []
   },
-  "rank": 11
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 49
  },
  {
   "id": "thu-maic-openmaic",
@@ -1519,8 +6822,8 @@
    "teaching"
   ],
   "type": "Agent",
-  "stars": 46197,
-  "star_gain_7d": 819,
+  "stars": 46239,
+  "star_gain_7d": 861,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -1635,1064 +6938,11 @@
    "listed_managers": [],
    "listed_resellers": []
   },
-  "rank": 12
- },
- {
-  "id": "bruce848647703-atlas-multiasset-advisor",
-  "name": "Atlas-MultiAsset-Advisor",
-  "owner": "Bruce848647703",
-  "description": "Atlas \u2014 multi-asset research and allocation advisor: C1\u2013C5 suitability, ETF core plus A-share stock satellite, backtests, Monte Carlo, glide paths, daily brief, Streamlit + FastAPI.",
-  "url": "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor",
-  "repo_url": "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor",
-  "license": "Apache-2.0",
-  "industry": "Finance",
-  "jobs": [
-   "research",
-   "markets"
-  ],
-  "type": "Agent",
-  "stars": 224,
-  "star_gain_7d": 66,
-  "momentum_basis": "measured",
-  "sources": [
-   "github"
-  ],
-  "mentions_14d": 1,
-  "mention_links": [
-   {
-    "source": "github",
-    "title": "Bruce848647703/Atlas-MultiAsset-Advisor",
-    "url": "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor",
-    "date": "2026-12-06"
-   }
-  ],
-  "pages_checked": [
-   "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor/blob/main/README.md",
-   "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor/blob/main/SECURITY.md"
-  ],
-  "why": {
-   "kind": "GitHub repo",
-   "matched": "agent",
-   "topics": [
-    "llm-agent"
-   ],
-   "job": "portfolio"
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
   },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "free": {
-    "answer": true,
-    "url": "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor",
-    "quote": "Open-source license: APACHE-2.0 (free to use)"
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": true,
-    "url": "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor",
-    "quote": "Last code push 2026-12-06"
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": true,
-    "url": "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor/blob/main/SECURITY.md",
-    "quote": "Public security page / policy"
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": true,
-    "url": "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor/blob/main/README.md",
-    "quote": "Docker Compose starts the API on 127.0.0.1:8000 alongside the dashboard: bash export ATLAS ACCESS TOKEN='dashboard-secret' export\u2026"
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   }
-  },
-  "score": 4,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [],
-   "bring_your_own": [
-    "Docker",
-    "REST API",
-    "Python package"
-   ],
-   "self_host": true,
-   "open_source": true,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "rank": 13
- },
- {
-  "id": "lethe044-hermes-life-os",
-  "name": "hermes-life-os",
-  "owner": "Lethe044",
-  "description": "Local-first personal OS: mood, sleep, habits, tasks, day planning and a memory that connects the dots. Works with Ollama, OpenAI, Anthropic and OpenRouter.",
-  "url": "https://github.com/Lethe044/hermes-life-os",
-  "repo_url": "https://github.com/Lethe044/hermes-life-os",
-  "license": "MIT",
-  "industry": "Personal & everyday",
-  "jobs": [
-   "health",
-   "household"
-  ],
-  "type": "Agent",
-  "stars": 251,
-  "star_gain_7d": 3,
-  "momentum_basis": "measured",
-  "sources": [
-   "github"
-  ],
-  "mentions_14d": 1,
-  "mention_links": [
-   {
-    "source": "github",
-    "title": "Lethe044/hermes-life-os",
-    "url": "https://github.com/Lethe044/hermes-life-os",
-    "date": "2026-12-07"
-   }
-  ],
-  "pages_checked": [
-   "https://github.com/Lethe044/hermes-life-os/blob/main/README.md",
-   "https://github.com/Lethe044/hermes-life-os/blob/main/SECURITY.md"
-  ],
-  "why": {
-   "kind": "GitHub repo",
-   "matched": "agent",
-   "topics": [
-    "llm-agent",
-    "llm-agents"
-   ],
-   "job": "habits"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "free": {
-    "answer": true,
-    "url": "https://github.com/Lethe044/hermes-life-os",
-    "quote": "Open-source license: MIT (free to use)"
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": true,
-    "url": "https://github.com/Lethe044/hermes-life-os",
-    "quote": "Last code push 2026-12-07"
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": true,
-    "url": "https://github.com/Lethe044/hermes-life-os/blob/main/SECURITY.md",
-    "quote": "Public security page / policy"
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": true,
-    "url": "https://github.com/Lethe044/hermes-life-os/blob/main/README.md",
-    "quote": "\u2026hermes-life-os docker compose\u2026"
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   }
-  },
-  "score": 4,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [],
-   "bring_your_own": [
-    "Docker",
-    "REST API",
-    "Python package"
-   ],
-   "self_host": true,
-   "open_source": true,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "rank": 14
- },
- {
-  "id": "galz10-fo",
-  "name": "FO",
-  "owner": "galz10",
-  "description": "Fo is an executive assistant that uses AI & humans to get things done. ",
-  "url": "https://login.wajo.ai/signup",
-  "repo_url": "https://github.com/galz10/FO",
-  "license": "MIT",
-  "industry": "General purpose",
-  "jobs": [
-   "assistant"
-  ],
-  "type": "Agent",
-  "stars": 50,
-  "star_gain_7d": 0,
-  "momentum_basis": "measured",
-  "sources": [
-   "github"
-  ],
-  "mentions_14d": 1,
-  "mention_links": [
-   {
-    "source": "github",
-    "title": "galz10/FO",
-    "url": "https://github.com/galz10/FO",
-    "date": "2026-12-01"
-   }
-  ],
-  "pages_checked": [
-   "https://github.com/galz10/FO/blob/main/README.md",
-   "https://login.wajo.ai"
-  ],
-  "why": {
-   "kind": "GitHub repo",
-   "matched": "assistant",
-   "topics": [],
-   "job": "executive assistant"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "free": {
-    "answer": true,
-    "url": "https://github.com/galz10/FO",
-    "quote": "Open-source license: MIT (free to use)"
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": true,
-    "url": "https://github.com/galz10/FO",
-    "quote": "Last code push 2026-12-01"
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": true,
-    "url": "https://github.com/galz10/FO/blob/main/README.md",
-    "quote": "The existing self-hosted inference layer provides the technical foundation for this vision."
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": true,
-    "url": "https://github.com/galz10/FO/blob/main/README.md",
-    "quote": "\u2026human-in-the-loop\u2026"
-   }
-  },
-  "score": 4,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [],
-   "bring_your_own": [
-    "Docker"
-   ],
-   "self_host": true,
-   "open_source": true,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "rank": 15
- },
- {
-  "id": "hugohe3-ppt-master",
-  "name": "ppt-master",
-  "owner": "hugohe3",
-  "description": "AI turns documents or topics into real, native PowerPoint decks\u2014with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. \u00b7 by Hugo He",
-  "url": "https://hugohe3.github.io/ppt-master-examples/",
-  "repo_url": "https://github.com/hugohe3/ppt-master",
-  "license": "MIT",
-  "industry": "General purpose",
-  "jobs": [
-   "paperwork",
-   "presentations"
-  ],
-  "type": "Agent",
-  "stars": 83279,
-  "star_gain_7d": 1553,
-  "momentum_basis": "measured",
-  "sources": [
-   "github"
-  ],
-  "mentions_14d": 1,
-  "mention_links": [
-   {
-    "source": "github",
-    "title": "hugohe3/ppt-master",
-    "url": "https://github.com/hugohe3/ppt-master",
-    "date": "2026-12-07"
-   }
-  ],
-  "pages_checked": [
-   "https://github.com/hugohe3/ppt-master/blob/main/README.md",
-   "https://github.com/hugohe3/ppt-master/blob/main/SECURITY.md"
-  ],
-  "why": {
-   "kind": "GitHub repo",
-   "matched": "agent",
-   "topics": [
-    "ai-agent"
-   ],
-   "job": "documents"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "free": {
-    "answer": true,
-    "url": "https://github.com/hugohe3/ppt-master",
-    "quote": "Open-source license: MIT (free to use)"
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": true,
-    "url": "https://github.com/hugohe3/ppt-master",
-    "quote": "Last code push 2026-12-07"
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": true,
-    "url": "https://github.com/hugohe3/ppt-master/blob/main/SECURITY.md",
-    "quote": "Public security page / policy"
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   }
-  },
-  "score": 3,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [],
-   "bring_your_own": [
-    "Claude Code",
-    "Cursor",
-    "Codex",
-    "Python package",
-    "npm package"
-   ],
-   "self_host": false,
-   "open_source": true,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "rank": 16
- },
- {
-  "id": "wangzan101-mika",
-  "name": "Mika",
-  "owner": "wangzan101",
-  "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
-  "url": "https://mikaphone.com",
-  "repo_url": "https://github.com/wangzan101/Mika",
-  "license": "Apache-2.0",
-  "industry": "General purpose",
-  "jobs": [
-   "assistant"
-  ],
-  "type": "Agent",
-  "stars": 11018,
-  "star_gain_7d": 443,
-  "momentum_basis": "measured",
-  "sources": [
-   "github"
-  ],
-  "mentions_14d": 1,
-  "mention_links": [
-   {
-    "source": "github",
-    "title": "wangzan101/Mika",
-    "url": "https://github.com/wangzan101/Mika",
-    "date": "2026-12-08"
-   }
-  ],
-  "pages_checked": [
-   "https://github.com/wangzan101/Mika/blob/main/README.md",
-   "https://mikaphone.com"
-  ],
-  "why": {
-   "kind": "GitHub repo",
-   "matched": "agent",
-   "topics": [
-    "ai-agent",
-    "mobile-agent"
-   ],
-   "job": "get things done"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "free": {
-    "answer": true,
-    "url": "https://github.com/wangzan101/Mika",
-    "quote": "Open-source license: APACHE-2.0 (free to use)"
-   },
-   "docs": {
-    "answer": true,
-    "url": "https://github.com/wangzan101/Mika/blob/main/README.md",
-    "quote": "Send this to the AI agent on it and it will set everything up for you: Follow https://github.com/wangzan101/Mika/blob/main/docs/install-with-agent.en.md to install Mika on the Android phone connected over USB. And more"
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": true,
-    "url": "https://github.com/wangzan101/Mika",
-    "quote": "Last code push 2026-12-08"
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   }
-  },
-  "score": 3,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [],
-   "bring_your_own": [
-    "MCP server",
-    "Claude Code",
-    "Codex"
-   ],
-   "self_host": false,
-   "open_source": true,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "rank": 17
- },
- {
-  "id": "alisharjeell-openbua",
-  "name": "OpenBUA",
-  "owner": "AliSharjeell",
-  "description": "Open-source autonomous AI browser agent Chrome extension running locally in your authenticated browser. Researches web data, fills forms, automates workflows, and streams live results using active logins.",
-  "url": "www.openbua.com",
-  "repo_url": "https://github.com/AliSharjeell/OpenBUA",
-  "license": null,
-  "industry": "Sales & marketing",
-  "jobs": [
-   "paperwork",
-   "research",
-   "outreach"
-  ],
-  "type": "Agent",
-  "stars": 67,
-  "star_gain_7d": 3,
-  "momentum_basis": "measured",
-  "sources": [
-   "github"
-  ],
-  "mentions_14d": 1,
-  "mention_links": [
-   {
-    "source": "github",
-    "title": "AliSharjeell/OpenBUA",
-    "url": "https://github.com/AliSharjeell/OpenBUA",
-    "date": "2026-12-01"
-   }
-  ],
-  "pages_checked": [
-   "https://github.com/AliSharjeell/OpenBUA/blob/main/README.md",
-   "https://www.openbua.com"
-  ],
-  "why": {
-   "kind": "GitHub repo",
-   "matched": "autonomous",
-   "topics": [
-    "ai-agent",
-    "ai-browser-agent",
-    "autonomous-agent"
-   ],
-   "job": "outreach"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "free": {
-    "answer": true,
-    "url": "https://www.openbua.com",
-    "quote": "Start with the Gemini free tier."
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": true,
-    "url": "https://github.com/AliSharjeell/OpenBUA",
-    "quote": "Last code push 2026-12-01"
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": true,
-    "url": "https://github.com/AliSharjeell/OpenBUA/blob/main/README.md",
-    "quote": "\u2026Human-in-the-Loop\u2026"
-   }
-  },
-  "score": 3,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [],
-   "bring_your_own": [
-    "MCP server",
-    "Claude Code",
-    "Cursor",
-    "Codex",
-    "Docker",
-    "npm package"
-   ],
-   "self_host": false,
-   "open_source": false,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "rank": 18
- },
- {
-  "id": "narcooo-inkos",
-  "name": "inkos",
-  "owner": "Narcooo",
-  "description": "Story Creation AI Agent for novel, scripts, translation, interactive games, and IP content",
-  "url": "https://github.com/Narcooo/inkos",
-  "repo_url": "https://github.com/Narcooo/inkos",
-  "license": "AGPL-3.0",
-  "industry": "General purpose",
-  "jobs": [],
-  "type": "Agent",
-  "stars": 11678,
-  "star_gain_7d": 135,
-  "momentum_basis": "measured",
-  "sources": [
-   "github"
-  ],
-  "mentions_14d": 1,
-  "mention_links": [
-   {
-    "source": "github",
-    "title": "Narcooo/inkos",
-    "url": "https://github.com/Narcooo/inkos",
-    "date": "2026-11-30"
-   }
-  ],
-  "pages_checked": [
-   "https://github.com/Narcooo/inkos/blob/master/README.md"
-  ],
-  "why": {
-   "kind": "GitHub repo",
-   "matched": "agent",
-   "topics": [
-    "ai-agent"
-   ],
-   "job": "translation"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "free": {
-    "answer": true,
-    "url": "https://github.com/Narcooo/inkos",
-    "quote": "Open-source license: AGPL-3.0 (free to use)"
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": true,
-    "url": "https://github.com/Narcooo/inkos",
-    "quote": "Last code push 2026-11-30"
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   }
-  },
-  "score": 2,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [],
-   "bring_your_own": [
-    "Claude Code",
-    "Docker",
-    "npm package"
-   ],
-   "self_host": false,
-   "open_source": true,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "rank": 19
- },
- {
-  "id": "infernalazazel-ghost-job",
-  "name": "ghost-job",
-  "owner": "InfernalAzazel",
-  "description": "\ud83e\udd16 \u514d\u8d39\u7684 BOSS\u76f4\u8058\u81ea\u52a8\u6295\u9012\u684c\u9762\u8f6f\u4ef6\uff1aAI \u7b5b\u9009\u5c97\u4f4d\u3001\u7b80\u5386\u5339\u914d\u6253\u5206\u3001\u81ea\u52a8\u6253\u62db\u547c\u4e0e\u81ea\u52a8\u56de\u590d HR\uff0c\u652f\u6301 Windows / macOS / Linux\u3002Free AI auto-apply app for BOSS Zhipin.",
-  "url": "https://github.com/InfernalAzazel/ghost-job",
-  "repo_url": "https://github.com/InfernalAzazel/ghost-job",
-  "license": "NOASSERTION",
-  "industry": "HR & recruiting",
-  "jobs": [
-   "screen-applicants"
-  ],
-  "type": "Agent",
-  "stars": 249,
-  "star_gain_7d": 23,
-  "momentum_basis": "estimated",
-  "sources": [
-   "github"
-  ],
-  "mentions_14d": 1,
-  "mention_links": [
-   {
-    "source": "github",
-    "title": "InfernalAzazel/ghost-job",
-    "url": "https://github.com/InfernalAzazel/ghost-job",
-    "date": "2026-11-30"
-   }
-  ],
-  "pages_checked": [
-   "https://github.com/InfernalAzazel/ghost-job/blob/main/README.md"
-  ],
-  "why": {
-   "kind": "GitHub repo",
-   "matched": "agent",
-   "topics": [
-    "ai-agent"
-   ],
-   "job": "hr"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "free": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": true,
-    "url": "https://github.com/InfernalAzazel/ghost-job",
-    "quote": "Last code push 2026-11-30"
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   }
-  },
-  "score": 1,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [],
-   "bring_your_own": [],
-   "self_host": false,
-   "open_source": false,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "rank": 20
+  "rank": 50
  }
 ]

@@ -1,6 +1,6 @@
 {
  "rubric_version": "1.0",
- "run_at": "2026-12-08T16:08+00:00",
+ "run_at": "2026-12-08T18:43+00:00",
  "window_days": 14,
  "min_sources_requested": 1,
  "min_sources_applied": 1,
@@ -9,7 +9,8 @@
   "hackernews": "ok",
   "reddit": "unreachable",
   "producthunt": "no token",
-  "listings": "none"
+  "news": "ok",
+  "listings": "ok"
  },
  "industries": [
   "Security",
@@ -92,5 +93,5 @@
    "question": "Human approval step before it acts?"
   }
  ],
- "agents": 20
+ "agents": 50
 }
