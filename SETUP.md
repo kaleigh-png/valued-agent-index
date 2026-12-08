@@ -20,7 +20,7 @@ Nothing is built. Small functions in `api/` handle everything people send in.
 project; a copy is in the untracked `.env.local`). It shows pending stories (approve,
 reject, add an editor's note), published stories (post a reply, unpublish), error reports
 and replies (publish a correction and close), jobs people named, help requests with the
-providers they chose, quote requests, claims, Pulse subscribers, partner programs found,
+providers they chose, quote requests, partner applications, claims, Pulse subscribers, partner programs found,
 and the reject log.
 
 Rules for the editor:
@@ -57,7 +57,7 @@ they run, and approved stories that name them as the provider. Edit the file by 
 confirming a claim; it is never scraped.
 
 ## Agreements (how the site makes money)
-`data/agreements.json`: `standard_rate` (one line, shown on the deals page when set) and
+`data/agreements.json`: `standard_rate` and `partner_share` (one line each, shown when set) and
 `agreements`, one per agent:
 `{"agent": "<agent id>", "vendor": "Maker", "kind": "referral" | "reseller", "rate": "20% of first-year spend", "since": "2026-12-08", "buy_url": "https://... (tracked link, referral)", "terms_url": "https://..."}`.
 A referral entry with `buy_url` puts "Buy through this site" on the agent page; a `reseller`

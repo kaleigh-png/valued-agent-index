@@ -740,7 +740,7 @@ function viewAgent(id){
           <button class="linkbtn" type="button" id="cmpb" style="font-size:15px">${inCmp ? '✓ Comparing' : 'Compare'}</button>
           ${a.url && a.url !== a.repo_url ? `<a class="txt" href="${esc(a.url)}" target="_blank" rel="noopener">Website ›</a>` : ''}
           ${a.repo_url && !(g.open_source && a.repo_url) ? `<a class="txt" href="${esc(a.repo_url)}" target="_blank" rel="noopener">Code ›</a>` : ''}
-          ${deal ? `<div class="earn">We earn ${esc(deal.rate || 'a published rate')} when you buy through this site. The maker's own price is never hidden. <a href="#deals">How we make money ›</a></div>` : ''}
+          ${deal ? `<div class="earn">We earn ${esc(deal.rate || 'a published rate')} when you buy through this site. <a href="#deals">How we make money ›</a></div>` : ''}
         </div>
       </div>
       <div class="big"><b>${a.score}</b><span>of 12 checks passed</span><div class="ubig" id="ubig">${userBig(a.id)}</div></div>
@@ -843,7 +843,7 @@ function viewDeals(){
   $('#app').innerHTML = `<div class="page">
     <div class="eyebrow">Agreements v${esc(A.version || '1')}</div>
     <h1 style="margin-top:12px">How we make money</h1>
-    <p class="muted" style="font-size:19px;margin-top:16px">Every agent that passes the gate is listed, whether or not its maker pays us. We earn one way: when you buy through a button on this site, from a maker we hold an agreement with. The rate is on the button, and the maker's own link is always next to ours.</p>
+    <p class="muted" style="font-size:19px;margin-top:16px">Every agent that passes the gate is listed, paying or not. We earn only when you buy through this site. The rate is on the button, next to the maker's own link.</p>
     <h2>Two ways to buy</h2>
     <div class="ways">
       <div><b>Referral</b><p>You buy from the maker at the maker's price. The maker pays us a share. Nothing changes for you.</p></div>
@@ -852,20 +852,32 @@ function viewDeals(){
     ${A.standard_rate ? `<h2>The rate</h2><p>Every maker and provider pays the same rate: ${esc(A.standard_rate)}. Nobody pays more to be seen, because paying more buys nothing.</p>` : ''}
     <h2>Agreements</h2>
     ${rows ? `<table class="rejtable"><tr><th>Agent</th><th>Maker</th><th>Kind</th><th>We earn</th><th>Since</th><th></th></tr>${rows}</table>` : '<p class="muted">None yet. Every link on the site today goes to the maker, and we earn nothing.</p>'}
+    <h2>Partners who bring deals</h2>
+    <p>Consultants, MSPs and fractional executives who bring a buyer get a share of what the site earns on that deal${A.partner_share ? ` (${esc(A.partner_share)})` : ''}. Same share on every agent. The buyer's price doesn't change. <a href="#partner">Partner with us ›</a></p>
     <h2>What the money never buys</h2>
-    <ul><li>A place on the list. The gate is the same for everyone and the reject log is public.</li><li>A higher rank. Order is checks passed, then mentions, then stars gained.</li><li>A hidden price. The direct link is on every page.</li><li>A help request. Those go to the providers you tick, and only to them.</li></ul>
-    <p class="muted small">Who runs the site, and its interest in one listed provider, is on <a href="#method">How it works</a>.</p>
+    <ul><li>A place on the list.</li><li>A higher rank.</li><li>A hidden price. The direct link is on every page.</li><li>A help request. Those go only to the providers you tick.</li></ul>
   </div>`;
 }
 function viewQuote(){
-  formShell('Buy through this site', 'Request a quote', 'For teams that need one vendor of record: one quote, one invoice, one contract. We earn the published rate, and the maker\'s own price is never hidden.',
+  formShell('Buy through this site', 'Request a quote', 'One quote, one invoice, one contract.',
     `<label for="qagent">Agent<select id="qagent"><option value="general" ${S.pick ? '' : 'selected'}>Not sure yet</option>${agentOptions(S.pick)}</select></label>
      <div class="two"><label for="qco">Company<input id="qco" required autocomplete="organization"></label><label for="qem">Work email<input id="qem" type="email" required autocomplete="email"></label></div>
      <div class="two"><label for="qvol">Seats or volume<input id="qvol" maxlength="200" placeholder="12 users, or 2,000 runs a month"></label><label for="qwhen">When<select id="qwhen"><option>This month</option><option>This quarter</option><option>Exploring</option></select></label></div>
      <label for="qneeds">What procurement needs<textarea id="qneeds" rows="3" maxlength="1000" placeholder="Vendor registration, a contract vehicle, a security questionnaire, net-30 terms."></textarea></label>
+     <label for="qref">Referred by a partner? <span class="hint">their name or company, if one sent you</span><input id="qref" maxlength="120"></label>
      <label for="qnotes">Anything else<textarea id="qnotes" rows="2" maxlength="1000"></textarea></label>
      <button class="btn" type="submit">Request a quote</button>`,
     'What happens next', ['We reply within two business days with a quote, or with the maker\'s direct link if we can\'t resell this one.', 'The request goes to us and no one else.', 'What we earn is on the agent page and on <a href="#deals">How we make money</a>.'], 'quote', "Sent. We'll reply within two business days.");
+}
+function viewPartner(){
+  const share = (S.agr||{}).partner_share;
+  formShell('Bring deals', 'Partner with us', `Bring a buyer, get a share of what the site earns on the deal${share ? ` (${esc(share)})` : ''}.`,
+    `<div class="two"><label for="pname">Your name<input id="pname" required autocomplete="name"></label><label for="pco">Company<input id="pco" required autocomplete="organization"></label></div>
+     <div class="two"><label for="pemail">Work email<input id="pemail" type="email" required autocomplete="email"></label><label for="pweb">Website<input id="pweb" type="url" placeholder="https://" autocomplete="url"></label></div>
+     <div class="two"><label for="ptype">You are<select id="ptype" required><option value="">Choose…</option><option>Consultant</option><option>MSP</option><option>Fractional executive</option><option>Agency</option><option>Other</option></select></label><label for="picp">Who you work with <span class="hint">one line</span><input id="picp" maxlength="160" placeholder="Credit unions and community banks"></label></div>
+     <label for="pnotes">How you'd bring deals <span class="hint">optional</span><textarea id="pnotes" rows="3" maxlength="1000" placeholder="Clients ask us which agent to buy; we'd send them here for the quote."></textarea></label>
+     <button class="btn" type="submit">Apply</button>`,
+    'How it works', ['We reply within two business days.', 'A buyer you send names you on the quote request. That is how a deal is credited to you.', 'The share is paid from what the site earns, never added to the buyer\'s price.', 'Partners never change a listing, a rank or a score.'], 'partner', "Sent. We'll reply within two business days.");
 }
 function viewMethod(){
   const groups = [...new Set(S.run.checks.map(c => c.group))];
@@ -876,7 +888,7 @@ function viewMethod(){
     <h1 style="margin-top:12px">How it works</h1>
     <p class="muted" style="font-size:19px;margin-top:16px">You start from a job. The site shows the agents that say they do it, what they pass, and what happened when someone ran one.</p>
     <h2>Who runs this</h2>
-    <p>The site is independently owned and run. The person who runs it co-founded Brine, a listed provider. Brine is listed like any other provider: no rank, no routing preference, no say in who else is listed, and the same published rate as everyone else. No one pays for placement. Help requests go to the providers you pick, and only to them. The site earns money one way, when you buy through it: <a href="#deals">how we make money</a>.</p>
+    <p>The site is independently run. No provider gets rank, routing preference or a say in who is listed. No one pays for placement. The site earns only when you buy through it: <a href="#deals">how we make money</a>.</p>
     <h2>Who gets listed</h2>
     <p>An agent here is software that does a job for someone, at work or in their life. Developer tools, lists, frameworks, courses, benchmarks and news articles don't count. It joins when its code or its homepage is mentioned ${(S.run.min_sources_applied || S.run.min_sources_requested) === 1 ? 'on GitHub, Hacker News, Reddit or Product Hunt' : `on at least ${S.run.min_sources_applied || S.run.min_sources_requested} of GitHub, Hacker News, Reddit and Product Hunt`} in the last ${S.run.window_days} days, or when a maker lists it and it passes the same gate. The gate is a fixed set of rules, checked against a fixed set of test cases before every run, and the run stops if one flips. Agents built to deceive, evade or abuse are never listed.</p>
     <h2>The jobs</h2>
@@ -942,7 +954,7 @@ function viewManage(){
      <div class="two"><label for="mco">Company<input id="mco" required autocomplete="organization"></label><label for="mem">Work email<input id="mem" type="email" required autocomplete="email"></label></div>
      <fieldset style="border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px"><legend style="font-size:14px;font-weight:500;margin-bottom:4px">Send it to</legend>
        <label class="check"><input type="checkbox" name="prov" value="any" ${pv ? '' : 'checked'}>Every listed provider</label>
-       ${list.map(p => `<label class="check"><input type="checkbox" name="prov" value="${esc(p.slug)}" ${pv === p.slug ? 'checked' : ''}>${esc(p.name)}${p.disclosure ? ' <span class="hint">(co-founded by the person who runs this site)</span>' : ''}</label>`).join('')}
+       ${list.map(p => `<label class="check"><input type="checkbox" name="prov" value="${esc(p.slug)}" ${pv === p.slug ? 'checked' : ''}>${esc(p.name)}</label>`).join('')}
      </fieldset>
      <input type="hidden" id="providers" value="">
      <button class="btn" type="submit">Send request</button>`,
@@ -951,7 +963,7 @@ function viewManage(){
 }
 const viewClaim = () => formShell('For makers and providers', 'Claim a listing', 'Makers add evidence to their agent page. Providers and hosts list the agents they run and get a page of their own. None of it changes the score.',
   `<label for="role">I am<select id="role"><option>The maker of this agent</option><option>A provider who runs it for customers</option><option>A platform that can host it</option></select></label><label for="agent">Agent<select id="agent"><option value="multiple" ${S.pick ? '' : 'selected'}>More than one agent, or one not listed yet</option>${agentOptions(S.pick)}</select></label><div class="two"><label for="co">Company<input id="co" required autocomplete="organization"></label><label for="em">Work email<input id="em" type="email" required autocomplete="email"></label></div><label for="web">Website<input id="web" type="url" placeholder="https://" autocomplete="url"></label><label for="icp">Who you work with <span class="hint">one line, for your page</span><input id="icp" maxlength="160" placeholder="Government contractors and lean IT teams"></label><label for="about">About your company, for your page<textarea id="about" rows="3" maxlength="600" placeholder="What you do, who you do it for, and how you work with these agents."></textarea></label><label for="ev">Evidence links, one per line<textarea id="ev" rows="3" placeholder="https://yourcompany.com/security"></textarea></label><label class="check"><input type="checkbox" id="run_ok" name="run_ok" value="yes">Providers listed here may contact me about running this agent for customers</label><button class="btn" type="submit">Submit claim</button>`,
-  'What happens next', ['We confirm you work for the company.', 'New evidence is re-checked against the same 12 rules.', 'Providers and hosts get a page and appear under “How to get it”.', 'Nobody contacts you unless you ticked the box.'], 'claim', "Sent. We'll confirm the claim and be in touch.", providerDirectory(),
+  'What happens next', ['We confirm you work for the company.', 'New evidence is re-checked against the same 12 rules.', 'Providers and hosts get a page and appear under “How to get it”.', 'Nobody contacts you unless you ticked the box.'], 'claim', "Sent. We'll confirm the claim and be in touch.", `<div class="callout" style="margin-top:40px"><div><h3>Bring deals instead of running agents?</h3><p>Consultants, MSPs and fractional executives get a share of what the site earns on deals they bring.</p></div><a class="btn sec" href="#partner">Partner with us</a></div>` + providerDirectory(),
   (payload, checks) => { payload.run_ok = checks.includes('yes') ? 'yes' : ''; return null; });
 const viewPulse = () => formShell('Weekly email', 'Agent Pulse', '',
   `<label for="pem">Email<input id="pem" type="email" required autocomplete="email"></label><label for="pind">Industry<select id="pind"><option>All industries</option>${industryOptions()}</select></label><button class="btn" type="submit">Subscribe</button>`,
@@ -1089,6 +1101,7 @@ function route(){
   else if (h === 'method') viewMethod();
   else if (h === 'deals') viewDeals();
   else if (h === 'quote') viewQuote();
+  else if (h === 'partner') viewPartner();
   else if (h === 'claim') viewClaim();
   else if (h === 'manage') viewManage();
   else if (h === 'pulse') viewPulse();

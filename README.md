@@ -4,8 +4,7 @@ An independent site for finding an AI agent by the job you want done, reading wh
 for people like you, and buying it or getting someone to run it. Every agent that passes the
 gate is listed. The site earns only when someone buys through it, from a maker it holds an
 agreement with, at a rate shown on the button next to the maker's own link (the Wirecutter
-model). The person who runs it co-founded Brine, a listed provider; that is disclosed on the
-method page and Brine gets no preference anywhere.
+model). No provider, Brine included, gets preference anywhere.
 
 ## What's on it
 - **Jobs.** The front page is a job box ("What job do you want off your plate?") over a
@@ -22,7 +21,8 @@ method page and Brine gets no preference anywhere.
 - **How it works.** Rules, checks, the public reject log and the corrections log.
 - **How we make money** (`#deals`). The two ways to buy (referral, resale), every agreement
   with its rate (`data/agreements.json`), and what the money never buys. `#quote` takes
-  resale requests.
+  resale requests; `#partner` takes applications from consultants and MSPs who bring deals
+  and get a share (`partner_share`, blank until set).
 
 ## How the list is built
 1. **Sources.** GitHub (agent topics plus job-themed searches), Hacker News, Reddit, Product
