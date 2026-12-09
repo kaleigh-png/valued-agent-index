@@ -8,6 +8,8 @@ src = (Path(__file__).resolve().parent.parent / "scraper.py").read_text()
 ns = {"re": re, "urlparse": urlparse}
 exec(src[src.index("AGENT_RX = "):src.index("SKIP_DOMAINS = ")], ns)
 why_not_agent, is_product_url, job_of = ns["why_not_agent"], ns["is_product_url"], ns["job_of"]
+exec(src[src.index("DROP_PATH = "):src.index("def listing(")], ns)
+vendor_home, parse_count = ns["vendor_home"], ns["parse_count"]
 
 AGENTS = [  # must be accepted, and each names a job
     "Your personal trading agent",
@@ -106,6 +108,22 @@ for text, want in JOB_CASES:
 if jobs_for("Single-tenant customer service platform") and "property" in jobs_for("Single-tenant customer service platform"):
     failed.append("job map: 'single-tenant' must not read as property management")
 
+# Marketplace outbound links become the maker's site; published counts become numbers.
+VENDOR_CASES = [
+    ("https://fathom.video/users/sign_up?utm_campaign=apipartners&utm_source=apipartner", "https://fathom.video"),
+    ("https://www.retellai.com/?utm_source=Zapier&utm_medium=Marketplace", "https://www.retellai.com"),
+    ("https://app.bland.com/", "https://app.bland.com"),
+    ("https://pagefly.io/pages/pricing-plans", "https://pagefly.io/pages/pricing-plans"),
+    ("https://judge.me/email?utm_source=app_listing&utm_medium=app_store", "https://judge.me/email"),
+    ("https://example.com/a/b/c/d", "https://example.com"),
+    ("", None), ("not a url", None),
+]
+for given, want in VENDOR_CASES:
+    if vendor_home(given) != want: failed.append(f"vendor_home({given!r}) should be {want!r}, got {vendor_home(given)!r}")
+COUNT_CASES = [("203K+", 203000), ("18,000", 18000), ("1.2M", 1200000), ("5609", 5609), ("2 users", None), ("", None)]
+for given, want in COUNT_CASES:
+    if parse_count(given) != want: failed.append(f"parse_count({given!r}) should be {want}, got {parse_count(given)}")
+
 if failed:
     print("\n".join(failed)); sys.exit(1)
-print(f"gate ok: {len(AGENTS)+len(DEV_TOOLS)+len(NOT_AGENTS)+len(PRODUCT_URLS)+len(ARTICLE_URLS)+len(JOB_CASES)} cases")
+print(f"gate ok: {len(AGENTS)+len(DEV_TOOLS)+len(NOT_AGENTS)+len(PRODUCT_URLS)+len(ARTICLE_URLS)+len(JOB_CASES)+len(VENDOR_CASES)+len(COUNT_CASES)} cases")

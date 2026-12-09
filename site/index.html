@@ -454,7 +454,7 @@ const ISSUES = () => ((S.issues && S.issues.issues) || []).slice().sort((a,b) =>
 function pickCard(p, i){
   const a = S.agents.find(x => x.id === p.agent);
   if (!a) return '';
-  return `<a class="pickc" href="#agent-${esc(a.id)}"><div class="n tnum">${i+1}</div><div style="min-width:0"><b>${esc(a.name)}</b><span class="d">${esc(a.description)}</span><p>${esc(p.note)}</p><span class="meta">${a.score} of 12 checks · ${esc(a.industry)}${a.url || a.repo_url ? ` · ${esc(host(a.url || a.repo_url))}` : ''}</span></div></a>`;
+  return `<a class="pickc" href="#agent-${esc(a.id)}"><div class="n tnum">${i+1}</div><div style="min-width:0"><b>${esc(a.name)}</b><span class="d">${esc(a.description)}</span><p>${esc(p.note)}</p><span class="meta">${a.score} of 12 checks · ${esc(a.industry)}${a.users ? ` · ${esc(a.users.text)}` : ''}${a.url || a.repo_url ? ` · ${esc(host(a.url || a.repo_url))}` : ''}</span></div></a>`;
 }
 const signupForm = () => `<form class="sub" id="sub" novalidate><input id="sem" type="email" placeholder="you@company.com" aria-label="Email" autocomplete="email"><label style="position:absolute;left:-9999px" aria-hidden="true">Website<input id="hp_sub" tabindex="-1" autocomplete="off"></label><button class="btn" type="submit">Send me next week's five</button></form>`;
 function bindSignup(src){
@@ -584,7 +584,7 @@ function row(a, mv, i){
   return `<a class="item ${a.rank<=3?'top3':''} ${S.first && i != null ?'enter':''}" role="listitem" data-id="${esc(a.id)}" href="${a._gone?'#list':'#agent-'+esc(a.id)}" style="${S.first && i != null ?`animation-delay:${Math.min(i,12)*35}ms`:''}">
       <div class="rk"><b>${a.rank}</b>${mv ? `<span class="mv ${mv.cls}">${esc(mv.txt)}</span>` : ''}</div>
       <div class="nm"><b>${esc(a.name)}</b><span>${esc(a.description)}</span></div>
-      <div class="sc"><span class="v">${a.score} <small>of 12</small></span><div class="bar"><i style="width:${a.score/12*100}%"></i></div>${us ? `<span class="us tnum">${us.pct}% · ${plural(us.n, 'review')}</span>` : ''}</div>
+      <div class="sc"><span class="v">${a.score} <small>of 12</small></span><div class="bar"><i style="width:${a.score/12*100}%"></i></div>${us ? `<span class="us tnum">${us.pct}% · ${plural(us.n, 'review')}</span>` : a.users ? `<span class="us tnum">${esc(a.users.text)}</span>` : ''}</div>
       <span class="chev" aria-hidden="true">›</span>
     </a>`;
 }
@@ -812,7 +812,7 @@ function viewAgent(id){
     <a class="back" href="#list">‹ All products</a>
     <section class="ahead">
       <div style="min-width:0">
-        <div class="eyebrow">#${a.rank} · ${esc(a.industry)}${mv ? ` · <span class="mv ${mv.cls}">${esc(mv.txt)}</span>` : ''}</div>
+        <div class="eyebrow">#${a.rank} · ${esc(a.industry)}${a.users ? ` · ${esc(a.users.text)}` : ''}${mv ? ` · <span class="mv ${mv.cls}">${esc(mv.txt)}</span>` : ''}</div>
         <h1 style="margin-top:10px">${esc(a.name)}</h1>
         <p>${esc(a.description)}</p>
         ${(a.jobs||[]).length ? `<div class="jobtags">${a.jobs.map(jobLink).join('')}</div>` : ''}
@@ -849,6 +849,7 @@ function viewAgent(id){
         <div class="r"><div><div class="k">Do it yourself</div><div class="h">${g.open_source ? `Open source${a.license ? ` (${esc(a.license)})` : ''}${g.self_host ? ' · runs in your environment' : ''}. ${a.repo_url ? `<a href="${esc(a.repo_url)}" target="_blank" rel="noopener">Get the code ›</a>` : ''}` : 'Not open source. Use the maker\'s own version.'}</div></div>${yesno(g.open_source)}</div>
         <div class="r"><div><div class="k">Hosted on</div><div class="h">${[g.hosted_by_maker.answer ? "The maker's cloud" : null, ...g.marketplaces.map(esc), ...(V ? provs(a.id,'host').map(plink) : [])].filter(Boolean).join(' · ') || 'No hosted version found.'}</div></div>${yesno(g.hosted_by_maker.answer || g.marketplaces.length || (V && provs(a.id,'host').length))}</div>
         <div class="r"><div><div class="k">Bring it to your platform</div><div class="h">${[g.open_source ? 'Open source' : null, g.self_host ? 'Self-host' : null, ...g.bring_your_own].filter(Boolean).map(esc).join(' · ') || 'No integration paths found.'}</div></div></div>
+        <div class="r"><div><div class="k">Listed in app directories</div><div class="h">${(a.marketplace_listings||[]).length ? a.marketplace_listings.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.marketplace)}</a>${l.usage ? ` (${esc(l.usage.text)})` : ''}`).join(' · ') + '. The numbers are what each directory publishes.' : 'Not found in the directories we read (Zapier, Google Workspace Marketplace, Shopify App Store).'}</div></div>${yesno((a.marketplace_listings||[]).length)}</div>
       </div>
     </section>
 
@@ -976,7 +977,7 @@ function viewMethod(){
     <h2>The weekly five</h2>
     <p>Every Monday a person picks five products from the published list and writes one line on why each is in. The five are the front page and the email. They are not ranked, not paid for, and a product can appear in more than one week. The full list is always one click away, so the five never hide anything.</p>
     <h2>Who gets listed</h2>
-    <p>An agent here is software that does a job for someone, at work or in their life. Developer tools, lists, frameworks, courses, benchmarks and news articles don't count. It joins when its code or its homepage is mentioned ${(S.run.min_sources_applied || S.run.min_sources_requested) === 1 ? 'on GitHub, Hacker News, Reddit or Product Hunt' : `on at least ${S.run.min_sources_applied || S.run.min_sources_requested} of GitHub, Hacker News, Reddit and Product Hunt`} in the last ${S.run.window_days} days, or when a maker lists it and it passes the same gate. The gate is a fixed set of rules, checked against a fixed set of test cases before every run, and the run stops if one flips. Agents built to deceive, evade or abuse are never listed.</p>
+    <p>An agent here is software that does a job for someone, at work or in their life. Developer tools, lists, frameworks, courses, benchmarks and news articles don't count. It joins when its code or its homepage is mentioned ${(S.run.min_sources_applied || S.run.min_sources_requested) === 1 ? 'on GitHub, Hacker News, Reddit, Product Hunt or the trade press' : `on at least ${S.run.min_sources_applied || S.run.min_sources_requested} of GitHub, Hacker News, Reddit, Product Hunt and the trade press`} in the last ${S.run.window_days} days, when it is listed under AI in a public app directory (Zapier, Google Workspace Marketplace, Shopify App Store), or when a maker lists it, and it passes the same gate either way. Where a directory publishes a usage number, it is shown as published and never changes a score. The gate is a fixed set of rules, checked against a fixed set of test cases before every run, and the run stops if one flips. Agents built to deceive, evade or abuse are never listed.</p>
     <h2>The jobs</h2>
     <p>Each agent is tagged with the jobs its own description names, from a fixed map of ${JOBS().length} jobs in ${((S.jobs||{}).functions||[]).length} functions. The map is public and versioned. Jobs people type into the box feed the next version.</p>
     <h2>The 12 checks</h2>

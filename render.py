@@ -136,6 +136,7 @@ def product_page(a, run, jobs_by_id, cfg, stamp, n_total):
 <h1>{e(a['name'])}</h1>
 <p class="lede">{e(a['description'])}</p>
 {"<p class='muted small'>Jobs: " + e(", ".join(jobs)) + "</p>" if jobs else ""}
+{"<p class='muted small'>Listed on " + " · ".join(f'<a href="{e(l["url"])}" rel="nofollow noopener">{e(l["marketplace"])}</a>' + (f' ({e(l["usage"]["text"])})' if l.get("usage") else "") for l in a.get("marketplace_listings") or []) + ". The numbers are what each directory publishes.</p>" if a.get("marketplace_listings") else ""}
 <p><strong>{a['score']} of 12</strong> checks passed. A Yes needs a quote from a public page; no evidence counts as No.</p>
 <table>{''.join(rows)}</table>
 <p>{f'<a class="btn" href="{e(link)}" rel="noopener">Get it from the maker ›</a>' if link else ''}<a class="btn sec" href="/#agent-{e(a['id'])}">Rank history, reviews and sources ›</a></p>

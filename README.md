@@ -41,9 +41,17 @@ on `/admin`. Sending the email is done outside this repo; no sender is wired up.
 1. **Sources.** GitHub (agent topics plus job-themed searches), Hacker News, Reddit (including
    business subreddits), trade-press RSS (TechCrunch, VentureBeat, MarTech and the Industry
    Dive titles; an article counts only when it links to a vendor it names), Product Hunt
-   (needs `PRODUCT_HUNT_TOKEN`) and `data/listings.json` (products listed by hand: the seed
-   of resellable AI products such as HubSpot Breeze, Agentforce and Fin, plus approved
-   claims), over the last 14 days.
+   (needs `PRODUCT_HUNT_TOKEN`), three public app directories read under their AI categories
+   (Zapier's AI subcategories, Google Workspace Marketplace's business and productivity
+   categories via its sitemap, and the Shopify App Store's category pages; each listing
+   gives the maker's own site, which is what gets checked, and the usage number the
+   directory publishes, shown as "Listed in app directories" and never scored), and
+   `data/listings.json` (products listed by hand: the seed of resellable AI products such
+   as HubSpot Breeze, Agentforce and Fin, plus approved claims), over the last 14 days.
+   Every directory's robots.txt is honoured: Google's forbids its search path, so category
+   pages are read; Shopify's forbids search, so category pages are read. HubSpot, Slack,
+   Chrome Web Store and AppSource render only with scripts and are not read; Atlassian lists
+   Jira and Confluence add-ons, not standalone products, and is left out.
 2. **Gate.** Fixed rules, no model anywhere: a product calls itself an agent, assistant, AI or
    automation and names a job it does for someone (`JOB_RX`); developer tooling (`DEV_RX`), lists, frameworks, courses and infrastructure
    (`NOT_AGENT_RX`) are dropped; anything built to deceive or evade is blocked

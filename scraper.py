@@ -263,6 +263,8 @@ def src_listings():
     out = []
     for it in json.loads(f.read_text()):
         m = {"source": "listed", "url": it["url"], "date": it.get("date", TODAY), "title": it.get("title", it["url"])}
+        if ":" in m["title"]:
+            m["name"], m["description"] = [x.strip() for x in m["title"].split(":", 1)]
         if it.get("repo"):
             r = get(f"https://api.github.com/repos/{it['repo']}", headers=GH_HEADERS)
             if r is not None:
@@ -270,6 +272,181 @@ def src_listings():
         out.append(m)
     source_status["listings"] = "ok"
     return out
+
+
+# ------------------------------------------------------- app marketplaces
+# Public app directories where business software is listed under AI categories.
+# A listing gives a name, a description, the maker's own website and, where the
+# directory publishes one, a usage number (installs, users, reviews). The maker's
+# site is what gets checked; the listing counts as a mention and is shown as
+# "Listed on …" with the number. Only server-rendered pages are read, each
+# directory's robots.txt is honoured, nothing is fetched behind a login, and the
+# directories' own search endpoints are not used where robots.txt disallows them.
+# Not read: HubSpot, Slack, Chrome Web Store, AppSource (script-only pages), and
+# Atlassian (add-ons to Jira and Confluence, not standalone products).
+ZAPIER_AI = ["ai-agents", "ai-assistants", "ai-chatbots", "ai-content-generation", "ai-document-extraction",
+             "ai-meeting-assistants", "ai-sales-tools", "ai-web-scraping", "ai-mcp"]  # not ai-models (model vendors) or ai-safety
+SHOPIFY_CATEGORIES = ["marketing-and-conversion", "store-management", "orders-and-shipping", "selling-products",
+                      "finding-products", "store-design", "sales-channels"]
+# Its search path is disallowed by robots.txt, so the category pages from its sitemap are read instead.
+WORKSPACE_CATEGORIES = ["business-tools/accounting-and-finance", "business-tools/administration-and-management",
+                        "business-tools/erp-and-logistics", "business-tools/hr-and-legal", "business-tools/marketing-and-analytics",
+                        "business-tools/sales-and-crm", "productivity/office-applications", "productivity/task-management",
+                        "productivity/creative-tools", "communication", "popular-apps", "top-rated"]
+SLUG_AI = {"ai", "agent", "agents", "assistant", "copilot", "automation", "automate", "chatbot", "gpt", "notetaker"}
+MARKETPLACE_HOSTS = {"zapier.com", "google.com", "shopify.com", "workspace.google.com", "apps.shopify.com"}
+DROP_PATH = re.compile(r"/(sign[-_]?up|signup|register|login|signin|log-in|auth|app|dashboard|users?/sign_up)(/|$)", re.I)
+
+
+def vendor_home(url):
+    """The maker's site from a marketplace's outbound link: no tracking query, no sign-up path."""
+    if not url or not url.startswith("http"):
+        return None
+    p = urlparse(url)
+    path = "" if DROP_PATH.search(p.path or "") or len([x for x in p.path.split("/") if x]) > 2 else p.path.rstrip("/")
+    return f"{p.scheme}://{p.netloc}{path}"
+
+
+def parse_count(text):
+    """'203K+' -> 203000, '18,000' -> 18000, '1.2M' -> 1200000. None if it is not a number."""
+    m = re.match(r"\s*([0-9][0-9,]*(?:\.[0-9]+)?)\s*([KkMm])?\+?\s*$", text or "")
+    if not m:
+        return None
+    n = float(m.group(1).replace(",", ""))
+    return int(n * {"k": 1e3, "m": 1e6}.get((m.group(2) or "").lower(), 1))
+
+
+def listing(source, label, listing_url, vendor_url, name, desc, usage=None):
+    home = vendor_home(vendor_url)
+    if not home or not name:
+        return None
+    name, desc = name.strip()[:80], re.sub(r"\s+", " ", desc or "").strip()[:240]
+    return {"source": source, "marketplace": label, "listing_url": listing_url, "url": home, "date": TODAY,
+            "title": f"{name}: {desc}" if desc else name, "name": name, "description": desc, "usage": usage}
+
+
+def src_zapier():
+    """Zapier's AI subcategories. The page carries its app list as JSON, with each app's own website."""
+    out, seen = [], set()
+    base = "https://zapier.com"
+    for sub in ZAPIER_AI:
+        path = f"/apps/categories/{sub}"
+        if not robots_allows(base, path):
+            continue
+        r = get(base + path)
+        if r is None:
+            source_status["zapier"] = "unreachable"
+            return out
+        m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', r.text, re.S)
+        if not m:
+            continue
+        try:
+            apps = json.loads(m.group(1))["props"]["pageProps"].get("apps") or []
+        except (ValueError, KeyError):
+            continue
+        for a in apps:
+            if a.get("slug") in seen:
+                continue
+            seen.add(a.get("slug"))
+            x = listing("zapier", "Zapier", f"{base}/apps/{a.get('slug')}/integrations", a.get("externalUrl"),
+                        a.get("name"), a.get("description"))
+            if x:
+                out.append(x)
+    source_status["zapier"] = "ok"
+    return out
+
+
+def src_google_workspace(cap=80):
+    """Google Workspace Marketplace category pages, then each AI-named app's page for its
+    description, developer site and install count ("203K+ users have installed this app")."""
+    out, seen = [], set()
+    base = "https://workspace.google.com"
+    paths = []
+    for cat in WORKSPACE_CATEGORIES:
+        path = f"/marketplace/category/{cat}"
+        if not robots_allows(base, path):
+            continue
+        r = get(base + path)
+        if r is None:
+            source_status["google-workspace"] = "unreachable"
+            return out
+        for pth in re.findall(r"/marketplace/app/[a-z0-9_]+/[0-9]+", r.text):
+            slug = pth.split("/")[3]
+            if pth not in seen and SLUG_AI & set(slug.split("_")):
+                seen.add(pth); paths.append(pth)
+    for pth in paths[:cap]:
+        if not robots_allows(base, pth):
+            continue
+        r = get(base + pth)
+        if r is None:
+            continue
+        h = r.text
+        t = re.search(r"<title>([^<]*?)(?: - Google Workspace Marketplace)?</title>", h)
+        d = re.search(r'<meta name="description" content="([^"]*)"', h)
+        site = re.search(r'<a [^>]*href="(https?://(?!(?:[a-z]+\.)*google\.com|(?:[a-z]+\.)*gstatic\.com)[^"]+)"', h)
+        usage = None
+        u = re.search(r'aria-label="([0-9][0-9,.]*[KkMm]?\+?) users have installed this app', h)
+        if u:
+            exact = re.search(r'"' + re.escape(u.group(1)) + r'",(\d+)\]', h)
+            n = int(exact.group(1)) if exact else parse_count(u.group(1))
+            usage = {"metric": "users", "n": n, "text": f"{u.group(1)} users"}
+        x = listing("google-workspace", "Google Workspace Marketplace", base + pth, site and htmllib.unescape(site.group(1)),
+                    t and htmllib.unescape(t.group(1)), d and htmllib.unescape(d.group(1)), usage)
+        if x:
+            out.append(x)
+    source_status["google-workspace"] = "ok"
+    return out
+
+
+def src_shopify(cap=60):
+    """Shopify App Store category pages (server-rendered, allowed by robots.txt; its search is not).
+    Only apps whose name reads as AI are opened; the app page gives the maker's site and review count."""
+    out, cards, seen = [], [], set()
+    base = "https://apps.shopify.com"
+    for cat in SHOPIFY_CATEGORIES:
+        for path in (f"/categories/{cat}/all", f"/categories/{cat}"):
+            if not robots_allows(base, path):
+                continue
+            r = get(base + path)
+            if r is None:
+                continue
+            for handle, name in re.findall(r'data-app-card-handle-value="([^"]+)"[^>]*data-app-card-name-value="([^"]+)"', r.text):
+                name = htmllib.unescape(name)
+                if handle not in seen and AGENT_RX.search(name):
+                    seen.add(handle); cards.append((handle, name))
+            break
+        else:
+            continue
+    if not cards and not seen:
+        source_status["shopify"] = "unreachable"
+        return out
+    for handle, name in cards[:cap]:
+        path = f"/{handle}"
+        if not robots_allows(base, path):
+            continue
+        r = get(base + path)
+        if r is None:
+            continue
+        h = r.text
+        d = re.search(r'<meta name="description" content="([^"]*)"', h)
+        site = re.search(r'<a [^>]*href="(https?://(?!(?:[a-z]+\.)*shopify\.com)[^"]*utm_source=app_listing[^"]*)"', h) \
+            or re.search(r'<a class="link-inline" href="(https?://(?!(?:[a-z]+\.)*shopify\.com)[^"]+)"', h)
+        usage = None
+        rv = re.search(r"([0-9][0-9,]*) total reviews", h)
+        if rv:
+            rating = re.search(r"([0-9.]+) out of 5 stars", h)
+            usage = {"metric": "reviews", "n": int(rv.group(1).replace(",", "")),
+                     "text": f"{rv.group(1)} reviews" + (f", {rating.group(1)} of 5" if rating else "")}
+        x = listing("shopify", "Shopify App Store", base + path, site and htmllib.unescape(site.group(1)),
+                    name, d and htmllib.unescape(d.group(1)), usage)
+        if x:
+            out.append(x)
+    source_status["shopify"] = "ok"
+    return out
+
+
+def src_marketplaces():
+    return src_zapier() + src_google_workspace() + src_shopify()
 
 
 # ------------------------------------------------------- what counts
@@ -670,7 +847,7 @@ def run_checks(agent, pages):
 # a reseller relationship can't buy rank.
 MARKETPLACES = ["AWS Marketplace", "Azure Marketplace", "Google Cloud Marketplace",
                 "Salesforce AppExchange", "Microsoft AppSource", "Hugging Face Spaces",
-                "Slack Marketplace", "Zapier"]
+                "Slack Marketplace", "Zapier", "Google Workspace Marketplace", "Shopify App Store"]
 ECOSYSTEMS = [("MCP server", r"\bMCP server|model context protocol"),
               ("Claude Code", r"claude code"), ("Cursor", r"\bcursor\b"),
               ("Codex", r"\bcodex\b"), ("OpenAI Agents SDK", r"openai agents sdk"),
@@ -679,12 +856,12 @@ ECOSYSTEMS = [("MCP server", r"\bMCP server|model context protocol"),
               ("Python package", r"pip install"), ("npm package", r"npm (i|install)\b|npx ")]
 
 
-def get_it(pages, checks, repo):
+def get_it(pages, checks, repo, listings=()):
     g = {}
     g["reseller_program"] = find(pages, r"\b(reseller|resell|partner program|channel partner|become a partner)\b") or no()
     g["referral_program"] = find(pages, r"referral program|affiliate program|refer a (friend|customer)|earn \d+% (commission|referral)") or no()
     g["hosted_by_maker"] = find(pages, r"(cloud|hosted|managed) (version|service|offering|plan)|sign up (for free|free)|get started (for )?free|start free trial") or no()
-    g["marketplaces"] = [mk for mk in MARKETPLACES if find(pages, re.escape(mk))]
+    g["marketplaces"] = sorted({mk for mk in MARKETPLACES if find(pages, re.escape(mk))} | {l["marketplace"] for l in listings})
     g["bring_your_own"] = [name for name, rx in ECOSYSTEMS if find(pages, rx)]
     g["self_host"] = checks["your_env"]["answer"]
     g["open_source"] = ((repo.get("license") or {}).get("spdx_id") or "").lower() in OSI
@@ -753,7 +930,7 @@ def main():
     ap.add_argument("--board-size", type=int, default=50)
     a = ap.parse_args()
 
-    mentions = src_github(a.window) + src_hackernews(a.window) + src_reddit(a.window) + src_producthunt(a.window) + src_news(a.window) + src_listings()
+    mentions = src_github(a.window) + src_hackernews(a.window) + src_reddit(a.window) + src_producthunt(a.window) + src_news(a.window) + src_marketplaces() + src_listings()
     agents = merge(mentions)
     live_sources = [s for s, v in source_status.items() if v == "ok"]
     # Never demand more sources than are reachable on this run.
@@ -815,11 +992,20 @@ def main():
             reject(ag["key"], "names no job it does for someone", own); continue
         ag["_why"]["job"] = job
         checks = run_checks(ag, pages)
-        listed = next((m["title"] for m in ag["mentions"] if m["source"] == "listed" and ":" in m["title"]), None)
-        desc = repo.get("description") or (listed.split(":", 1)[1].strip() if listed else None) or meta.get("description") or next((m["title"] for m in ag["mentions"]), "")
-        name = repo.get("name") or (listed.split(":", 1)[0].strip() if listed else None) or meta.get("name") or ag["key"].split(":", 1)[1]
-        if not repo and not pages and not listed:
+        # A named mention (a hand-written listing first, then a marketplace entry) supplies the
+        # name and description when the maker's own page is unreadable or says nothing useful.
+        named = next((m for m in ag["mentions"] if m["source"] == "listed" and m.get("name")), None) \
+            or next((m for m in ag["mentions"] if m.get("marketplace") and m.get("name")), None)
+        desc = repo.get("description") or (named or {}).get("description") or meta.get("description") or next((m["title"] for m in ag["mentions"]), "")
+        name = repo.get("name") or (named or {}).get("name") or meta.get("name") or ag["key"].split(":", 1)[1]
+        if not repo and not pages and not named:
             reject(ag["key"], "homepage could not be read"); continue
+        listings = []
+        for m in ag["mentions"]:
+            if m.get("marketplace") and m["marketplace"] not in [l["marketplace"] for l in listings]:
+                listings.append({"marketplace": m["marketplace"], "url": m["listing_url"], "usage": m.get("usage")})
+        top_usage = max((l["usage"] for l in listings if l.get("usage") and l["usage"].get("metric") == "users"),
+                        key=lambda u: u["n"] or 0, default=None)
         if not repo and meta.get("description"):
             r = why_not_agent(" ".join([meta.get("name", ""), meta["description"], next((m["title"] for m in ag["mentions"]), "")]))
             if r and NOT_AGENT_RX.search(meta["description"]):
@@ -839,9 +1025,12 @@ def main():
             "mention_links": [{"source": m["source"], "title": m["title"], "url": m["url"],
                                "date": m["date"][:10]} for m in ag["mentions"]][:8],
             "pages_checked": [p["url"] for p in pages],
+            # Where the app directories list it, with the number each one publishes. Not scored.
+            "marketplace_listings": listings,
+            "users": top_usage,
             "why": ag.get("_why"),
             "checks": checks, "score": sum(1 for c in checks.values() if c["answer"]),
-            "get_it": get_it(pages, checks, repo),
+            "get_it": get_it(pages, checks, repo, listings),
             # Not scored, not shown to buyers: a public partner, affiliate, referral or
             # reseller program, for the editor's list of makers to approach.
             "partner_program": find(pages, r"(partner|affiliate|referral|reseller|resale|channel)\s+program|become an? (partner|reseller|affiliate)|partner with us|refer (a|your) (friend|team|colleague|client)", negation_guard=False) or no(),
