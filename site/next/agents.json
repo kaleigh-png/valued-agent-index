@@ -206,8 +206,8 @@
   "checks": {
    "pricing": {
     "answer": true,
-    "url": "https://www.lindy.ai/pricing",
-    "quote": "$ 29.99 /mo 3,000 credits / mo 3,000 credits $29.99 4,000 credits $39.99 5,000 credits $49.99 6,000 credits\u2026"
+    "url": "https://www.lindy.ai",
+    "quote": "$49.99 /mo Monthly credits 5,000 credits / month 6,000 credits / month 7,000 credits / month 8,000 credits\u2026"
    },
    "free": {
     "answer": true,
@@ -237,7 +237,7 @@
    "no_training": {
     "answer": true,
     "url": "https://www.lindy.ai",
-    "quote": "SOC 2 Type II, GDPR and PIPEDA, encrypted in transit and at rest, and never used to train models."
+    "quote": "Never used to train models."
    },
    "security_page": {
     "answer": true,
@@ -247,7 +247,7 @@
    "certification": {
     "answer": true,
     "url": "https://www.lindy.ai",
-    "quote": "SOC 2 Type II, GDPR and PIPEDA, encrypted in transit and at rest, and never used to train models."
+    "quote": "SOC 2 Type II, audited by Johanson Group."
    },
    "your_env": {
     "answer": false,
@@ -257,7 +257,7 @@
    "audit_logs": {
     "answer": true,
     "url": "https://www.lindy.ai",
-    "quote": "Activity log Synced Call notes saved \u00b7 Ana Whitmore Deal moved \u00b7 Proposal sent Follow-up set \u00b7 Thursday + more CRM keeper I update your CRM after every call and email thread, so nothing slips."
+    "quote": "Enterprise adds SSO, audit logs, and HIPAA with a signed BAA."
    },
    "human_approval": {
     "answer": true,
@@ -313,7 +313,7 @@
    "content"
   ],
   "type": "Agent",
-  "stars": 1188,
+  "stars": 1217,
   "star_gain_7d": 26,
   "momentum_basis": "estimated",
   "sources": [
@@ -325,7 +325,7 @@
     "source": "github",
     "title": "warmbly/warmbly",
     "url": "https://github.com/warmbly/warmbly",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
    }
   ],
   "pages_checked": [
@@ -373,7 +373,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/warmbly/warmbly",
-    "quote": "Last code push 2026-12-08"
+    "quote": "Last code push 2026-12-09"
    },
    "no_training": {
     "answer": true,
@@ -1041,7 +1041,7 @@
    "assistant"
   ],
   "type": "Agent",
-  "stars": 5878,
+  "stars": 5880,
   "star_gain_7d": 228,
   "momentum_basis": "estimated",
   "sources": [
@@ -1053,7 +1053,7 @@
     "source": "github",
     "title": "ForeactLabs/OpenExecutive",
     "url": "https://github.com/ForeactLabs/OpenExecutive",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
    }
   ],
   "pages_checked": [
@@ -1110,7 +1110,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/ForeactLabs/OpenExecutive",
-    "quote": "Last code push 2026-12-08"
+    "quote": "Last code push 2026-12-09"
    },
    "no_training": {
     "answer": true,
@@ -4153,163 +4153,6 @@
   "rank": 28
  },
  {
-  "id": "whatflow-io",
-  "name": "WhatFlow: Whatsapp Automation",
-  "owner": null,
-  "description": "WhatFlow helps Shopify merchants automate order confirmations, abandoned cart recovery, fulfillment updates, and cancellations via WhatsApp, improving sales.",
-  "url": "https://whatflow.io/pricing",
-  "repo_url": null,
-  "license": null,
-  "industry": "E-commerce",
-  "jobs": [
-   "inbox-calendar",
-   "purchasing"
-  ],
-  "type": "Agent",
-  "stars": null,
-  "star_gain_7d": null,
-  "momentum_basis": null,
-  "sources": [
-   "shopify"
-  ],
-  "mentions_14d": 2,
-  "mention_links": [
-   {
-    "source": "shopify",
-    "title": "WhatFlow: Whatsapp Automation: WhatFlow helps Shopify merchants automate order confirmations, abandoned cart recovery, fulfillment updates, and cancellations via WhatsApp, improving sales.",
-    "url": "https://whatflow.io/pricing",
-    "date": "2026-12-09"
-   }
-  ],
-  "pages_checked": [
-   "https://whatflow.io/pricing",
-   "https://whatflow.io",
-   "https://whatflow.io/pricing",
-   "https://whatflow.io/security",
-   "https://whatflow.io/privacy",
-   "https://whatflow.io/docs",
-   "https://whatflow.io/case-studies",
-   "https://whatflow.io/changelog",
-   "https://whatflow.io/partners",
-   "https://whatflow.io/affiliates"
-  ],
-  "marketplace_listings": [
-   {
-    "marketplace": "Shopify App Store",
-    "url": "https://apps.shopify.com/whatflow",
-    "usage": {
-     "metric": "reviews",
-     "n": 268,
-     "text": "268 reviews, 4.1 of 5"
-    }
-   }
-  ],
-  "users": null,
-  "why": {
-   "kind": "product site",
-   "matched": "automation",
-   "topics": [],
-   "job": "inbox"
-  },
-  "checks": {
-   "pricing": {
-    "answer": true,
-    "url": "https://whatflow.io/pricing",
-    "quote": "Free $0 / month Plus usage charges 100 messages included Get started free \u2713 Automated order fulfillment alerts\u2026"
-   },
-   "free": {
-    "answer": true,
-    "url": "https://whatflow.io/pricing",
-    "quote": "\u2026free trial\u2026"
-   },
-   "docs": {
-    "answer": true,
-    "url": "https://whatflow.io/docs",
-    "quote": "Public documentation page"
-   },
-   "customer": {
-    "answer": true,
-    "url": "https://whatflow.io/pricing",
-    "quote": "\u2026Case studies\u2026"
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": true,
-    "url": "https://whatflow.io/changelog",
-    "quote": "RSS feed Covering December 18, 2024 to November 5, 2026 ."
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": true,
-    "url": "https://whatflow.io/security",
-    "quote": "Public security page / policy"
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": true,
-    "url": "https://whatflow.io",
-    "quote": "Please confirm order 1027 for $84.00 \ud83d\ude4f Confirm Order Cancel Order Confirm before you ship."
-   }
-  },
-  "score": 7,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": true,
-    "url": "https://whatflow.io/pricing",
-    "quote": "\u2026Affiliate program\u2026"
-   },
-   "hosted_by_maker": {
-    "answer": true,
-    "url": "https://whatflow.io/pricing",
-    "quote": "Free $0 / month Plus usage charges 100 messages included Get started free \u2713 Automated order fulfillment alerts \u2713 Custom WhatsApp message templates \u2713 Template library\u2026"
-   },
-   "marketplaces": [
-    "Shopify App Store"
-   ],
-   "bring_your_own": [
-    "Cursor",
-    "n8n"
-   ],
-   "self_host": false,
-   "open_source": false,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": true,
-   "url": "https://whatflow.io/pricing",
-   "quote": "\u2026Affiliate program\u2026"
-  },
-  "rank": 29
- },
- {
   "id": "hkuds-vibe-trading",
   "name": "Vibe-Trading",
   "owner": "HKUDS",
@@ -4324,8 +4167,8 @@
    "household"
   ],
   "type": "Agent",
-  "stars": 39854,
-  "star_gain_7d": 1108,
+  "stars": 39885,
+  "star_gain_7d": 1106,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -4336,7 +4179,7 @@
     "source": "github",
     "title": "HKUDS/Vibe-Trading",
     "url": "https://github.com/HKUDS/Vibe-Trading",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
    }
   ],
   "pages_checked": [
@@ -4380,12 +4223,12 @@
    "result": {
     "answer": true,
     "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md",
-    "quote": "In our tests on a 16K context window a run used 43% less input and finished 36% faster, with the same answer quality on a 128K window."
+    "quote": "On the financial-consultation questions of PersonaMem, the new memory answered about 71% correctly against 57% for the old one, and in our multi-session tests it used 13% less input."
    },
    "updated": {
     "answer": true,
     "url": "https://github.com/HKUDS/Vibe-Trading",
-    "quote": "Last code push 2026-12-08"
+    "quote": "Last code push 2026-12-09"
    },
    "no_training": {
     "answer": false,
@@ -4454,7 +4297,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 30
+  "rank": 29
  },
  {
   "id": "db-aeon-joshu-oss",
@@ -4481,7 +4324,7 @@
     "source": "github",
     "title": "db-aeon/joshu-oss",
     "url": "https://github.com/db-aeon/joshu-oss",
-    "date": "2026-12-06"
+    "date": "2026-12-09"
    }
   ],
   "pages_checked": [
@@ -4512,7 +4355,7 @@
    "free": {
     "answer": true,
     "url": "https://github.com/db-aeon/joshu-oss/blob/main/README.md",
-    "quote": "If you would rather not run a server, joshu.me hosts a box for you with a 14-day free trial."
+    "quote": "If you would rather not run a server, joshu.me hosts a box for you with a free trial."
    },
    "docs": {
     "answer": true,
@@ -4532,7 +4375,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/db-aeon/joshu-oss",
-    "quote": "Last code push 2026-12-06"
+    "quote": "Last code push 2026-12-09"
    },
    "no_training": {
     "answer": true,
@@ -4596,7 +4439,7 @@
    "url": "https://www.joshu.me",
    "quote": "\u2026AI scheduling assistant Best AI executive assistants Lindy alternatives Company About News Affiliate program Contact Open source Portable Soul Works with Email Phone Desktop Gmail Outlook Google Calendar Calendly Slack Microsoft Teams Zoom Telegram WhatsApp Google Drive Dropbox Notion HubSpot Salesforce All connectors\u2026"
   },
-  "rank": 31
+  "rank": 30
  },
  {
   "id": "otter-ai",
@@ -4758,7 +4601,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 32
+  "rank": 31
  },
  {
   "id": "avoma-com",
@@ -4902,7 +4745,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 33
+  "rank": 32
  },
  {
   "id": "clari-com",
@@ -5045,7 +4888,7 @@
    "url": "https://www.clari.com",
    "quote": "\u2026Reports Events Helpful Customer Stories Company About Us Why Salesloft Leadership Newsroom Become a Partner - Careers Diversity \u00a9 2026 Salesloft, Inc."
   },
-  "rank": 34
+  "rank": 33
  },
  {
   "id": "cradl-ai",
@@ -5192,7 +5035,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 35
+  "rank": 34
  },
  {
   "id": "decagon-ai",
@@ -5329,7 +5172,7 @@
    "url": "https://decagon.ai/partners",
    "quote": "Become a partner Grow your business alongside ours Decagon connects to the models, data, and systems an enterprise already uses."
   },
-  "rank": 36
+  "rank": 35
  },
  {
   "id": "digiparser-com",
@@ -5478,7 +5321,7 @@
    "url": "https://www.digiparser.com",
    "quote": "[email protected] Quick Links Home Pricing Integrations Documentation Blog Affiliate Program Privacy Policy Terms of Service Cookie Preferences Legal Contact Us Solutions For Manufacturing\u2026"
   },
-  "rank": 37
+  "rank": 36
  },
  {
   "id": "eightfold-ai",
@@ -5614,7 +5457,7 @@
    "url": "https://eightfold.ai/partners",
    "quote": "Log in to our Partner Portal Join our global network of talent partners Become a partner Eightfold is the agentic talent intelligence company that gives every HR leader, recruiter, and people manager the intelligence to see, develop, and deploy the full depth of talent around them."
   },
-  "rank": 38
+  "rank": 37
  },
  {
   "id": "hedy-bot",
@@ -5761,7 +5604,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 39
+  "rank": 38
  },
  {
   "id": "laxis-com",
@@ -5906,7 +5749,7 @@
    "url": "https://www.laxis.com",
    "quote": "Product Meeting Assistant Voice Keyboard Apple Watch Recorder AI Devices AI Sales Agent Spark Note & Dictation Resources Download Help Center Free Tools Blog Compare Company About Us Contact Us Affiliate Program Terms of Service Privacy Policy \u00a9 2026 Laxis Inc."
   },
-  "rank": 40
+  "rank": 39
  },
  {
   "id": "leadwinner-ai",
@@ -6051,7 +5894,7 @@
    "url": "https://leadwinner.ai",
    "quote": "Product Features Pricing How It Works Yelp Auto Responder Thumbtack Auto Responder Google LSA Auto Responder LeadWinner for iPhone Blog FAQ Comparisons Learn Company About Reviews Methodology Partner Program Log in Privacy Policy Terms of Use Help & Contact Contact [email protected] San Francisco, CA By industry\u2026"
   },
-  "rank": 41
+  "rank": 40
  },
  {
   "id": "leena-ai",
@@ -6185,7 +6028,7 @@
    "url": "https://leena.ai/partners",
    "quote": "Leena AI Partner Program Resell & Embed Agentic AI Solutions New Now a Gartner\u00ae Pioneer for AI Agents in HR, twice\u2026"
   },
-  "rank": 42
+  "rank": 41
  },
  {
   "id": "salesforce-com",
@@ -6332,7 +6175,7 @@
    "url": "https://www.salesforce.com/agentforce/",
    "quote": "About our partners AgentExchange (formerly AppExchange) Partner Agents Partner Apps Slack Solutions Implementation Partners Partner Program Pricing Back Pricing Find pricing options for each Salesforce product."
   },
-  "rank": 43
+  "rank": 42
  },
  {
   "id": "sembly-ai",
@@ -6479,7 +6322,7 @@
    "url": "https://www.sembly.ai",
    "quote": "\u2026Affiliate Program\u2026"
   },
-  "rank": 44
+  "rank": 43
  },
  {
   "id": "spellbook-legal",
@@ -6548,7 +6391,7 @@
    "result": {
     "answer": true,
     "url": "https://www.spellbook.legal",
-    "quote": "$21M One customer\u2019s legal savings Keep contract work in-house Save on outside counsel \u200b 4\u00d7 Faster contract turnaround Deals close in days, not weeks Sign deals faster \u200b 100 Contracts per lawyer,\u2026"
+    "quote": "4x Faster contract turnaround Deals close in days, not weeks Accelerate your team \u200b 63% of reviews surface material errors Miss nothing 63% of contracts filed to the SEC contain errors."
    },
    "updated": {
     "answer": true,
@@ -6615,7 +6458,7 @@
    "url": "https://www.spellbook.legal",
    "quote": "Customers Company Back Company Careers News & Press Contact Us Join our community Become a Partner Academic Partnerships Featured Blog Watch Kate run through Comprehensive Reviews Login Login Book a demo Book a demo Start using Spellbook today Need to discuss your specific use case?"
   },
-  "rank": 45
+  "rank": 44
  },
  {
   "id": "maestrolabs-com",
@@ -6760,7 +6603,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 46
+  "rank": 45
  },
  {
   "id": "tipalti-com",
@@ -6897,7 +6740,7 @@
    "url": "https://tipalti.com",
    "quote": "\u2026Ratings & Reviews Tipalti Insiders Program For Partners Empower your clients with automation Become a Partner Partner Portal Learning Center Insights and tools to elevate your expertise Blog Resources & Guides Webinars & Events Payee FAQs Customer stories Create Music Group \u201cA primary benefit of joining Create is your\u2026"
   },
-  "rank": 47
+  "rank": 46
  },
  {
   "id": "tldv-io",
@@ -7043,7 +6886,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 48
+  "rank": 47
  },
  {
   "id": "sipeed-picoclaw",
@@ -7058,8 +6901,8 @@
    "assistant"
   ],
   "type": "Agent",
-  "stars": 30197,
-  "star_gain_7d": 687,
+  "stars": 30202,
+  "star_gain_7d": 686,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -7182,7 +7025,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 49
+  "rank": 48
  },
  {
   "id": "ibuilder-massing",
@@ -7324,7 +7167,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 50
+  "rank": 49
  },
  {
   "id": "melgarafael-deskcommcrm",
@@ -7341,7 +7184,7 @@
    "paperwork"
   ],
   "type": "Agent",
-  "stars": 5708,
+  "stars": 5712,
   "star_gain_7d": 178,
   "momentum_basis": "estimated",
   "sources": [
@@ -7491,6 +7334,7 @@
    "bring_your_own": [
     "MCP server",
     "Claude Code",
+    "Cursor",
     "Codex",
     "n8n",
     "Docker",
@@ -7506,7 +7350,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 51
+  "rank": 50
  },
  {
   "id": "copy-ai",
@@ -7661,7 +7505,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 52
+  "rank": 51
  },
  {
   "id": "hubspot-com",
@@ -7825,7 +7669,7 @@
    "url": "https://www.hubspot.com",
    "quote": "Sustainability Community & Events UNBOUND Event Webinars HubSpot Community HubSpot User Groups Partners Solutions Partner Program Technology Partner Program Affiliate Partner Program Education Partner Program Startup Partner Program Education The Loop Marketing Playbook What Is Inbound Marketing?"
   },
-  "rank": 53
+  "rank": 52
  },
  {
   "id": "agentmatica-com",
@@ -7975,7 +7819,7 @@
    "url": "https://agentmatica.com",
    "quote": "\u2026alternative Chatwoot alternative Big Sur AI alternative Company About Contact Book a call Affiliate program For agencies Legal Terms Privacy Cookies Security DPA Data deletion llms.txt llms-full.txt \u00a9 2026 Agentmatica ."
   },
-  "rank": 54
+  "rank": 53
  },
  {
   "id": "aiassistworks-com",
@@ -8133,7 +7977,7 @@
    "url": "https://www.aiassistworks.com",
    "quote": "Advertisement AiAssistWorks Reviews AiAssistWorks Reviews About Us Billing Help Blog Affiliate Program Referral Program Free AI Tools for Education & Non Profit Privacy Policy Term Of Service AI\u2026"
   },
-  "rank": 55
+  "rank": 54
  },
  {
   "id": "alttext-ai",
@@ -8281,7 +8125,7 @@
    "url": "https://alttext.ai/partners",
    "quote": "\u2026Integrations Pricing Support Blog Sign In Start Free Home Solutions Partners Home Solutions Partners Partner Program Your brand."
   },
-  "rank": 56
+  "rank": 55
  },
  {
   "id": "apollo-io",
@@ -8420,7 +8264,7 @@
    "url": "https://www.apollo.io/partners",
    "quote": "Apollo.io Partner Program Grow Your Business With Sales Intelligence Products GTM Layers Data Unify data into one\u2026"
   },
-  "rank": 57
+  "rank": 56
  },
  {
   "id": "deepl-com",
@@ -8565,7 +8409,7 @@
    "url": "https://www.deepl.com",
    "quote": "\u2026Become a Partner\u2026"
   },
-  "rank": 58
+  "rank": 57
  },
  {
   "id": "digits-com",
@@ -8703,6 +8547,161 @@
    "answer": false,
    "url": null,
    "quote": null
+  },
+  "rank": 58
+ },
+ {
+  "id": "dsers-com",
+  "name": "DSers: Dropship+AliExpress+AI",
+  "owner": null,
+  "description": "DSers is the official Alibaba group partner with AI automated dropshipping solution for fast fulfillment from AliExpress/1688/Agent with China&USA suppliers",
+  "url": "https://www.dsers.com/pricing",
+  "repo_url": null,
+  "license": null,
+  "industry": "General purpose",
+  "jobs": [
+   "purchasing"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "shopify"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "shopify",
+    "title": "DSers: Dropship+AliExpress+AI: DSers is the official Alibaba group partner with AI automated dropshipping solution for fast fulfillment from AliExpress/1688/Agent with China&USA suppliers",
+    "url": "https://www.dsers.com/pricing",
+    "date": "2026-12-09"
+   }
+  ],
+  "pages_checked": [
+   "https://www.dsers.com/pricing",
+   "https://www.dsers.com",
+   "https://www.dsers.com/pricing",
+   "https://www.dsers.com/security",
+   "https://www.dsers.com/trust",
+   "https://www.dsers.com/privacy",
+   "https://www.dsers.com/docs",
+   "https://www.dsers.com/customers",
+   "https://www.dsers.com/case-studies",
+   "https://www.dsers.com/changelog",
+   "https://www.dsers.com/partners",
+   "https://www.dsers.com/affiliates"
+  ],
+  "marketplace_listings": [
+   {
+    "marketplace": "Shopify App Store",
+    "url": "https://apps.shopify.com/dsers",
+    "usage": {
+     "metric": "reviews",
+     "n": 6347,
+     "text": "6347 reviews, 5.0 of 5"
+    }
+   }
+  ],
+  "users": null,
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "order processing"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://www.dsers.com/pricing",
+    "quote": "Monthly Yearly(20%OFF) Enterprise $ 499.9 /Month 14 days free trial START FREE TRIAL Start Selling Fast With: 50 stores 100K products 5 sales\u2026"
+   },
+   "free": {
+    "answer": true,
+    "url": "https://www.dsers.com/pricing",
+    "quote": "\u2026Try for free\u2026"
+   },
+   "docs": {
+    "answer": true,
+    "url": "https://www.dsers.com/docs",
+    "quote": "Public documentation page"
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.dsers.com/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://www.dsers.com/pricing",
+    "quote": "\u2026Activity Log\u2026"
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 5,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://www.dsers.com/pricing",
+    "quote": "\u2026Partner Program\u2026"
+   },
+   "referral_program": {
+    "answer": true,
+    "url": "https://www.dsers.com/pricing",
+    "quote": "\u2026Affiliate Program\u2026"
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://www.dsers.com/pricing",
+    "quote": "Monthly Yearly(20%OFF) Enterprise $ 499.9 /Month 14 days free trial START FREE TRIAL Start Selling Fast With: 50 stores 100K products 5 sales channels 50 staff accounts 10 PayPal\u2026"
+   },
+   "marketplaces": [
+    "Shopify App Store"
+   ],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.dsers.com/pricing",
+   "quote": "\u2026Affiliate Program\u2026"
   },
   "rank": 59
  },
@@ -10413,6 +10412,156 @@
   "rank": 71
  },
  {
+  "id": "weglot-com",
+  "name": "Weglot: AI Translation & SEO",
+  "owner": null,
+  "description": "Weglot lets you launch a multilingual eCommerce store in under 5 minutes. Start with automatically-generated AI-powered translations (DeepL, Goog...",
+  "url": "https://weglot.com/pricing",
+  "repo_url": null,
+  "license": null,
+  "industry": "E-commerce",
+  "jobs": [
+   "content"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "shopify"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "shopify",
+    "title": "Weglot: AI Translation & SEO: Weglot lets you launch a multilingual eCommerce store in under 5 minutes. Start with automatically-generated AI-powered translations (DeepL, Goog...",
+    "url": "https://weglot.com/pricing",
+    "date": "2026-12-09"
+   }
+  ],
+  "pages_checked": [
+   "https://weglot.com/pricing",
+   "https://weglot.com",
+   "https://weglot.com/pricing",
+   "https://weglot.com/security",
+   "https://weglot.com/privacy",
+   "https://weglot.com/customers",
+   "https://weglot.com/partners"
+  ],
+  "marketplace_listings": [
+   {
+    "marketplace": "Shopify App Store",
+    "url": "https://apps.shopify.com/weglot",
+    "usage": {
+     "metric": "reviews",
+     "n": 704,
+     "text": "704 reviews, 4.5 of 5"
+    }
+   }
+  ],
+  "users": null,
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "translation"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://weglot.com/pricing",
+    "quote": "Best value Free Best for testing Weglot on a small site Free for first 14 days \u20ac0 /month $0 /month \u20ac0 /year $0 /year 0 kgCO 2 e 0 kgCO 2 e 2,000 total words Total unique words translated across all your languages."
+   },
+   "free": {
+    "answer": true,
+    "url": "https://weglot.com/pricing",
+    "quote": "Respond.io Software L\u2019\u00e9quipe Creative Agency Polaar Retail Contact sales Login Try for free EN EN ES IT DE FR JA NL Product How Weglot Works See how Weglot replaces fragmented tools with a single system that manages your entire translation workflow, from setup to publishing."
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://weglot.com/pricing",
+    "quote": "International Growth Calculator Competitor Analysis Tool Multilingual GEO Report Customer stories Real success stories from companies using Weglot to grow globally and connect with multilingual audiences."
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://weglot.com/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://weglot.com/security",
+    "quote": "Learn more about Weglot\u2019s compliance with SOC 2 and GDPR standards SOC 2 Type 2 Weglot\u2019s SOC 2 compliance reassures customer data protection based on 5 trust service principles."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 5,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://weglot.com/partners",
+    "quote": "Our vetted partners Join our partner program Technology partners Integrate Weglot into your platform so users can go multilingual instantly, and earn commission on referred subscriptions."
+   },
+   "referral_program": {
+    "answer": true,
+    "url": "https://weglot.com/privacy",
+    "quote": "Affiliate Program We have set up an affiliate program, through which publishers of sites and applications can commit to advertise our services on their sites and applications."
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://weglot.com/pricing",
+    "quote": "Get started free - No commitment No-code solution AI translation Full editing control Multilingual SEO Language-specific\u2026"
+   },
+   "marketplaces": [
+    "Shopify App Store"
+   ],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://weglot.com/privacy",
+   "quote": "Affiliate Program We have set up an affiliate program, through which publishers of sites and applications can commit to advertise our services on their sites and applications."
+  },
+  "rank": 72
+ },
+ {
   "id": "ziphq-com",
   "name": "Zip",
   "owner": null,
@@ -10546,7 +10695,149 @@
    "url": "https://ziphq.com/partners",
    "quote": "Become a referral partner Partner portal login Refer a client, earn 20% of their Year 1 ACV You make the introduction."
   },
-  "rank": 72
+  "rank": 73
+ },
+ {
+  "id": "debpalash-voicestudio",
+  "name": "VoiceStudio",
+  "owner": "debpalash",
+  "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+  "url": "https://voicestudio.sh",
+  "repo_url": "https://github.com/debpalash/VoiceStudio",
+  "license": "AGPL-3.0",
+  "industry": "General purpose",
+  "jobs": [
+   "meeting-notes"
+  ],
+  "type": "Agent",
+  "stars": 125121,
+  "star_gain_7d": 3591,
+  "momentum_basis": "estimated",
+  "sources": [
+   "github"
+  ],
+  "mentions_14d": 1,
+  "mention_links": [
+   {
+    "source": "github",
+    "title": "debpalash/VoiceStudio",
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "date": "2026-12-09"
+   }
+  ],
+  "pages_checked": [
+   "https://github.com/debpalash/VoiceStudio/blob/main/README.md",
+   "https://voicestudio.sh",
+   "https://voicestudio.sh/privacy",
+   "https://voicestudio.sh/docs",
+   "https://voicestudio.sh/partners"
+  ],
+  "marketplace_listings": [],
+  "users": null,
+  "why": {
+   "kind": "GitHub repo",
+   "matched": "ai",
+   "topics": [],
+   "job": "transcription"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://voicestudio.sh",
+    "quote": "\u2026125K GitHub stars 596K Downloads 103K Docker pulls Go Pro Commercial License Batch dubbing Watch folders Remote GPU workers Pro List price: $ 199 Launch price: $ 99 per user / year Lifetime List price: $ 499 Launch price: $ 199 per user \u00b7 one-time Try free for 7 days Compare plans Little questions, short answers."
+   },
+   "free": {
+    "answer": true,
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "quote": "Open-source license: AGPL-3.0 (free to use)"
+   },
+   "docs": {
+    "answer": true,
+    "url": "https://github.com/debpalash/VoiceStudio/blob/main/README.md",
+    "quote": "With a coding agent (Claude Code, Codex, Cursor, \u2026), paste: text Install the VoiceStudio app on this device and verify it works, following https://github.com/debpalash/VoiceStudio/blob/main/docs/install/agent.md Upgrading from 0.5.3 or older (the Tauri app)?"
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": true,
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "quote": "Last code push 2026-12-09"
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": true,
+    "url": "https://github.com/debpalash/VoiceStudio/blob/main/README.md",
+    "quote": "\u2026href=\"https://github.com/debpalash/VoiceStudio/pkgs/container/voicestudio\" Run locally on the CPU (Bash) sh export OMNIVOICE API KEY=\"$(openssl rand -hex 32)\" docker run -d\u2026"
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 5,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://voicestudio.sh/partners",
+    "quote": "Partners: integrate, sponsor and resell VoiceStudio Skip to content VoiceStudio ."
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Docker",
+    "npm package"
+   ],
+   "self_host": true,
+   "open_source": true,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 74
  },
  {
   "id": "bilawalsidhu-gods-eye-view",
@@ -10561,8 +10852,8 @@
    "travel"
   ],
   "type": "Agent",
-  "stars": 68637,
-  "star_gain_7d": 2841,
+  "stars": 68784,
+  "star_gain_7d": 2836,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -10686,7 +10977,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 73
+  "rank": 75
  },
  {
   "id": "n8n-io-nod",
@@ -10702,8 +10993,8 @@
    "invoices"
   ],
   "type": "Agent",
-  "stars": 7213,
-  "star_gain_7d": 678,
+  "stars": 7269,
+  "star_gain_7d": 677,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -10831,7 +11122,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 74
+  "rank": 76
  },
  {
   "id": "shy3130-tick-stock-panel",
@@ -10846,7 +11137,7 @@
    "markets"
   ],
   "type": "Agent",
-  "stars": 8821,
+  "stars": 8846,
   "star_gain_7d": 355,
   "momentum_basis": "estimated",
   "sources": [
@@ -10978,7 +11269,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 75
+  "rank": 77
  },
  {
   "id": "tnt-likely-panwatch",
@@ -10993,7 +11284,7 @@
    "markets"
   ],
   "type": "Agent",
-  "stars": 2663,
+  "stars": 2662,
   "star_gain_7d": 58,
   "momentum_basis": "estimated",
   "sources": [
@@ -11119,7 +11410,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 76
+  "rank": 78
  },
  {
   "id": "open-nvr-open-nvr",
@@ -11264,7 +11555,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 77
+  "rank": 79
  },
  {
   "id": "edmozley-freeitsm",
@@ -11405,7 +11696,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 78
+  "rank": 80
  },
  {
   "id": "lambdadevelopment-lambda-erp",
@@ -11547,7 +11838,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 79
+  "rank": 81
  },
  {
   "id": "docgpt-ai",
@@ -11721,7 +12012,7 @@
    "url": "https://docgpt.ai",
    "quote": "\u2026Affiliate program\u2026"
   },
-  "rank": 80
+  "rank": 82
  },
  {
   "id": "fathom-video",
@@ -11872,7 +12163,7 @@
    "url": "https://fathom.video",
    "quote": "Built-In Solutions Resources Resource Hub Help Center Partner Program Launchpad TRY FATHOM TODAY Terms of Service Privacy Policy Security & Compliance Status Fathom\u2026"
   },
-  "rank": 81
+  "rank": 83
  },
  {
   "id": "simplemetrics-xyz",
@@ -12031,7 +12322,173 @@
    "url": null,
    "quote": null
   },
-  "rank": 82
+  "rank": 84
+ },
+ {
+  "id": "staircase-ai",
+  "name": "Staircase AI app for Google Gmail\u2122 Calendar\u2122",
+  "owner": null,
+  "description": "Connect Google Gmail\u2122 and Google Calendar with Staircase AI for customer intelligence and relationship analytics",
+  "url": "https://staircase.ai",
+  "repo_url": null,
+  "license": null,
+  "industry": "Research & data",
+  "jobs": [
+   "churn",
+   "inbox-calendar",
+   "data-reports"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "google-workspace"
+  ],
+  "mentions_14d": 3,
+  "mention_links": [
+   {
+    "source": "google-workspace",
+    "title": "Staircase AI app for Google Gmail\u2122 Calendar\u2122: Connect Google Gmail\u2122 and Google Calendar with Staircase AI for customer intelligence and relationship analytics",
+    "url": "https://staircase.ai",
+    "date": "2026-12-09"
+   },
+   {
+    "source": "google-workspace",
+    "title": "Staircase AI for Google Meet\u2122: Connect Google Meet\u2122 with Staircase AI for customer intelligence and relationship analytics",
+    "url": "https://staircase.ai",
+    "date": "2026-12-09"
+   }
+  ],
+  "pages_checked": [
+   "https://staircase.ai",
+   "https://staircase.ai/pricing",
+   "https://staircase.ai/security",
+   "https://staircase.ai/trust",
+   "https://staircase.ai/privacy",
+   "https://staircase.ai/docs",
+   "https://staircase.ai/customers",
+   "https://staircase.ai/case-studies",
+   "https://staircase.ai/changelog",
+   "https://staircase.ai/partners",
+   "https://staircase.ai/affiliates"
+  ],
+  "marketplace_listings": [
+   {
+    "marketplace": "Google Workspace Marketplace",
+    "url": "https://workspace.google.com/marketplace/app/staircase_ai_app_for_google_gmail_calend/117770981188",
+    "usage": {
+     "metric": "users",
+     "n": 49257,
+     "text": "49K+ users"
+    }
+   }
+  ],
+  "users": {
+   "metric": "users",
+   "n": 49257,
+   "text": "49K+ users"
+  },
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "calendar"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": true,
+    "url": "https://staircase.ai/docs",
+    "quote": "Public documentation page"
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://staircase.ai",
+    "quote": "Customer Retention Platform Build on Gainsight Solutions Onboarding Adoption Engagement Learning Renewal Expansion Resources Demo Center Customer Stories Newsroom Podcast Webinars & Events Community University Gainsight is named a Leader in the Gartner\u00ae Magic Quadrant\u2122 for Customer Success Platforms 2026."
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://staircase.ai/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://staircase.ai",
+    "quote": "Proactive security and privacy Built for global revenue teams with ISO 27001 and ISO 42001 certifications, EU data center options, automatic PII anonymization, and role-based access controls\u2014so you can scale customer intelligence without compromising compliance or trust."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 4,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [
+    "Google Workspace Marketplace"
+   ],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 85
  },
  {
   "id": "youratlas-com",
@@ -12175,7 +12632,7 @@
    "url": "https://youratlas.com/pricing",
    "quote": "White Label includes access to the partner program and brandable funnels."
   },
-  "rank": 83
+  "rank": 86
  },
  {
   "id": "chatbotgen-com",
@@ -12322,153 +12779,7 @@
    "url": "https://www.chatbotgen.com/pricing",
    "quote": "Affiliate program Every plan, side by side."
   },
-  "rank": 84
- },
- {
-  "id": "chatty-net",
-  "name": "Chatty AI Chatbot & Live Chat",
-  "owner": null,
-  "description": "With AI Sales Agent, Chatty is the sales-first chat platform for Shopify to provide exceptional customer support to boost sales. See which orders chat closed.",
-  "url": "https://chatty.net/pricing",
-  "repo_url": null,
-  "license": null,
-  "industry": "E-commerce",
-  "jobs": [
-   "support-tickets"
-  ],
-  "type": "Agent",
-  "stars": null,
-  "star_gain_7d": null,
-  "momentum_basis": null,
-  "sources": [
-   "shopify"
-  ],
-  "mentions_14d": 2,
-  "mention_links": [
-   {
-    "source": "shopify",
-    "title": "Chatty AI Chatbot & Live Chat: With AI Sales Agent, Chatty is the sales-first chat platform for Shopify to provide exceptional customer support to boost sales. See which orders chat closed.",
-    "url": "https://chatty.net/pricing",
-    "date": "2026-12-09"
-   }
-  ],
-  "pages_checked": [
-   "https://chatty.net/pricing",
-   "https://chatty.net",
-   "https://chatty.net/pricing"
-  ],
-  "marketplace_listings": [
-   {
-    "marketplace": "Shopify App Store",
-    "url": "https://apps.shopify.com/chatty",
-    "usage": {
-     "metric": "reviews",
-     "n": 1803,
-     "text": "1803 reviews, 4.9 of 5"
-    }
-   }
-  ],
-  "users": null,
-  "why": {
-   "kind": "product site",
-   "matched": "ai",
-   "topics": [],
-   "job": "sales"
-  },
-  "checks": {
-   "pricing": {
-    "answer": true,
-    "url": "https://chatty.net/pricing",
-    "quote": "\u2026People who need inbox access 1 2 3 5 10 15 25 50 monthly Yearly \u221215% Recommended plan: Pro, $68.99 per month."
-   },
-   "free": {
-    "answer": true,
-    "url": "https://chatty.net/pricing",
-    "quote": "\u2026free trial\u2026"
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "customer": {
-    "answer": true,
-    "url": "https://chatty.net",
-    "quote": "\u2026in 8 months $121K assisted revenue 3,439 orders , 27 min median from chat to order See all customer stories Assisted revenue is the revenue from orders that followed a Chatty conversation."
-   },
-   "result": {
-    "answer": true,
-    "url": "https://chatty.net",
-    "quote": "DRIP Agency, 117 brands, 2025 to 2026 2.7x higher conversion rate for returning visitors than for first-time visitors."
-   },
-   "updated": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   }
-  },
-  "score": 4,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [
-    "Shopify App Store"
-   ],
-   "bring_your_own": [],
-   "self_host": false,
-   "open_source": false,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": false,
-   "url": null,
-   "quote": null
-  },
-  "rank": 85
+  "rank": 87
  },
  {
   "id": "contactsflow-ai",
@@ -12619,7 +12930,7 @@
    "url": "https://www.contactsflow.ai/partners",
    "quote": "Become a Reseller - ContactsFlow\u00e2\u0084\u00a2 for Gmail\u00c2\u00ae Features Admin Console Pricing Partners Blogs Get it - free\u2026"
   },
-  "rank": 86
+  "rank": 88
  },
  {
   "id": "invofox-com",
@@ -12761,7 +13072,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 87
+  "rank": 89
  },
  {
   "id": "kincode-ai",
@@ -12915,7 +13226,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 88
+  "rank": 90
  },
  {
   "id": "levelpath-com",
@@ -13052,7 +13363,7 @@
    "url": "https://www.levelpath.com/partners",
    "quote": "Partner With Us Levelpath Meet Ranger: See what autonomous procurement looks like in practice \u2192 Platform Back Ranger Overview The Autonomous Procurement platform."
   },
-  "rank": 89
+  "rank": 91
  },
  {
   "id": "meetingjuice-com",
@@ -13207,7 +13518,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 90
+  "rank": 92
  },
  {
   "id": "moveworks-com",
@@ -13344,7 +13655,7 @@
    "url": "https://www.moveworks.com",
    "quote": "\u2026Academy Developers Help docs Frequently asked questions Company Contact us About us Partners Become a partner Trust and security Customers Newsroom Careers \u00a9 2026 Moveworks, Inc."
   },
-  "rank": 91
+  "rank": 93
  },
  {
   "id": "outreach-io",
@@ -13484,7 +13795,7 @@
    "url": "https://www.outreach.io",
    "quote": "\u2026news See the latest updates \u200b Outreach Marketplace Browse Outreach Integrations Partners \u200b Become a Partner Marketplace, Referral and Services partners \u200b Partner Portal Log in to the Partner Portal Pricing Sign in Get a demo Get a demo Agentic AI Platform for Revenue Teams Stop buying software."
   },
-  "rank": 92
+  "rank": 94
  },
  {
   "id": "quilgo-com",
@@ -13636,7 +13947,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 93
+  "rank": 95
  },
  {
   "id": "regie-ai",
@@ -13774,7 +14085,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 94
+  "rank": 96
  },
  {
   "id": "secureframe-com",
@@ -13916,7 +14227,7 @@
    "url": "https://secureframe.com",
    "quote": "\u2026Become a Partner\u2026"
   },
-  "rank": 95
+  "rank": 97
  },
  {
   "id": "semrush-com",
@@ -14066,7 +14377,7 @@
    "url": "https://www.semrush.com",
    "quote": "\u2026Data Integrations App Center Data Products About Semrush About Us Careers Stats and Facts Affiliate Program Contact Us Explore our latest research into which brands are winning in AI visibility and why."
   },
-  "rank": 96
+  "rank": 98
  },
  {
   "id": "setsmart-io",
@@ -14215,7 +14526,7 @@
    "url": "https://setsmart.io/affiliates",
    "quote": "SetSmart Affiliate Program set smart How it works?"
   },
-  "rank": 97
+  "rank": 99
  },
  {
   "id": "surferseo-com",
@@ -14355,7 +14666,7 @@
    "url": "https://surferseo.com",
    "quote": "Plac Solny 14/3 50-062 Wroc\u00c5\u0082aw, Poland VAT ID: PL8971860264 English Fran\u00c3\u00a7ais Deutsch Office Address Affiliate Program AI Instructions Contact Platform Monitor AI Search Visibility Connect Surfer via MCP Improve\u2026"
   },
-  "rank": 98
+  "rank": 100
  },
  {
   "id": "translationlab-app",
@@ -14397,8 +14708,8 @@
     "url": "https://apps.shopify.com/content-translation",
     "usage": {
      "metric": "reviews",
-     "n": 1012,
-     "text": "1012 reviews, 5.0 of 5"
+     "n": 1013,
+     "text": "1013 reviews, 5.0 of 5"
     }
    }
   ],
@@ -14502,7 +14813,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 99
+  "rank": 101
  },
  {
   "id": "titletrackr-com",
@@ -14656,7 +14967,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 100
+  "rank": 102
  },
  {
   "id": "vanta-com",
@@ -14796,149 +15107,7 @@
    "url": "https://www.vanta.com",
    "quote": "AWS Continuous compliance for teams building with AWS Partners Partner program overview Set yourself apart with Vanta."
   },
-  "rank": 101
- },
- {
-  "id": "debpalash-voicestudio",
-  "name": "VoiceStudio",
-  "owner": "debpalash",
-  "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-  "url": "https://voicestudio.sh",
-  "repo_url": "https://github.com/debpalash/VoiceStudio",
-  "license": "AGPL-3.0",
-  "industry": "General purpose",
-  "jobs": [
-   "meeting-notes"
-  ],
-  "type": "Agent",
-  "stars": 124715,
-  "star_gain_7d": 3590,
-  "momentum_basis": "estimated",
-  "sources": [
-   "github"
-  ],
-  "mentions_14d": 1,
-  "mention_links": [
-   {
-    "source": "github",
-    "title": "debpalash/VoiceStudio",
-    "url": "https://github.com/debpalash/VoiceStudio",
-    "date": "2026-12-09"
-   }
-  ],
-  "pages_checked": [
-   "https://github.com/debpalash/VoiceStudio/blob/main/README.md",
-   "https://voicestudio.sh",
-   "https://voicestudio.sh/privacy",
-   "https://voicestudio.sh/docs",
-   "https://voicestudio.sh/partners"
-  ],
-  "marketplace_listings": [],
-  "users": null,
-  "why": {
-   "kind": "GitHub repo",
-   "matched": "ai",
-   "topics": [],
-   "job": "transcription"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "free": {
-    "answer": true,
-    "url": "https://github.com/debpalash/VoiceStudio",
-    "quote": "Open-source license: AGPL-3.0 (free to use)"
-   },
-   "docs": {
-    "answer": true,
-    "url": "https://github.com/debpalash/VoiceStudio/blob/main/README.md",
-    "quote": "With a coding agent (Claude Code, Codex, Cursor, \u2026), paste: text Install the VoiceStudio app on this device and verify it works, following https://github.com/debpalash/VoiceStudio/blob/main/docs/install/agent.md Upgrading from 0.5.3 or older (the Tauri app)?"
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": true,
-    "url": "https://github.com/debpalash/VoiceStudio",
-    "quote": "Last code push 2026-12-09"
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": true,
-    "url": "https://github.com/debpalash/VoiceStudio/blob/main/README.md",
-    "quote": "\u2026href=\"https://github.com/debpalash/VoiceStudio/pkgs/container/voicestudio\" Run locally on the CPU (Bash) sh export OMNIVOICE API KEY=\"$(openssl rand -hex 32)\" docker run -d\u2026"
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   }
-  },
-  "score": 4,
-  "get_it": {
-   "reseller_program": {
-    "answer": true,
-    "url": "https://voicestudio.sh/partners",
-    "quote": "Partners: integrate, sponsor and resell VoiceStudio Skip to content VoiceStudio ."
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [],
-   "bring_your_own": [
-    "Claude Code",
-    "Cursor",
-    "Codex",
-    "Docker",
-    "npm package"
-   ],
-   "self_host": true,
-   "open_source": true,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": false,
-   "url": null,
-   "quote": null
-  },
-  "rank": 102
+  "rank": 103
  },
  {
   "id": "zhulinsen-daily-stock-analysis",
@@ -14954,8 +15123,8 @@
    "data-reports"
   ],
   "type": "Agent",
-  "stars": 76903,
-  "star_gain_7d": 1618,
+  "stars": 77037,
+  "star_gain_7d": 1617,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -14966,7 +15135,7 @@
     "source": "github",
     "title": "ZhuLinsen/daily_stock_analysis",
     "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
    }
   ],
   "pages_checked": [
@@ -15013,7 +15182,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-    "quote": "Last code push 2026-12-08"
+    "quote": "Last code push 2026-12-09"
    },
    "no_training": {
     "answer": false,
@@ -15080,7 +15249,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 103
+  "rank": 104
  },
  {
   "id": "thu-maic-openmaic",
@@ -15095,8 +15264,8 @@
    "teaching"
   ],
   "type": "Agent",
-  "stars": 46322,
-  "star_gain_7d": 1189,
+  "stars": 46496,
+  "star_gain_7d": 1191,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -15218,7 +15387,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 104
+  "rank": 105
  },
  {
   "id": "alpha-dojo-dojoagents",
@@ -15234,7 +15403,7 @@
    "research"
   ],
   "type": "Agent",
-  "stars": 3756,
+  "stars": 3755,
   "star_gain_7d": 130,
   "momentum_basis": "estimated",
   "sources": [
@@ -15246,7 +15415,7 @@
     "source": "github",
     "title": "Alpha-Dojo/DojoAgents",
     "url": "https://github.com/Alpha-Dojo/DojoAgents",
-    "date": "2026-12-07"
+    "date": "2026-12-09"
    }
   ],
   "pages_checked": [
@@ -15293,7 +15462,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/Alpha-Dojo/DojoAgents",
-    "quote": "Last code push 2026-12-07"
+    "quote": "Last code push 2026-12-09"
    },
    "no_training": {
     "answer": false,
@@ -15358,7 +15527,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 105
+  "rank": 106
  },
  {
   "id": "krushnavardhanreddy-paperpilot",
@@ -15501,7 +15670,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 106
+  "rank": 107
  },
  {
   "id": "galz10-fo",
@@ -15517,7 +15686,7 @@
   ],
   "type": "Agent",
   "stars": 50,
-  "star_gain_7d": 38,
+  "star_gain_7d": 35,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -15637,7 +15806,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 107
+  "rank": 108
  },
  {
   "id": "bruce848647703-atlas-multiasset-advisor",
@@ -15653,8 +15822,8 @@
    "markets"
   ],
   "type": "Agent",
-  "stars": 226,
-  "star_gain_7d": 15,
+  "stars": 231,
+  "star_gain_7d": 16,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -15777,7 +15946,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 108
+  "rank": 109
  },
  {
   "id": "lethe044-hermes-life-os",
@@ -15918,7 +16087,139 @@
    "url": null,
    "quote": null
   },
-  "rank": 109
+  "rank": 110
+ },
+ {
+  "id": "jogonono2-bot-scam-shield-arena",
+  "name": "scam-shield-arena",
+  "owner": "jogonono2-bot",
+  "description": "AI Anti-Fraud Trainer 2026: Interactive Scam Defense Simulation",
+  "url": "https://github.com/jogonono2-bot/scam-shield-arena",
+  "repo_url": "https://github.com/jogonono2-bot/scam-shield-arena",
+  "license": null,
+  "industry": "General purpose",
+  "jobs": [
+   "diligence"
+  ],
+  "type": "Agent",
+  "stars": 56,
+  "star_gain_7d": 4,
+  "momentum_basis": "estimated",
+  "sources": [
+   "github"
+  ],
+  "mentions_14d": 1,
+  "mention_links": [
+   {
+    "source": "github",
+    "title": "jogonono2-bot/scam-shield-arena",
+    "url": "https://github.com/jogonono2-bot/scam-shield-arena",
+    "date": "2026-12-09"
+   }
+  ],
+  "pages_checked": [
+   "https://github.com/jogonono2-bot/scam-shield-arena/blob/main/README.md"
+  ],
+  "marketplace_listings": [],
+  "users": null,
+  "why": {
+   "kind": "GitHub repo",
+   "matched": "ai",
+   "topics": [],
+   "job": "fraud"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://github.com/jogonono2-bot/scam-shield-arena/blob/main/README.md",
+    "quote": "Q: Can I import my existing fraud case studies? A: Yes, provided they are formatted according to the JSON scenario schema."
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": true,
+    "url": "https://github.com/jogonono2-bot/scam-shield-arena",
+    "quote": "Last code push 2026-12-09"
+   },
+   "no_training": {
+    "answer": true,
+    "url": "https://github.com/jogonono2-bot/scam-shield-arena/blob/main/README.md",
+    "quote": "It is never used to train shared models, and it is never stored in a public database."
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": true,
+    "url": "https://github.com/jogonono2-bot/scam-shield-arena/blob/main/README.md",
+    "quote": "- v2.3.1 (2025-12-02): Optimized the decision latency metric to filter out network-induced delays in on-premise deployments."
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 4,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": true,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 111
  },
  {
   "id": "qualtir-com",
@@ -16098,7 +16399,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 110
+  "rank": 112
  },
  {
   "id": "read-ai",
@@ -16272,7 +16573,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 111
+  "rank": 113
  },
  {
   "id": "instantbooks-ai",
@@ -16423,7 +16724,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 112
+  "rank": 114
  },
  {
   "id": "autogenai-com",
@@ -16560,7 +16861,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 113
+  "rank": 115
  },
  {
   "id": "bizcrush-ai",
@@ -16703,154 +17004,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 114
- },
- {
-  "id": "dsers-com",
-  "name": "DSers: Dropship+AliExpress+AI",
-  "owner": null,
-  "description": "DSers is the official Alibaba group partner with AI automated dropshipping solution for fast fulfillment from AliExpress/1688/Agent with China&USA suppliers",
-  "url": "https://www.dsers.com/pricing",
-  "repo_url": null,
-  "license": null,
-  "industry": "General purpose",
-  "jobs": [
-   "purchasing"
-  ],
-  "type": "Agent",
-  "stars": null,
-  "star_gain_7d": null,
-  "momentum_basis": null,
-  "sources": [
-   "shopify"
-  ],
-  "mentions_14d": 2,
-  "mention_links": [
-   {
-    "source": "shopify",
-    "title": "DSers: Dropship+AliExpress+AI: DSers is the official Alibaba group partner with AI automated dropshipping solution for fast fulfillment from AliExpress/1688/Agent with China&USA suppliers",
-    "url": "https://www.dsers.com/pricing",
-    "date": "2026-12-09"
-   }
-  ],
-  "pages_checked": [
-   "https://www.dsers.com/pricing",
-   "https://www.dsers.com",
-   "https://www.dsers.com/pricing",
-   "https://www.dsers.com/privacy"
-  ],
-  "marketplace_listings": [
-   {
-    "marketplace": "Shopify App Store",
-    "url": "https://apps.shopify.com/dsers",
-    "usage": {
-     "metric": "reviews",
-     "n": 6352,
-     "text": "6352 reviews, 5.0 of 5"
-    }
-   }
-  ],
-  "users": null,
-  "why": {
-   "kind": "product site",
-   "matched": "ai",
-   "topics": [],
-   "job": "order processing"
-  },
-  "checks": {
-   "pricing": {
-    "answer": true,
-    "url": "https://www.dsers.com/pricing",
-    "quote": "Monthly Yearly(20%OFF) Enterprise $ 499.9 /Month 14 days free trial START FREE TRIAL Start Selling Fast With: 50 stores 100K products 5 sales\u2026"
-   },
-   "free": {
-    "answer": true,
-    "url": "https://www.dsers.com/pricing",
-    "quote": "\u2026Dropshipping Automation Plans Why DSers Service Solution Resource Developers Pricing 2026 Log in Try for free More Value with Less Cost Subscribe now to unlock all premium features."
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "audit_logs": {
-    "answer": true,
-    "url": "https://www.dsers.com/pricing",
-    "quote": "\u2026Activity Log\u2026"
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   }
-  },
-  "score": 3,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": true,
-    "url": "https://www.dsers.com/pricing",
-    "quote": "Monthly Yearly(20%OFF) Enterprise $ 499.9 /Month 14 days free trial START FREE TRIAL Start Selling Fast With: 50 stores 100K products 5 sales channels 50 staff accounts 10 PayPal\u2026"
-   },
-   "marketplaces": [
-    "Shopify App Store"
-   ],
-   "bring_your_own": [],
-   "self_host": false,
-   "open_source": false,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": false,
-   "url": null,
-   "quote": null
-  },
-  "rank": 115
+  "rank": 116
  },
  {
   "id": "elfsight-com",
@@ -16997,7 +17151,7 @@
    "url": "https://elfsight.com/ai-chatbot-widget",
    "quote": "\u2026Affiliate program\u2026"
   },
-  "rank": 116
+  "rank": 117
  },
  {
   "id": "extracta-ai",
@@ -17140,7 +17294,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 117
+  "rank": 118
  },
  {
   "id": "forethought-ai",
@@ -17276,7 +17430,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 118
+  "rank": 119
  },
  {
   "id": "fountain-com",
@@ -17413,7 +17567,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 119
+  "rank": 120
  },
  {
   "id": "growbots-com",
@@ -17558,7 +17712,7 @@
    "url": "https://www.growbots.com/pricing",
    "quote": "Do you have a referral program?"
   },
-  "rank": 120
+  "rank": 121
  },
  {
   "id": "helpcenterapp-com",
@@ -17708,7 +17862,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 121
+  "rank": 122
  },
  {
   "id": "indexgpt-app",
@@ -17855,7 +18009,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 122
+  "rank": 123
  },
  {
   "id": "junip-co",
@@ -18002,7 +18156,7 @@
    "url": "https://www.junip.co/partners",
    "quote": "Become a partner Become a partner We\u00e2\u0080\u0099ve moved our partnerships to Mantle!"
   },
-  "rank": 123
+  "rank": 124
  },
  {
   "id": "plagiarismguard-ai",
@@ -18151,7 +18305,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 124
+  "rank": 125
  },
  {
   "id": "scriben-ai",
@@ -18297,7 +18451,7 @@
    "url": "https://home.scriben.ai/partners",
    "quote": "Partner Program \u00b7 Scriben Skip to content Product + AI Note Taker Pen AI Note Taker Card Integrations Lawyers\u2026"
   },
-  "rank": 125
+  "rank": 126
  },
  {
   "id": "settermaxer-com",
@@ -18439,7 +18593,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 126
+  "rank": 127
  },
  {
   "id": "smith-ai",
@@ -18579,7 +18733,7 @@
    "url": "https://smith.ai",
    "quote": "\u2026Partner programs\u2026"
   },
-  "rank": 127
+  "rank": 128
  },
  {
   "id": "suki-ai",
@@ -18713,7 +18867,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 128
+  "rank": 129
  },
  {
   "id": "talknotes-io",
@@ -18854,7 +19008,7 @@
    "url": "https://talknotes.io",
    "quote": "Use cases Brainstorming Content creators Students Entrepreneurs Links Reviews Pricing Download Affiliate Program F.A.Q Blog Learn How to transcribe voice memos Brainstorming AI Free tools Voice memo transcription\u2026"
   },
-  "rank": 129
+  "rank": 130
  },
  {
   "id": "wangzan101-mika",
@@ -18869,8 +19023,8 @@
    "assistant"
   ],
   "type": "Agent",
-  "stars": 11044,
-  "star_gain_7d": 1910,
+  "stars": 11147,
+  "star_gain_7d": 1895,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -18994,7 +19148,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 130
+  "rank": 131
  },
  {
   "id": "hugohe3-ppt-master",
@@ -19010,8 +19164,8 @@
    "presentations"
   ],
   "type": "Agent",
-  "stars": 83332,
-  "star_gain_7d": 1603,
+  "stars": 83527,
+  "star_gain_7d": 1604,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -19022,7 +19176,7 @@
     "source": "github",
     "title": "hugohe3/ppt-master",
     "url": "https://github.com/hugohe3/ppt-master",
-    "date": "2026-12-07"
+    "date": "2026-12-09"
    }
   ],
   "pages_checked": [
@@ -19069,7 +19223,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/hugohe3/ppt-master",
-    "quote": "Last code push 2026-12-07"
+    "quote": "Last code push 2026-12-09"
    },
    "no_training": {
     "answer": false,
@@ -19137,7 +19291,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 131
+  "rank": 132
  },
  {
   "id": "alisharjeell-openbua",
@@ -19283,7 +19437,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 132
+  "rank": 133
  },
  {
   "id": "hirevue-com",
@@ -19443,7 +19597,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 133
+  "rank": 134
  },
  {
   "id": "aitoolsite-top",
@@ -19608,7 +19762,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 134
+  "rank": 135
  },
  {
   "id": "devfortress-com",
@@ -19765,7 +19919,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 135
+  "rank": 136
  },
  {
   "id": "abridge-com",
@@ -19900,7 +20054,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 136
+  "rank": 137
  },
  {
   "id": "alphamoon-ai",
@@ -20041,7 +20195,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 137
+  "rank": 138
  },
  {
   "id": "ampwise-ai",
@@ -20191,7 +20345,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 138
+  "rank": 139
  },
  {
   "id": "writesonic-com",
@@ -20342,7 +20496,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 139
+  "rank": 140
  },
  {
   "id": "chatbotbuilder-net",
@@ -20480,7 +20634,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 140
+  "rank": 141
  },
  {
   "id": "leadbridge360-com",
@@ -20631,7 +20785,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 141
+  "rank": 142
  },
  {
   "id": "magicalapi-com",
@@ -20772,7 +20926,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 142
+  "rank": 143
  },
  {
   "id": "meera-ai",
@@ -20914,7 +21068,7 @@
    "url": "https://meera.ai",
    "quote": "\u2026Partner with us\u2026"
   },
-  "rank": 143
+  "rank": 144
  },
  {
   "id": "paradox-ai",
@@ -21049,7 +21203,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 144
+  "rank": 145
  },
  {
   "id": "picsart-com",
@@ -21204,7 +21358,7 @@
    "url": "https://picsart.com/pricing",
    "quote": "\u2026Affiliate Program\u2026"
   },
-  "rank": 145
+  "rank": 146
  },
  {
   "id": "heyrosie-com",
@@ -21345,7 +21499,7 @@
    "url": "https://heyrosie.com",
    "quote": "Do you offer an agency or partner program?"
   },
-  "rank": 146
+  "rank": 147
  },
  {
   "id": "salesape-ai",
@@ -21486,7 +21640,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 147
+  "rank": 148
  },
  {
   "id": "stampli-com",
@@ -21625,7 +21779,7 @@
    "url": "https://www.stampli.com",
    "quote": "\u2026Become a Partner\u2026"
   },
-  "rank": 148
+  "rank": 149
  },
  {
   "id": "superhuman-com",
@@ -21765,160 +21919,6 @@
    "answer": true,
    "url": "https://superhuman.com/partners",
    "quote": "Partner Program Superhuman Products Solutions AI Resources Pricing Love Contact sales Sign in Products Superhuman\u2026"
-  },
-  "rank": 149
- },
- {
-  "id": "yozo-ai",
-  "name": "Yozo: Email,SMS, CX AI Agent",
-  "owner": null,
-  "description": "AI full-stack marketing agent for Shopify stores\u2014autonomously runs campaigns, optimizes listings, recovers carts and converts traffic into revenue",
-  "url": "https://yozo.ai",
-  "repo_url": null,
-  "license": null,
-  "industry": "E-commerce",
-  "jobs": [
-   "content"
-  ],
-  "type": "Agent",
-  "stars": null,
-  "star_gain_7d": null,
-  "momentum_basis": null,
-  "sources": [
-   "shopify"
-  ],
-  "mentions_14d": 2,
-  "mention_links": [
-   {
-    "source": "shopify",
-    "title": "Yozo: Email,SMS, CX AI Agent: AI full-stack marketing agent for Shopify stores\u2014autonomously runs campaigns, optimizes listings, recovers carts and converts traffic into revenue",
-    "url": "https://yozo.ai",
-    "date": "2026-12-09"
-   }
-  ],
-  "pages_checked": [
-   "https://yozo.ai",
-   "https://yozo.ai/pricing",
-   "https://yozo.ai/security",
-   "https://yozo.ai/trust",
-   "https://yozo.ai/privacy",
-   "https://yozo.ai/docs",
-   "https://yozo.ai/customers",
-   "https://yozo.ai/case-studies",
-   "https://yozo.ai/changelog",
-   "https://yozo.ai/partners",
-   "https://yozo.ai/affiliates"
-  ],
-  "marketplace_listings": [
-   {
-    "marketplace": "Shopify App Store",
-    "url": "https://apps.shopify.com/yozo-ai-catalog",
-    "usage": {
-     "metric": "reviews",
-     "n": 51,
-     "text": "51 reviews, 5.0 of 5"
-    }
-   }
-  ],
-  "users": null,
-  "why": {
-   "kind": "product site",
-   "matched": "ai",
-   "topics": [],
-   "job": "marketing"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "free": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "docs": {
-    "answer": true,
-    "url": "https://yozo.ai/docs",
-    "quote": "Public documentation page"
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": true,
-    "url": "https://yozo.ai/security",
-    "quote": "Public security page / policy"
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   }
-  },
-  "score": 2,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [
-    "Shopify App Store"
-   ],
-   "bring_your_own": [],
-   "self_host": false,
-   "open_source": false,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": false,
-   "url": null,
-   "quote": null
   },
   "rank": 150
  }
