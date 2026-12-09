@@ -1,0 +1,5 @@
+{
+  "about": "Site settings a person edits. ga_id: a Google Analytics 4 measurement id (G-XXXXXXX) turns the tag on; empty means no analytics. Nothing else is loaded on visitors.",
+  "ga_id": "",
+  "origin": "https://valuedagentreseller.com"
+}

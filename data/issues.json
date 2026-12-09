@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "about": "One issue a week. Five products, picked by a person from the published list. Edit this file, run `python render.py`, commit and push. Each pick needs an agent id from site/agents.json and a one-line note saying why it is in.",
+  "issues": [
+    {
+      "date": "2026-12-08",
+      "number": 1,
+      "title": "Five AI products worth a look this week",
+      "intro": "Each week the scraper reads what is new on GitHub, Hacker News, Reddit and the trade press, checks every product against twelve public-evidence questions, and a person picks five. Nobody pays to be here.",
+      "picks": [
+        {
+          "agent": "lindy-ai",
+          "note": "Passes 10 of 12 checks, the most on the list: public pricing, a free tier, docs, named customers, a security page and a certification, all on its own pages."
+        },
+        {
+          "agent": "clay-com",
+          "note": "Lead research and outreach for sales teams. Passes 8 of 12, with a measured result and a human approval step documented in public."
+        },
+        {
+          "agent": "intercom-com",
+          "note": "Fin resolves support tickets inside Intercom. One of the few support agents with a measured result and a no-training-on-your-data statement on public pages."
+        },
+        {
+          "agent": "nanonets-com",
+          "note": "Pulls data out of invoices and receipts. 9 of 12, including a certification, audit logs and an option to run in your own environment."
+        },
+        {
+          "agent": "reclaim-ai",
+          "note": "A calendar assistant for one person, not a team rollout. Free tier, public pricing, a security page and a certification."
+        }
+      ]
+    }
+  ]
+}

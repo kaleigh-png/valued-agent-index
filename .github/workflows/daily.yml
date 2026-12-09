@@ -7,6 +7,8 @@ name: Agent index
 #          which is the published list. Pushing the commit is what deploys.
 # To pull something before Monday, add it to data/blocklist.json with a reason;
 # the reason shows in the public reject log.
+# The weekly five live in data/issues.json, edited by a person. render.py copies
+# them into site/ and writes the plain-HTML pages search engines read.
 
 on:
   schedule:
@@ -53,11 +55,15 @@ jobs:
           cp data/jobs.json site/jobs.json
           cp data/agreements.json site/agreements.json
 
+      - name: Write the crawlable pages (products, issues, sitemap, static home)
+        run: python render.py
+
       - name: Publish (Mondays, or when asked)
         if: ${{ github.event_name == 'schedule' || inputs.publish }}
         run: |
           if [ "${{ inputs.publish }}" = "true" ] || [ "$(date -u +%u)" = "1" ]; then
             cp data/agents.json data/run.json data/history.json data/rejects.json site/
+            python render.py
             echo "published=yes" >> "$GITHUB_ENV"
           else
             echo "published=no" >> "$GITHUB_ENV"

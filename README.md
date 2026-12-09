@@ -1,28 +1,41 @@
 # Valued Agent Reseller
 
-An independent site for finding an AI agent by the job you want done, reading what it did
-for people like you, and buying it or getting someone to run it. Every agent that passes the
-gate is listed. The site earns only when someone buys through it, from a maker it holds an
-agreement with, at a rate shown on the button next to the maker's own link (the Wirecutter
-model). No provider, Brine included, gets preference anywhere.
+An independent weekly list of five AI products worth a look, picked by a person from a
+longer list that nobody can pay onto. A scraper finds what is new in AI software, checks
+every product against twelve public-evidence questions, and publishes the list once a week.
+The front page and the weekly email are the same five.
+
+This is the smallest test of the idea (Dec 2026): does a curated weekly five from a neutral
+list earn signups and attention? The reseller layer built for the larger idea (buy buttons,
+quotes, partners, agreements, provider pages, claims, help requests, stories) is still in
+the code behind `FEATURES.var` in `site/index.html`, off. Its routes redirect home.
 
 ## What's on it
-- **Jobs.** The front page is a job box ("What job do you want off your plate?") over a
-  fixed map of jobs grouped by function (`data/jobs.json`). Each agent is tagged with the
-  jobs its own description names (`jobmap.py`). Typing a job filters the map; pressing
-  "Find an agent" also records the job, anonymously, as a demand signal.
-- **Agents.** The weekly list of most-discussed worker agents, each scored on twelve
-  yes/no checks with a public quote for every Yes, ordered by checks passed.
-- **Stories.** A job someone automated, the agent, how it runs, where, who helped, and who
-  wrote it (customer, maker or consultant). A person approves each one on `/admin`.
-  Anyone named can reply under it.
-- **Providers.** `site/providers.json`. Help requests go only to the providers the person
-  ticks. There is no default provider.
-- **How it works.** Rules, checks, the public reject log and the corrections log.
-- **How we make money** (`#deals`). The two ways to buy (referral, resale), every agreement
-  with its rate (`data/agreements.json`), and what the money never buys. `#quote` takes
-  resale requests; `#partner` takes applications from consultants and MSPs who bring deals
-  and get a share (`partner_share`, blank until set).
+- **This week** (`/`). The latest issue from `data/issues.json`: title, intro, five picks
+  with one line each on why, and a signup box. Past issues at `#issue-<date>`.
+- **All products** (`#list`). Every product that passed the gate this week, ordered by
+  checks passed, with the archive of past weeks.
+- **By job** (`#jobs`). The job box over a fixed map of jobs grouped by function
+  (`data/jobs.json`). Each product is tagged with the jobs its own description names
+  (`jobmap.py`). Pressing "Find an agent" records the job, anonymously, as a demand signal.
+- **Product pages** (`#agent-<id>`). Twelve yes/no checks with a public quote for every
+  Yes, rank history, sources, user reviews, how to get it.
+- **How it works** (`#method`). Rules, checks, how the five are picked, the public reject
+  log and the corrections log.
+- **Crawlable copies.** `render.py` writes plain HTML for every product (`/p/<id>`) and
+  issue (`/issue/<date>`), a sitemap, robots.txt, and the latest issue into the home page's
+  static block, so search engines see content without running the script.
+
+## The weekly five
+Edit `data/issues.json`: add an issue with `date`, `number`, `title`, `intro` and five
+`picks`, each an `agent` id from `site/agents.json` and a `note`. Then:
+```
+python render.py
+git add data site && git commit -m "Issue N" && git push
+```
+Pushing deploys. The daily Action runs `render.py` too, so the pages stay in step with the
+list. Signups land in Redis (`subscribe:emails`) and are listed, copyable and downloadable
+on `/admin`. Sending the email is done outside this repo; no sender is wired up.
 
 ## How the list is built
 1. **Sources.** GitHub (agent topics plus job-themed searches), Hacker News, Reddit (including
@@ -55,16 +68,22 @@ python scraper.py --min-sources 1  # writes data/agents.json, run.json, rejects.
 python tag_jobs.py                 # re-tag a published list after editing data/jobs.json
 ```
 
-## Storage and admin
-Reviews, stories, job-box answers, help requests, claims, reports and corrections live in
-an Upstash Redis store attached to the Vercel project, behind the functions in `api/`.
-`/admin` (admin key = `ADMIN_KEY` on Vercel) approves stories, posts replies, publishes
-corrections and shows every submission. See `SETUP.md`.
+## Storage, analytics and admin
+Signups, reviews, stories, job-box answers, help requests, claims, reports and corrections
+live in an Upstash Redis store attached to the Vercel project, behind the functions in
+`api/`. `/admin` (admin key = `ADMIN_KEY` on Vercel) lists subscribers, approves stories,
+posts replies, publishes corrections and shows every submission. See `SETUP.md`.
+
+Google Analytics loads only when `data/site.json` has a `ga_id`. Nothing else runs on
+visitors. No visitor-identification script is installed.
 
 ## Rules the code enforces
-- No rank, routing or listing preference for Brine or anyone else.
-- Listing never depends on an agreement. A buy button appears only where one exists, with
-  the rate on it and the maker's direct link beside it.
+- No rank, placement or listing preference for anyone. The weekly five are a person's
+  picks with a written reason, never a sale.
+- Listing never depends on an agreement. With the reseller layer on, a buy button appears
+  only where one exists, with the rate on it and the maker's direct link beside it.
+- The weekly email goes only to people who signed up for it. Other emails on `/admin`
+  (job-box, help, claims) may not be mailed the five.
 - Help requests reach only the providers the person ticked.
 - The job box keeps an email only when the person asks to be told when an agent exists.
 - Stories and reviews never change a score and are labelled by who wrote them.

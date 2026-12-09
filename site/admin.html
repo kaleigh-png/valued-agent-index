@@ -34,7 +34,7 @@ th{color:var(--muted);font-weight:500}
 </head>
 <body><div class="wrap">
 <h1>Editor</h1>
-<div class="nav"><a href="#pending">Pending stories</a><a href="#reports">Reports</a><a href="#jobs">Jobs named</a><a href="#help">Help requests</a><a href="#quotes">Quotes</a><a href="#partners-apps">Partners</a><a href="#claims">Claims</a><a href="#partners">Partner programs</a><a href="#next">Next publish</a><a href="#why">This week's list</a><a href="#rej">Rejected</a></div>
+<div class="nav"><a href="#subs">Subscribers</a><a href="#pending">Pending stories</a><a href="#reports">Reports</a><a href="#jobs">Jobs named</a><a href="#help">Help requests</a><a href="#quotes">Quotes</a><a href="#partners-apps">Partners</a><a href="#claims">Claims</a><a href="#partners">Partner programs</a><a href="#next">Next publish</a><a href="#why">This week's list</a><a href="#rej">Rejected</a></div>
 <form class="key" id="f"><input class="k" id="k" type="password" placeholder="Admin key" autocomplete="off"><button type="submit">Load</button></form>
 <p class="msg" id="m"></p>
 <div id="out"></div>
@@ -92,7 +92,13 @@ async function load(key){
   const open = reports.filter(r => r.status !== 'closed');
   const jobs = data.jobs_named || [];
   const byJob = {}; jobs.forEach(j => (j.matched || ['(unmatched)']).forEach(id => byJob[id] = (byJob[id] || 0) + 1));
+  const subs = data.subscribers || [];
+  const subRows = data.subscribe || [];
   document.getElementById('out').innerHTML = `
+    <h2 id="subs">Weekly five subscribers (${subs.length})</h2>
+    <p class="msg">Everyone who asked for the weekly email. Copy the list into the sender you use. Nobody else on this page may be mailed the five.</p>
+    ${subs.length ? `<div class="card"><div class="acts" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><button class="sec" id="copySubs" type="button">Copy ${subs.length} emails</button><a class="sec" style="padding:7px 14px;border-radius:8px;background:var(--soft);color:var(--ink)" download="subscribers.csv" href="data:text/csv;charset=utf-8,${encodeURIComponent('email\n' + subs.join('\n'))}">Download CSV</a></div>
+      <table style="margin-top:12px"><tr><th>when</th><th>email</th><th>from</th></tr>${subRows.map(r => `<tr><td>${esc(d(r.ts))}</td><td>${esc(r.sem)}</td><td>${esc(r.ssrc)}</td></tr>`).join('')}</table></div>` : '<p class="msg">None yet.</p>'}
     <h2 id="pending">Pending stories (${pending.length})</h2>${pending.length ? pending.map(s => storyCard(s, true)).join('') : '<p class="msg">None waiting.</p>'}
     <h2>Published stories (${approved.length})</h2>${approved.length ? approved.map(s => storyCard(s, false)).join('') : '<p class="msg">None yet.</p>'}
     <h2 id="reports">Reports and replies (${open.length} open)</h2>${reports.length ? `<table><tr><th>when</th><th>kind</th><th>about</th><th>from</th><th>what</th><th></th></tr>${reports.map(r => `<tr style="${r.status==='closed'?'opacity:.5':''}"><td>${esc(d(r.ts))}</td><td>${esc(r.kind)}</td><td>${r.agent ? `<a href="/#agent-${esc(r.agent)}">${esc(r.agent)}</a>` : ''}${r.story ? ` <a href="/#story-${esc(r.story)}">story</a>` : ''}</td><td>${esc(r.name)}${r.email ? `<br><a href="mailto:${esc(r.email)}">${esc(r.email)}</a>` : ''}</td><td>${esc(r.what)}</td><td>${r.status==='closed' ? 'closed' : `<div style="display:flex;flex-direction:column;gap:6px"><input placeholder="Correction note (published)" data-cnote style="min-width:200px"><button class="sec" data-correct="${esc(r.ts)}" data-agent="${esc(r.agent)}">Publish correction and close</button><button class="sec" data-close="${esc(r.ts)}">Close without note</button></div>`}</td></tr>`).join('')}</table>` : '<p class="msg">None.</p>'}
@@ -112,6 +118,7 @@ async function load(key){
     ${(data.claim||[]).length ? `<table><tr><th>when</th><th>role</th><th>agent</th><th>company</th><th>email</th><th>site</th><th>who they work with</th><th>about</th><th>evidence</th><th>providers may contact</th></tr>${data.claim.map(r => `<tr><td>${esc(d(r.ts))}</td><td>${esc(r.role)}</td><td>${esc(r.agent)}</td><td>${esc(r.co)}</td><td>${esc(r.em)}</td><td>${esc(r.web)}</td><td>${esc(r.icp)}</td><td>${esc(r.about)}</td><td>${esc(r.ev)}</td><td>${r.run_ok === 'yes' ? 'yes' : ''}</td></tr>`).join('')}</table>` : '<p class="msg">None yet.</p>'}
     <h2>Pulse subscribers (${(data.pulse||[]).length})</h2>
     ${(data.pulse||[]).length ? `<table><tr><th>when</th><th>email</th><th>industry</th></tr>${data.pulse.map(r => `<tr><td>${esc(d(r.ts))}</td><td>${esc(r.pem)}</td><td>${esc(r.pind)}</td></tr>`).join('')}</table>` : '<p class="msg">None yet.</p>'}`;
+  const cs = document.getElementById('copySubs'); if (cs) cs.onclick = async () => { try { await navigator.clipboard.writeText(subs.join('\n')); cs.textContent = 'Copied'; } catch { alert('Copy failed. Use the CSV.'); } };
   document.querySelectorAll('[data-approve]').forEach(b => b.onclick = async () => { const c = b.closest('.card'); if (await act({ action:'approve_story', id: c.dataset.id, note: c.querySelector('[data-note]').value })) load(KEY); });
   document.querySelectorAll('[data-reject]').forEach(b => b.onclick = async () => { const c = b.closest('.card'); if (confirm('Reject and delete this story?') && await act({ action:'reject_story', id: c.dataset.id })) load(KEY); });
   document.querySelectorAll('[data-unpub]').forEach(b => b.onclick = async () => { const c = b.closest('.card'); if (confirm('Take this story down?') && await act({ action:'unpublish_story', id: c.dataset.id })) load(KEY); });

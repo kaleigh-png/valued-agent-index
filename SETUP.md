@@ -9,6 +9,26 @@ Nothing is built. Small functions in `api/` handle everything people send in.
   day. Every run writes a preview to `site/next/`. Monday's run copies the data into
   `site/`, which is what the public sees. Vercel redeploys on every push to `main`.
 
+## The weekly five
+`data/issues.json` is the newsletter. Add an issue, run `python render.py`, commit, push.
+Subscribers are on `/admin` under "Weekly five subscribers" with a copy button and a CSV.
+Pick a sender (Buttondown and Beehiiv both have free tiers and import a CSV), paste the
+list in, and send the same five with the same notes. The email must say who sends it and
+stop on reply.
+
+## Google
+`render.py` writes `site/sitemap.xml`, `site/robots.txt`, `/p/<id>` for every product and
+`/issue/<date>` for every issue. To get indexed: add the site in Google Search Console
+(DNS or HTML-tag verification, both need your Google account), submit
+`https://valuedagentreseller.com/sitemap.xml`. For Analytics, create a GA4 property, put
+the `G-...` id in `data/site.json` as `ga_id`, run `render.py`, push. Leave it empty for no
+analytics at all.
+
+## The reseller layer (off)
+`FEATURES.var` in `site/index.html`. Set it to `true` to bring back buy buttons,
+agreements (`#deals`), quotes, partners, provider pages, claims, help requests, stories and
+Pulse. Everything below about providers and agreements applies only then.
+
 ## Publish early, or pull something
 - GitHub → the repo → **Actions → Agent index → Run workflow**, tick **publish**.
 - To keep an agent off the list, add it to `data/blocklist.json`:

@@ -1,4 +1,4 @@
-// Form submissions: claim a listing, get help with an agent, request a quote, Agent Pulse.
+// Form submissions: subscribe to the weekly five, claim a listing, get help with an agent, request a quote, Agent Pulse.
 // Each kind is a Redis list (newest first). Pulse emails also go in a set.
 // A help request names the providers it goes to; there is no default provider.
 import { db, limiter, json, ipOf, str, isEmail } from './_store.js';
@@ -9,6 +9,8 @@ const KINDS = {
   pulse:  { fields: { pem: 200, pind: 80 }, required: ['pem'], email: 'pem' },
   partner: { fields: { pname: 80, pco: 120, pemail: 200, pweb: 300, ptype: 40, picp: 160, pnotes: 1000 }, required: ['pname', 'pco', 'pemail', 'ptype'], email: 'pemail' },
   quote:  { fields: { qagent: 80, qco: 120, qem: 200, qvol: 200, qwhen: 40, qneeds: 1000, qref: 120, qnotes: 1000 }, required: ['qco', 'qem'], email: 'qem' },
+  // The weekly five. ssrc says which page the signup came from (home, issue, list).
+  subscribe: { fields: { sem: 200, ssrc: 40 }, required: ['sem'], email: 'sem' },
 };
 
 export async function POST(request) {
@@ -31,6 +33,7 @@ export async function POST(request) {
     const store = db();
     await store.lpush(`submissions:${body.kind}`, JSON.stringify(rec));
     if (body.kind === 'pulse') await store.sadd('pulse:emails', fields.pem.toLowerCase());
+    if (body.kind === 'subscribe') await store.sadd('subscribe:emails', fields.sem.toLowerCase());
     return json({ ok: true });
   } catch (err) {
     console.error('submit failed', err);

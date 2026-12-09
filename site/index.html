@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Valued Agent Reseller: AI agents by the job they do</title>
-<meta name="description" content="Find an AI agent by the job you want done, read what it did for people like you, and buy it or get help running it. Every agent that passes the gate is listed; the site earns only when you buy through it, at a rate shown on the button.">
+<title>Valued Agent Reseller: five AI products worth a look, every week</title>
+<meta name="description" content="Every week a scraper reads what is new in AI software, checks each product against twelve public-evidence questions, and a person picks five. No one pays to be on the list.">
 <link rel="canonical" href="https://valuedagentreseller.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Valued Agent Reseller">
-<meta property="og:title" content="Valued Agent Reseller: AI agents by the job they do">
-<meta property="og:description" content="Find an AI agent by the job you want done, read what it did for people like you, and get help running it.">
+<meta property="og:title" content="Valued Agent Reseller: five AI products worth a look, every week">
+<meta property="og:description" content="A weekly five, picked by a person from a list no one can pay onto. Checked against twelve public-evidence questions.">
 <meta property="og:url" content="https://valuedagentreseller.com/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231A1C20'/%3E%3Crect x='10' y='10' width='12' height='12' rx='2' fill='%23fff'/%3E%3C/svg%3E">
@@ -65,7 +65,7 @@ header.top .wrap{display:flex;align-items:center;gap:20px;height:52px}
 nav.main{margin-left:auto;display:flex;gap:22px}
 nav.main a{font-size:13.5px;color:var(--muted);white-space:nowrap}
 nav.main a:hover,nav.main a[aria-current="page"]{color:var(--ink);text-decoration:none}
-@media (max-width:700px){ nav.main{gap:14px} nav.main a[data-nav="pulse"],nav.main a[data-nav="list"]{display:none} .mark span{display:none} }
+@media (max-width:700px){ nav.main{gap:14px} nav.main a[data-nav="pulse"],nav.main a[data-nav="jobs"]{display:none} .mark span{display:none} }
 
 main{padding-block:0 140px;min-height:70vh}
 
@@ -93,6 +93,29 @@ form.jobbox{display:flex;flex-direction:row;gap:8px;max-width:620px;margin:30px 
 .tile.dim b{color:var(--muted);font-weight:500}
 .tile.dim span{color:var(--faint)}
 .tile.hit{outline:2px solid var(--accent)}
+
+/* the weekly five */
+.picks{margin-top:36px;border-top:1px solid var(--line)}
+.pickc{display:grid;grid-template-columns:44px minmax(0,1fr);gap:18px;padding:26px 4px;border-bottom:1px solid var(--line);color:var(--ink)}
+.pickc:hover{text-decoration:none}
+.pickc:hover b{color:var(--accent)}
+.pickc .n{font-size:30px;font-weight:600;letter-spacing:-.03em;line-height:1;color:var(--faint)}
+.pickc b{font-size:20px;font-weight:600;letter-spacing:-.015em;transition:color .15s}
+.pickc .d{display:block;color:var(--muted);font-size:15px;margin-top:3px}
+.pickc p{margin:12px 0 0;font-size:16px;max-width:62ch}
+.pickc .meta{display:block;font-size:13px;color:var(--muted);margin-top:12px}
+.subbox{margin-top:56px;padding:34px 28px;background:var(--soft);border-radius:var(--r);text-align:center}
+.subbox h2{font-size:22px}
+.subbox p{color:var(--muted);margin:8px auto 0;max-width:46ch}
+form.sub{display:flex;flex-direction:row;gap:8px;max-width:520px;margin:20px auto 0}
+.sub input{flex:1;min-width:0;font:inherit;font-size:16px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:11px 16px;border-radius:999px}
+.subnote{font-size:13.5px;color:var(--muted);margin-top:12px;min-height:20px}
+.subnote.ok{color:var(--up)}
+.more{margin-top:40px;text-align:center;color:var(--muted)}
+.more p{max-width:56ch;margin:8px auto 0}
+.subline{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;margin:22px auto 0;font-size:14px;color:var(--muted)}
+.subline form.sub{margin:0;max-width:420px}
+@media (max-width:640px){ form.sub{flex-direction:column} .sub .btn{justify-content:center} .pickc{grid-template-columns:32px minmax(0,1fr);gap:12px} .pickc .n{font-size:22px} }
 
 /* strip of this week's list */
 .weekstrip{margin-top:64px;padding-top:28px;border-top:1px solid var(--line)}
@@ -334,16 +357,24 @@ footer .wrap{padding-block:22px;display:flex;justify-content:space-between;gap:1
 <header class="top"><div class="wrap">
   <a class="mark" href="#index"><i aria-hidden="true"></i><span>Valued Agent Reseller</span></a>
   <nav class="main" aria-label="Main">
-    <a href="#index" data-nav="index">Jobs</a>
-    <a href="#stories" data-nav="stories">Stories</a>
-    <a href="#list" data-nav="list">This week</a>
+    <a href="#index" data-nav="index">This week</a>
+    <a href="#list" data-nav="list">All products</a>
+    <a href="#jobs" data-nav="jobs">By job</a>
+    <a href="#stories" data-nav="stories" data-var>Stories</a>
     <a href="#method" data-nav="method">How it works</a>
-    <a href="#claim" data-nav="claim">For providers</a>
-    <a href="#pulse" data-nav="pulse">Pulse</a>
+    <a href="#claim" data-nav="claim" data-var>For providers</a>
+    <a href="#pulse" data-nav="pulse" data-var>Pulse</a>
   </nav>
 </div></header>
 
-<main class="wrap" id="app" aria-live="polite"><p class="empty">Loading…</p></main>
+<main class="wrap" id="app" aria-live="polite"><!--static-->
+<div class="eyebrow">Issue 1 · Dec 8, 2026</div>
+<h1>Five AI products worth a look this week</h1>
+<p class="lede">Each week the scraper reads what is new on GitHub, Hacker News, Reddit and the trade press, checks every product against twelve public-evidence questions, and a person picks five. Nobody pays to be here.</p>
+<section class="picks"><a class="pick pickc" href="/#agent-lindy-ai"><div class="n">1</div><div><b>Lindy</b><span class="d">AI assistants that handle email, scheduling and customer support</span><p>Passes 10 of 12 checks, the most on the list: public pricing, a free tier, docs, named customers, a security page and a certification, all on its own pages.</p><span class="m meta">10 of 12 checks · Customer support · lindy.ai</span></div></a><a class="pick pickc" href="/#agent-clay-com"><div class="n">2</div><div><b>Clay</b><span class="d">AI research agent that enriches leads and writes outreach for sales teams</span><p>Lead research and outreach for sales teams. Passes 8 of 12, with a measured result and a human approval step documented in public.</p><span class="m meta">8 of 12 checks · Sales &amp; marketing · clay.com</span></div></a><a class="pick pickc" href="/#agent-intercom-com"><div class="n">3</div><div><b>Fin by Intercom</b><span class="d">AI agent that resolves customer support tickets</span><p>Fin resolves support tickets inside Intercom. One of the few support agents with a measured result and a no-training-on-your-data statement on public pages.</p><span class="m meta">8 of 12 checks · Customer support · intercom.com</span></div></a><a class="pick pickc" href="/#agent-nanonets-com"><div class="n">4</div><div><b>Nanonets</b><span class="d">AI agents that extract data from invoices, receipts and documents</span><p>Pulls data out of invoices and receipts. 9 of 12, including a certification, audit logs and an option to run in your own environment.</p><span class="m meta">9 of 12 checks · Finance · nanonets.com</span></div></a><a class="pick pickc" href="/#agent-reclaim-ai"><div class="n">5</div><div><b>Reclaim</b><span class="d">AI calendar assistant that schedules meetings, tasks and habits</span><p>A calendar assistant for one person, not a team rollout. Free tier, public pricing, a security page and a certification.</p><span class="m meta">7 of 12 checks · Personal &amp; everyday · reclaim.ai</span></div></a></section>
+<section class="sub subbox"><h2>Get the next five</h2><p>One email a week. Five products, one line on why each is in, nothing else. <a href="/#index">Sign up on the home page ›</a></p></section>
+<p class="muted small" style="margin-top:32px;text-align:center">These five come from <a href="/#list">a list of 83</a> that passed the gate this week. <a href="/#method">How the list is made and how the five are picked ›</a></p>
+<!--/static--></main>
 
 <div class="tray" id="tray" role="region" aria-label="Compare">
   <span id="trayTxt"></span><button class="x" type="button" id="trayClear">Clear</button><a class="btn sm" href="#compare">Compare</a>
@@ -351,11 +382,15 @@ footer .wrap{padding-block:22px;display:flex;justify-content:space-between;gap:1
 
 <footer><div class="wrap">
   <span id="footStamp" class="tnum"></span>
-  <span>Independently run · <a href="#deals">How we make money</a> · <a href="#method">How it works</a></span>
+  <span>Independently run · <a href="#deals" data-var>How we make money</a><span data-var> · </span><a href="#method">How it works</a> · <a href="mailto:editor@valuedagentreseller.com">Contact</a></span>
 </div></footer>
 
 <script>
-const S = {agents:[], run:null, hist:null, jobs:null, stories:[], jobStats:null, corrections:null, rejects:null,
+/* FEATURES.var turns the reseller layer on: buy buttons, quotes, partners, agreements,
+   provider pages, claims, help requests, stories and Pulse. Off, the site is the weekly
+   five, the full list, the job map and the method. The code for the rest stays here. */
+const FEATURES = { var: false };
+const S = {agents:[], run:null, hist:null, jobs:null, stories:[], jobStats:null, corrections:null, rejects:null, issues:null, cfg:null,
   period:'now', industry:'All', q:'', sort:'rank', must:[], cmp:[], pick:null, pickJob:null, fopen:false, first:true, hq:''};
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -414,7 +449,54 @@ function jobMap(q, hits){
     return `<section class="fn"><h2>${esc(fn)}</h2><div class="tiles">${list.map(j => tile(j, hits.includes(j.id))).join('')}</div></section>`;
   }).join('') || `<div class="empty"><h3>No job on the map matches</h3>Press “Find an agent” and we’ll record it. That is how new jobs get added.</div>`;
 }
+/* ---------- the weekly five ---------- */
+const ISSUES = () => ((S.issues && S.issues.issues) || []).slice().sort((a,b) => String(b.date).localeCompare(String(a.date)));
+function pickCard(p, i){
+  const a = S.agents.find(x => x.id === p.agent);
+  if (!a) return '';
+  return `<a class="pickc" href="#agent-${esc(a.id)}"><div class="n tnum">${i+1}</div><div style="min-width:0"><b>${esc(a.name)}</b><span class="d">${esc(a.description)}</span><p>${esc(p.note)}</p><span class="meta">${a.score} of 12 checks · ${esc(a.industry)}${a.url || a.repo_url ? ` · ${esc(host(a.url || a.repo_url))}` : ''}</span></div></a>`;
+}
+const signupForm = () => `<form class="sub" id="sub" novalidate><input id="sem" type="email" placeholder="you@company.com" aria-label="Email" autocomplete="email"><label style="position:absolute;left:-9999px" aria-hidden="true">Website<input id="hp_sub" tabindex="-1" autocomplete="off"></label><button class="btn" type="submit">Send me next week's five</button></form>`;
+function bindSignup(src){
+  const f = $('#sub'), n = $('#subnote'); if (!f) return;
+  f.onsubmit = async e => {
+    e.preventDefault();
+    const em = $('#sem').value.trim();
+    if (!/^\S+@\S+\.\S+$/.test(em)) { n.className = 'subnote'; n.textContent = 'Enter a valid email address.'; $('#sem').focus(); return; }
+    const b = f.querySelector('button'); b.disabled = true; n.className = 'subnote'; n.textContent = 'Saving…';
+    try {
+      const r = await fetch('/api/submit', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ kind:'subscribe', sem: em, ssrc: src, hp_url: $('#hp_sub').value }) });
+      const out = await r.json().catch(() => ({}));
+      if (r.ok) { n.className = 'subnote ok'; n.textContent = "You're on the list. The next five arrive on Monday."; $('#sem').value = ''; }
+      else n.textContent = out.error && out.error !== 'unavailable' ? out.error : "That didn't send. Try again.";
+    } catch { n.textContent = "That didn't send. Try again."; }
+    finally { b.disabled = false; }
+  };
+}
 function viewHome(){
+  const iss = ISSUES();
+  if (!iss.length) { viewList(); return; }
+  viewIssue(iss[0].date, true);
+}
+function viewIssue(date, isHome){
+  const iss = ISSUES(), it = iss.find(x => x.date === date);
+  if (!it) { $('#app').innerHTML = `<a class="back" href="#index">‹ This week</a><div class="empty"><h3>No issue for that week</h3></div>`; return; }
+  const older = iss.filter(x => x.date !== it.date);
+  $('#app').innerHTML = `
+    <section class="hero" style="padding-bottom:8px">
+      <div class="eyebrow">${it.number ? `Issue ${esc(it.number)} · ` : ''}${esc(nice(it.date))}${isHome ? '' : ' · <a href="#index">Latest ›</a>'}</div>
+      <h1>${esc(it.title)}</h1>
+      <p>${esc(it.intro)}</p>
+    </section>
+    <section class="picks" aria-label="This week's five">${(it.picks || []).map(pickCard).join('')}</section>
+    <section class="subbox"><h2>Get the next five</h2><p>One email a week. Five products, one line on why each is in, nothing else.</p>${signupForm()}<div class="subnote" id="subnote"></div></section>
+    <section class="more"><p>These five come from <a href="#list">a list of ${S.agents.length}</a> that passed the gate this week. <a href="#method">How the list is made and how the five are picked ›</a></p>
+      ${older.length ? `<p class="small">Past issues: ${older.map(x => `<a href="#issue-${esc(x.date)}">${esc(nice(x.date))}</a>`).join(' · ')}</p>` : ''}</section>`;
+  bindSignup(isHome ? 'home' : 'issue');
+}
+
+/* ---------- by job: the job box and the job map ---------- */
+function viewJobs(){
   const top = [...S.agents].sort((x,y) => x.rank - y.rank).slice(0,5);
   const named = S.jobStats && S.jobStats.count ? `${S.jobStats.count.toLocaleString()} jobs named so far.` : '';
   $('#app').innerHTML = `
@@ -425,7 +507,7 @@ function viewHome(){
       <div class="notify" id="notify" hidden><input id="jmail" type="email" placeholder="you@company.com" aria-label="Email"><button class="btn sec sm" type="button" id="jtell">Tell me when one exists</button></div>
     </section>
     <div id="map">${jobMap(S.hq, S.hq ? matchJobs(S.hq) : [])}</div>
-    <section class="weekstrip"><div class="head"><h2>This week's list</h2><a href="#list">All ${S.agents.length} ›</a></div>
+    <section class="weekstrip"><div class="head"><h2>Top of the list</h2><a href="#list">All ${S.agents.length} ›</a></div>
       <div class="list" style="margin-top:16px">${top.map(a => row(a, movement(a.id, a.rank))).join('')}</div></section>`;
   const jq = $('#jq'), note = $('#jnote'), map = $('#map');
   let t;
@@ -456,23 +538,23 @@ function viewHome(){
 /* ---------- job page ---------- */
 function viewJob(id){
   const j = jobById(id);
-  if (!j) { $('#app').innerHTML = `<a class="back" href="#index">‹ Jobs</a><div class="empty"><h3>No job here by that name</h3></div>`; return; }
+  if (!j) { $('#app').innerHTML = `<a class="back" href="#jobs">‹ By job</a><div class="empty"><h3>No job here by that name</h3></div>`; return; }
   const agents = agentsFor(id), stories = storiesFor(id), provs = provsFor(id);
-  $('#app').innerHTML = `<a class="back" href="#index">‹ Jobs</a>
+  $('#app').innerHTML = `<a class="back" href="#jobs">‹ By job</a>
     <section class="phero">
       <div class="eyebrow">${esc(j.function)}</div>
       <h1>${esc(j.name)}</h1>
-      <div class="acts"><a class="btn" href="#manage" id="jhelp">Get help with this job</a><a class="btn sec" href="#share" id="jshare">Share your story</a></div>
+      ${FEATURES.var ? `<div class="acts"><a class="btn" href="#manage" id="jhelp">Get help with this job</a><a class="btn sec" href="#share" id="jshare">Share your story</a></div>` : ''}
     </section>
     <section class="sec-block" style="margin-top:48px"><h2>Agents that do it</h2>
-      ${agents.length ? `<div class="list" style="margin-top:18px">${agents.map(a => row(a, movement(a.id, a.rank))).join('')}</div>` : `<div class="empty"><h3>No agent on this week's list names this job</h3>Agents join by being talked about. Know one? <a href="#claim">List it ›</a></div>`}
+      ${agents.length ? `<div class="list" style="margin-top:18px">${agents.map(a => row(a, movement(a.id, a.rank))).join('')}</div>` : `<div class="empty"><h3>No product on the list names this job</h3>Products join by being talked about in public.${FEATURES.var ? ' Know one? <a href="#claim">List it ›</a>' : ''}</div>`}
     </section>
-    <section class="sec-block"><h2>Stories</h2>
+    ${FEATURES.var ? `<section class="sec-block"><h2>Stories</h2>
       ${stories.length ? `<div class="stories">${stories.map(storyCard).join('')}</div>` : `<p class="lead">No story for this job yet. If you've automated it, <a href="#share">tell people how ›</a></p>`}
-    </section>
-    ${provs.length ? `<section class="sec-block"><h2>Providers who do this job</h2><div class="pgrid">${provs.map(p => `<a class="card pcard" href="#provider-${esc(p.slug)}"><b>${esc(p.name)}</b><span>${(p.kinds||[]).map(k => esc(KIND[k]||k)).join(' · ')}</span></a>`).join('')}</div></section>` : ''}`;
-  $('#jhelp').onclick = () => { S.pickJob = id; S.pick = null; };
-  $('#jshare').onclick = () => { S.pickJob = id; S.pick = null; };
+    </section>` : ''}
+    ${FEATURES.var && provs.length ? `<section class="sec-block"><h2>Providers who do this job</h2><div class="pgrid">${provs.map(p => `<a class="card pcard" href="#provider-${esc(p.slug)}"><b>${esc(p.name)}</b><span>${(p.kinds||[]).map(k => esc(KIND[k]||k)).join(' · ')}</span></a>`).join('')}</div></section>` : ''}`;
+  if ($('#jhelp')) $('#jhelp').onclick = () => { S.pickJob = id; S.pick = null; };
+  if ($('#jshare')) $('#jshare').onclick = () => { S.pickJob = id; S.pick = null; };
   window.scrollTo(0,0);
 }
 
@@ -512,7 +594,8 @@ function viewList(){
   const nf = S.must.length + (S.sort !== 'rank');
   $('#app').innerHTML = `
     <section class="hero" style="padding-bottom:20px">
-      <h1>This week's list</h1>
+      <h1>Every product on the list</h1>
+      <p>${S.agents.length} AI products that passed the gate this week, ordered by public-evidence checks passed. <a href="#index">The five we picked ›</a></p>
       <div class="periods" role="group" aria-label="Time period">${PERIODS.map(([k,l,b]) => { const ok = !b || (dayAt(b) && dayAt(b) !== S.hist.latest); return `<button type="button" data-p="${k}" aria-pressed="${S.period===k}" ${ok?'':'disabled'} title="${ok?'':'Available from '+esc(availableFrom(b))}">${l}</button>`; }).join('')}</div>
       <div class="periodnote" id="pnote"></div>
     </section>
@@ -716,16 +799,17 @@ const dealFor = id => (S.agr && S.agr.agreements || []).find(d => d.agent === id
 const KINDN = { referral: 'Referral', reseller: 'Resale' };
 function viewAgent(id){
   const a = S.agents.find(x => x.id === id);
-  if (!a) { $('#app').innerHTML = `<a class="back" href="#list">‹ This week</a><div class="empty"><h3>This agent isn't on this week's list</h3></div>`; return; }
+  if (!a) { $('#app').innerHTML = `<a class="back" href="#list">‹ All products</a><div class="empty"><h3>This product isn't on this week's list</h3></div>`; return; }
   const meta = Object.fromEntries(S.run.checks.map(c => [c.id, c]));
   const groups = [...new Set(S.run.checks.map(c => c.group))];
   const g = a.get_it, mv = movement(a.id, a.rank), inCmp = S.cmp.includes(a.id), stories = storiesAbout(a.id);
   const yesno = b => b ? '<span class="yes">Yes</span>' : '<span class="no">No</span>';
   const proof = v => `<div class="proof">“${esc(v.quote)}”<cite><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(host(v.url))}${esc(new URL(v.url).pathname.slice(0,48))}</a></cite></div>`;
   const runners = provs(a.id,'managed');
-  const deal = dealFor(a.id);
+  const deal = FEATURES.var ? dealFor(a.id) : null;
+  const V = FEATURES.var;
   $('#app').innerHTML = `
-    <a class="back" href="#list">‹ This week</a>
+    <a class="back" href="#list">‹ All products</a>
     <section class="ahead">
       <div style="min-width:0">
         <div class="eyebrow">#${a.rank} · ${esc(a.industry)}${mv ? ` · <span class="mv ${mv.cls}">${esc(mv.txt)}</span>` : ''}</div>
@@ -735,8 +819,8 @@ function viewAgent(id){
         <div class="acts">
           ${deal && deal.buy_url ? `<a class="btn" href="${esc(deal.buy_url)}" target="_blank" rel="noopener">Buy through this site ›</a>` : ''}
           ${deal && (deal.kind||'').includes('reseller') ? `<a class="btn${deal.buy_url ? ' sec' : ''}" href="#quote" id="qb">Request a quote</a>` : ''}
-          <a class="btn${deal ? ' sec' : ''}" href="#manage" id="mg">Get help with this agent</a>
-          ${g.open_source && a.repo_url ? `<a class="btn sec" href="${esc(a.repo_url)}" target="_blank" rel="noopener">Run it yourself ›</a>` : a.url ? `<a class="btn sec" href="${esc(a.url)}" target="_blank" rel="noopener">${deal ? 'Buy direct from the maker ›' : 'Get it from the maker ›'}</a>` : ''}
+          ${V ? `<a class="btn${deal ? ' sec' : ''}" href="#manage" id="mg">Get help with this agent</a>` : ''}
+          ${g.open_source && a.repo_url ? `<a class="btn${V ? ' sec' : ''}" href="${esc(a.repo_url)}" target="_blank" rel="noopener">Run it yourself ›</a>` : a.url ? `<a class="btn${V ? ' sec' : ''}" href="${esc(a.url)}" target="_blank" rel="noopener">${deal ? 'Buy direct from the maker ›' : 'Get it from the maker ›'}</a>` : ''}
           <button class="linkbtn" type="button" id="cmpb" style="font-size:15px">${inCmp ? '✓ Comparing' : 'Compare'}</button>
           ${a.url && a.url !== a.repo_url ? `<a class="txt" href="${esc(a.url)}" target="_blank" rel="noopener">Website ›</a>` : ''}
           ${a.repo_url && !(g.open_source && a.repo_url) ? `<a class="txt" href="${esc(a.repo_url)}" target="_blank" rel="noopener">Code ›</a>` : ''}
@@ -747,10 +831,10 @@ function viewAgent(id){
     </section>
     <div class="strip">${groups.map(gr => { const ks = ORDER.filter(k => meta[k].group === gr), y = ks.filter(k => a.checks[k].answer).length; return `<div><div class="k">${esc(gr)}</div><div class="v">${y} of ${ks.length}</div><div class="bar"><i style="width:${y/ks.length*100}%"></i></div></div>`; }).join('')}</div>
 
-    <section class="sec-block" id="stories"><h2>Stories <span class="tag-ns">Not scored</span></h2>
+    ${V ? `<section class="sec-block" id="stories"><h2>Stories <span class="tag-ns">Not scored</span></h2>
       ${stories.length ? `<div class="stories">${stories.map(storyCard).join('')}</div>` : `<p class="lead">Nobody has written up running this one yet.</p>`}
       <div class="acts" style="margin-top:18px"><a class="btn sec" href="#share" id="sharea">Share your story</a></div>
-    </section>
+    </section>` : ''}
 
     <section class="sec-block" id="checks"><h2>The 12 checks</h2><p class="lead">A Yes needs a quote from a public page. No evidence counts as No.</p>
       <div class="checks">${ORDER.map(k => { const v = a.checks[k]; return v.answer
@@ -759,11 +843,11 @@ function viewAgent(id){
     </section>
 
     <section class="sec-block" id="getit"><h2>How to get it <span class="tag-ns">Not scored</span></h2>
-      <div class="callout"><div><h3>Have someone run it</h3><p>${runners.length ? `Listed providers who run it: ${runners.map(plink).join(', ')}.` : (g.listed_managers||[]).length ? esc(g.listed_managers.join(', ')) : 'A provider sets it up and keeps it running. Your request goes to the providers you pick.'}</p></div><a class="btn" href="#manage" id="mg2">Pick a provider</a></div>
+      ${V ? `<div class="callout"><div><h3>Have someone run it</h3><p>${runners.length ? `Listed providers who run it: ${runners.map(plink).join(', ')}.` : (g.listed_managers||[]).length ? esc(g.listed_managers.join(', ')) : 'A provider sets it up and keeps it running. Your request goes to the providers you pick.'}</p></div><a class="btn" href="#manage" id="mg2">Pick a provider</a></div>` : ''}
       <div class="rows">
-        <div class="r"><div><div class="k">Buy through this site</div><div class="h">${deal ? `${esc(KINDN[deal.kind] || deal.kind)} agreement with ${esc(deal.vendor || a.name)} since ${esc(deal.since || '')}. We earn ${esc(deal.rate || 'a published rate')}. ${deal.terms_url ? `<a href="${esc(deal.terms_url)}" target="_blank" rel="noopener">Terms ›</a>` : ''} <a href="#deals">All agreements ›</a>` : 'No agreement with this maker. Buy direct; we earn nothing.'}</div></div>${yesno(!!deal)}</div>
+        ${V ? `<div class="r"><div><div class="k">Buy through this site</div><div class="h">${deal ? `${esc(KINDN[deal.kind] || deal.kind)} agreement with ${esc(deal.vendor || a.name)} since ${esc(deal.since || '')}. We earn ${esc(deal.rate || 'a published rate')}. ${deal.terms_url ? `<a href="${esc(deal.terms_url)}" target="_blank" rel="noopener">Terms ›</a>` : ''} <a href="#deals">All agreements ›</a>` : 'No agreement with this maker. Buy direct; we earn nothing.'}</div></div>${yesno(!!deal)}</div>` : ''}
         <div class="r"><div><div class="k">Do it yourself</div><div class="h">${g.open_source ? `Open source${a.license ? ` (${esc(a.license)})` : ''}${g.self_host ? ' · runs in your environment' : ''}. ${a.repo_url ? `<a href="${esc(a.repo_url)}" target="_blank" rel="noopener">Get the code ›</a>` : ''}` : 'Not open source. Use the maker\'s own version.'}</div></div>${yesno(g.open_source)}</div>
-        <div class="r"><div><div class="k">Hosted on</div><div class="h">${[g.hosted_by_maker.answer ? "The maker's cloud" : null, ...g.marketplaces.map(esc), ...provs(a.id,'host').map(plink)].filter(Boolean).join(' · ') || 'No hosted version found.'}</div></div>${yesno(g.hosted_by_maker.answer || g.marketplaces.length || provs(a.id,'host').length)}</div>
+        <div class="r"><div><div class="k">Hosted on</div><div class="h">${[g.hosted_by_maker.answer ? "The maker's cloud" : null, ...g.marketplaces.map(esc), ...(V ? provs(a.id,'host').map(plink) : [])].filter(Boolean).join(' · ') || 'No hosted version found.'}</div></div>${yesno(g.hosted_by_maker.answer || g.marketplaces.length || (V && provs(a.id,'host').length))}</div>
         <div class="r"><div><div class="k">Bring it to your platform</div><div class="h">${[g.open_source ? 'Open source' : null, g.self_host ? 'Self-host' : null, ...g.bring_your_own].filter(Boolean).map(esc).join(' · ') || 'No integration paths found.'}</div></div></div>
       </div>
     </section>
@@ -774,12 +858,12 @@ function viewAgent(id){
 
     <section class="sec-block" id="why"><h2>Why it's on the list</h2>
       <ul class="src">${a.mention_links.map(m => `<li><span class="muted small">${esc(m.source)} · ${esc(m.date)}</span><br><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.title)}</a></li>`).join('')}</ul>
-      <div class="callout"><div><h3>Is this your agent?</h3><p>Claim the listing to add evidence. You can't edit answers or scores.</p></div><a class="btn sec" href="#claim">Claim it</a></div>
+      ${V ? `<div class="callout"><div><h3>Is this your agent?</h3><p>Claim the listing to add evidence. You can't edit answers or scores.</p></div><a class="btn sec" href="#claim">Claim it</a></div>` : `<p class="muted small" style="margin-top:18px">Make this product? Email <a href="mailto:editor@valuedagentreseller.com">editor@valuedagentreseller.com</a> with a public page we missed. Evidence can change an answer; nothing else can.</p>`}
       <p class="small" style="margin-top:28px"><button class="linkbtn" type="button" id="rp-open" style="font-size:14px">Report an error on this page ›</button></p>
       ${reportForm(a.id, '', 'error')}
     </section>`;
   const pickMe = () => { S.pick = a.id; S.pickProvider = null; S.pickJob = null; };
-  $('#mg').onclick = pickMe; $('#mg2').onclick = pickMe; $('#sharea').onclick = pickMe; if ($('#qb')) $('#qb').onclick = pickMe;
+  ['#mg','#mg2','#sharea','#qb'].forEach(id => { if ($(id)) $(id).onclick = pickMe; });
   $('#cmpb').onclick = () => { toggleCmp(a.id); $('#cmpb').textContent = S.cmp.includes(a.id) ? '✓ Comparing' : 'Compare'; };
   bindReviews(a);
   bindReport(a.id, '', 'error', '#rp-open');
@@ -888,7 +972,9 @@ function viewMethod(){
     <h1 style="margin-top:12px">How it works</h1>
     <p class="muted" style="font-size:19px;margin-top:16px">You start from a job. The site shows the agents that say they do it, what they pass, and what happened when someone ran one.</p>
     <h2>Who runs this</h2>
-    <p>The site is independently run. No provider gets rank, routing preference or a say in who is listed. No one pays for placement. The site earns only when you buy through it: <a href="#deals">how we make money</a>.</p>
+    <p>The site is independently run. No vendor or provider gets rank, placement or a say in who is listed. No one pays to be on the list or in the weekly five.${FEATURES.var ? ' The site earns only when you buy through it: <a href="#deals">how we make money</a>.' : ' The site earns nothing today.'}</p>
+    <h2>The weekly five</h2>
+    <p>Every Monday a person picks five products from the published list and writes one line on why each is in. The five are the front page and the email. They are not ranked, not paid for, and a product can appear in more than one week. The full list is always one click away, so the five never hide anything.</p>
     <h2>Who gets listed</h2>
     <p>An agent here is software that does a job for someone, at work or in their life. Developer tools, lists, frameworks, courses, benchmarks and news articles don't count. It joins when its code or its homepage is mentioned ${(S.run.min_sources_applied || S.run.min_sources_requested) === 1 ? 'on GitHub, Hacker News, Reddit or Product Hunt' : `on at least ${S.run.min_sources_applied || S.run.min_sources_requested} of GitHub, Hacker News, Reddit and Product Hunt`} in the last ${S.run.window_days} days, or when a maker lists it and it passes the same gate. The gate is a fixed set of rules, checked against a fixed set of test cases before every run, and the run stops if one flips. Agents built to deceive, evade or abuse are never listed.</p>
     <h2>The jobs</h2>
@@ -900,8 +986,8 @@ function viewMethod(){
     <ul><li>The list is ordered by checks passed, then by how many people mentioned it, then by stars gained. It is not a judgment of which is best.</li><li>Ties go to name A to Z.</li></ul>
     <h2>Weekly, with a person in the loop</h2>
     <p>The scraper runs every day. The list is published once a week, after a person looks at what is new, what moved, and anything odd. Every run is saved, so the archive shows past lists exactly as they stood.</p>
-    <h2>Stories</h2>
-    <ul><li>A story is a job someone automated, the agent, how it runs, where, and who helped. A person reads every story before it is published, and confirms the sender's email.</li><li>Every story says who wrote it: a customer, the agent's maker, or a consultant who was paid to set it up.</li><li>Anyone named in a story can reply, and the reply is posted under it.</li><li>Stories never change a score.</li></ul>
+    ${FEATURES.var ? `<h2>Stories</h2>
+    <ul><li>A story is a job someone automated, the agent, how it runs, where, and who helped. A person reads every story before it is published, and confirms the sender's email.</li><li>Every story says who wrote it: a customer, the agent's maker, or a consultant who was paid to set it up.</li><li>Anyone named in a story can reply, and the reply is posted under it.</li><li>Stories never change a score.</li></ul>` : ''}
     <h2>Corrections</h2>
     <p>Every agent page has a “Report an error” link. Fixes are listed here with the date.</p>
     ${cor === null ? '<p class="muted">Loading…</p>' : cor.length ? `<table class="rejtable">${cor.map(c => `<tr><td>${esc(String(c.ts).slice(0,10))}</td><td>${c.agent ? `<a href="#agent-${esc(c.agent)}">${esc(c.agent)}</a>: ` : ''}${esc(c.note)}</td></tr>`).join('')}</table>` : '<p class="muted">No corrections yet.</p>'}
@@ -909,7 +995,7 @@ function viewMethod(){
     <p>Every candidate the gate rejected on the last run, with the reason. ${rej ? `${rej.length.toLocaleString()} on ${esc(String(S.rejects.run_at).slice(0,10))}.` : ''}</p>
     ${rej ? `<details class="plain"><summary>Show the reject log</summary><table class="rejtable">${rej.slice(0,400).map(r => `<tr><td>${esc(r.key)}</td><td>${esc(r.reason)}</td></tr>`).join('')}</table>${rej.length > 400 ? `<p class="muted small">First 400 of ${rej.length}. The full log is in <a href="/rejects.json">rejects.json</a>.</p>` : ''}</details>` : '<p class="muted">The log appears after the next run.</p>'}
     <h2>The rules</h2>
-    <ul><li>No one pays for rank. Providers, hosts and makers never change a score.</li><li>Every agent that passes the gate is listed, whether or not its maker has an agreement with us. The site earns only when you buy through it, at a rate shown on the button, and the maker's own link is always beside ours.</li><li>User reviews and stories are shown next to the score and never change it.</li><li>Makers can add evidence, not edit answers or scores.</li><li>Method changes get a new version number and date.</li><li>The scraper reads public pages only, through each source's own API where there is one, and respects robots.txt. It stores agent and company data, not people's names or handles.</li><li>The job box keeps your email only if you ask to be told when an agent exists, and uses it for nothing else.</li></ul>
+    <ul><li>No one pays for rank. Providers, hosts and makers never change a score.</li>${FEATURES.var ? `<li>Every agent that passes the gate is listed, whether or not its maker has an agreement with us. The site earns only when you buy through it, at a rate shown on the button, and the maker's own link is always beside ours.</li>` : `<li>Every product that passes the gate is listed. Being in the weekly five is a person's pick, written up with a reason, never a sale.</li>`}<li>User reviews and stories are shown next to the score and never change it.</li><li>Makers can add evidence, not edit answers or scores.</li><li>Method changes get a new version number and date.</li><li>The scraper reads public pages only, through each source's own API where there is one, and respects robots.txt. It stores agent and company data, not people's names or handles.</li><li>The job box keeps your email only if you ask to be told when an agent exists, and uses it for nothing else.</li><li>The weekly email goes only to people who signed up, says who sent it, and stops the moment you reply with "stop".</li></ul>
     <h2>Known limits</h2>
     <p>Checks match text, so unusual wording can read as No, and an aside can occasionally read as Yes. Job tags come from an agent's own description, so an agent can do more than it says. Makers can fix both by claiming their listing.</p>
     <h2>Disputes</h2>
@@ -1086,11 +1172,15 @@ async function initLive(){
 }
 
 /* ---------- routing ---------- */
+const VAR_ONLY = h => ['deals','quote','partner','claim','manage','pulse','stories','share'].includes(h) || h.startsWith('provider-') || h.startsWith('story-');
 function route(){
   const h = location.hash.slice(1) || 'index';
-  const section = h.startsWith('agent-') || h === 'compare' || h === 'list' ? 'list' : h === 'manage' || h.startsWith('provider-') ? 'claim' : h.startsWith('story-') || h === 'share' ? 'stories' : h.startsWith('job-') ? 'index' : h;
+  if (!FEATURES.var && VAR_ONLY(h)) { location.replace('#index'); return; }
+  const section = h.startsWith('agent-') || h === 'compare' || h === 'list' ? 'list' : h === 'manage' || h.startsWith('provider-') ? 'claim' : h.startsWith('story-') || h === 'share' ? 'stories' : h.startsWith('job-') || h === 'jobs' ? 'jobs' : h.startsWith('issue-') ? 'index' : h;
   document.querySelectorAll('[data-nav]').forEach(a => { if (a.dataset.nav === section) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
   if (h.startsWith('agent-')) viewAgent(h.slice(6));
+  else if (h.startsWith('issue-')) viewIssue(h.slice(6), false);
+  else if (h === 'jobs') viewJobs();
   else if (h.startsWith('job-')) viewJob(h.slice(4));
   else if (h.startsWith('story-')) viewStory(h.slice(6));
   else if (h.startsWith('provider-')) viewProvider(h.slice(9));
@@ -1109,9 +1199,23 @@ function route(){
   renderTray();
   if (!h.startsWith('agent-') && !h.startsWith('provider-') && !h.startsWith('job-') && !h.startsWith('story-')) window.scrollTo(0,0);
 }
-Promise.all(['agents.json','run.json','history.json','jobs.json'].map(f => fetch(f).then(r => r.json())).concat([fetch('providers.json').then(r => r.ok ? r.json() : []).catch(() => []), fetch('agreements.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))]))
-  .then(([agents, run, hist, jobs, providers, agr]) => {
+/* Google Analytics loads only when data/site.json names a measurement id. Nothing else is loaded on visitors. */
+function analytics(cfg){
+  const id = cfg && cfg.ga_id;
+  if (!id || !/^G-[A-Z0-9]{4,}$/.test(id)) return;
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  gtag('js', new Date()); gtag('config', id, { anonymize_ip: true });
+  const sc = document.createElement('script'); sc.async = true; sc.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id); document.head.appendChild(sc);
+  addEventListener('hashchange', () => gtag('event', 'page_view', { page_location: location.href, page_title: document.title }));
+}
+if (!FEATURES.var) document.querySelectorAll('[data-var]').forEach(el => { el.hidden = true; });
+const optional = (f, fb) => fetch(f).then(r => r.ok ? r.json() : fb).catch(() => fb);
+Promise.all(['agents.json','run.json','history.json','jobs.json'].map(f => fetch(f).then(r => r.json())).concat([optional('providers.json', []), optional('agreements.json', {}), optional('issues.json', {}), optional('site.json', {})]))
+  .then(([agents, run, hist, jobs, providers, agr, issues, cfg]) => {
     S.agents = agents; S.run = run; S.hist = hist; S.jobs = jobs; S.providers = Array.isArray(providers) ? providers : []; S.agr = agr && Array.isArray(agr.agreements) ? agr : { standard_rate: '', agreements: [] };
+    S.issues = issues && Array.isArray(issues.issues) ? issues : { issues: [] }; S.cfg = cfg || {};
+    analytics(S.cfg);
     S.cmp = (store.get('vaq-cmp') || []).filter(id => agents.some(a => a.id === id)).slice(0,3);
     $('#footStamp').textContent = `List published ${nice(hist.latest)}`;
     $('#trayClear').onclick = () => { S.cmp = []; store.set('vaq-cmp', []); renderTray(); };

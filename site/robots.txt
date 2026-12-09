@@ -1,2 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /next/
+
+Sitemap: https://valuedagentreseller.com/sitemap.xml
