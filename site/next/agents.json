@@ -25,7 +25,7 @@
     "source": "zapier",
     "title": "intoCHAT: intoCHAT is a no-code AI chat agent trained on your website and docs that answers visitors, captures leads and hands off to your team.",
     "url": "https://www.intochat.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -180,7 +180,7 @@
     "source": "listed",
     "title": "Lindy: AI assistants that handle email, scheduling and customer support",
     "url": "https://www.lindy.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -206,8 +206,8 @@
   "checks": {
    "pricing": {
     "answer": true,
-    "url": "https://www.lindy.ai",
-    "quote": "$49.99 /mo Monthly credits 5,000 credits / month 6,000 credits / month 7,000 credits / month 8,000 credits\u2026"
+    "url": "https://www.lindy.ai/pricing",
+    "quote": "$ 49.99 /mo 5,000 credits / mo 5,000 credits $49.99 6,000 credits $59.99 7,000 credits $69.99 8,000 credits\u2026"
    },
    "free": {
     "answer": true,
@@ -237,7 +237,7 @@
    "no_training": {
     "answer": true,
     "url": "https://www.lindy.ai",
-    "quote": "Never used to train models."
+    "quote": "SOC 2 Type II, GDPR and PIPEDA, encrypted in transit and at rest, and never used to train models."
    },
    "security_page": {
     "answer": true,
@@ -247,7 +247,7 @@
    "certification": {
     "answer": true,
     "url": "https://www.lindy.ai",
-    "quote": "SOC 2 Type II, audited by Johanson Group."
+    "quote": "SOC 2 Type II, GDPR and PIPEDA, encrypted in transit and at rest, and never used to train models."
    },
    "your_env": {
     "answer": false,
@@ -257,12 +257,12 @@
    "audit_logs": {
     "answer": true,
     "url": "https://www.lindy.ai",
-    "quote": "Enterprise adds SSO, audit logs, and HIPAA with a signed BAA."
+    "quote": "Activity log Synced Call notes saved \u00b7 Ana Whitmore Deal moved \u00b7 Proposal sent Follow-up set \u00b7 Thursday + more CRM keeper I update your CRM after every call and email thread, so nothing slips."
    },
    "human_approval": {
     "answer": true,
     "url": "https://www.lindy.ai/changelog",
-    "quote": "Choose your workspace, review the requested access, and approve the connection."
+    "quote": "Connect an app Ask Lindy to connect the app you want to use, then approve the connection."
    }
   },
   "score": 10,
@@ -313,8 +313,8 @@
    "content"
   ],
   "type": "Agent",
-  "stars": 1229,
-  "star_gain_7d": 98,
+  "stars": 1234,
+  "star_gain_7d": 95,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -325,7 +325,7 @@
     "source": "github",
     "title": "warmbly/warmbly",
     "url": "https://github.com/warmbly/warmbly",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -373,7 +373,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/warmbly/warmbly",
-    "quote": "Last code push 2026-12-10"
+    "quote": "Last code push 2026-12-11"
    },
    "no_training": {
     "answer": true,
@@ -469,7 +469,7 @@
     "source": "zapier",
     "title": "Bland AI: Bland AI is a platform for making ultra-realistic, human-sounding AI phone calls and SMS agents that integrate into your business, with analytics, working 24/7",
     "url": "https://app.bland.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -626,7 +626,7 @@
     "source": "listed",
     "title": "Fyxer: AI executive assistant that organizes your inbox, drafts emails and writes meeting notes",
     "url": "https://www.fyxer.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -763,7 +763,7 @@
     "source": "zapier",
     "title": "Meetgeek.ai: Meetgeek helps you record, transcribe, take notes, and share key highlights of your online calls. Automatic note-taking keeps you focused on the conversation while it writes down all the important details for you.",
     "url": "https://meetgeek.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -913,7 +913,7 @@
     "source": "listed",
     "title": "Nanonets: AI agents that extract data from invoices, receipts and documents",
     "url": "https://nanonets.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -1041,8 +1041,8 @@
    "assistant"
   ],
   "type": "Agent",
-  "stars": 5882,
-  "star_gain_7d": 24,
+  "stars": 5886,
+  "star_gain_7d": 25,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -1206,13 +1206,13 @@
     "source": "listed",
     "title": "Jasper: AI marketing assistant that drafts campaigns and content in your brand voice",
     "url": "https://www.jasper.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "zapier",
     "title": "Jasper: Jasper is the leader in generative AI for marketing teams by helping them create quality content for blog posts, social media posts, web pages, and more.",
     "url": "https://www.jasper.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -1247,8 +1247,8 @@
    },
    "free": {
     "answer": true,
-    "url": "https://www.jasper.ai",
-    "quote": "\u2026Free Trial\u2026"
+    "url": "https://www.jasper.ai/pricing",
+    "quote": "If you prefer to explore Jasper on your own, start a free trial and see for yourself how Jasper is the better AI for business."
    },
    "docs": {
     "answer": false,
@@ -1306,7 +1306,7 @@
    "reseller_program": {
     "answer": true,
     "url": "https://www.jasper.ai",
-    "quote": "\u2026Trust Foundation LLM-Optimized Architecture Security Governance Compliance Ethics at Jasper Become a Partner Become a Solutions Partner Become a Tech Partner Pricing Enterprise Get A Demo Get A Demo Get A Demo Start Free Trial Start Free Trial Start Free Trial Get a Demo Start Free Trial \u00a9 2026 Jasper AI, INC."
+    "quote": "\u2026Trust Foundation LLM-Optimized Architecture Security Governance Compliance Ethics at Jasper Become a Partner Become a Solutions Partner Become a Tech Partner Pricing Enterprise Get A Demo Get A Demo Get A Demo Get a Demo \u00a9 2026 Jasper AI, INC."
    },
    "referral_program": {
     "answer": true,
@@ -1314,9 +1314,9 @@
     "quote": "For partners Reseller Agreement End User License Agreement Marketing Affiliate Program Agreement Privacy Policy Version 2 Effective May 30, 2025 To submit a Data Subject Request or other privacy request, please go here ."
    },
    "hosted_by_maker": {
-    "answer": true,
-    "url": "https://www.jasper.ai",
-    "quote": "Get a Demo Start Free Trial =992, \"Hero Mobile\" (628x477) below 992 (falls back to \"Hero\" with Fit Cover if the mobile\u2026"
+    "answer": false,
+    "url": null,
+    "quote": null
    },
    "marketplaces": [
     "Zapier"
@@ -1333,7 +1333,7 @@
   "partner_program": {
    "answer": true,
    "url": "https://www.jasper.ai",
-   "quote": "\u2026Trust Foundation LLM-Optimized Architecture Security Governance Compliance Ethics at Jasper Become a Partner Become a Solutions Partner Become a Tech Partner Pricing Enterprise Get A Demo Get A Demo Get A Demo Start Free Trial Start Free Trial Start Free Trial Get a Demo Start Free Trial \u00a9 2026 Jasper AI, INC."
+   "quote": "\u2026Trust Foundation LLM-Optimized Architecture Security Governance Compliance Ethics at Jasper Become a Partner Become a Solutions Partner Become a Tech Partner Pricing Enterprise Get A Demo Get A Demo Get A Demo Get a Demo \u00a9 2026 Jasper AI, INC."
   },
   "rank": 9
  },
@@ -1364,7 +1364,7 @@
     "source": "listed",
     "title": "Clay: AI research agent that enriches leads and writes outreach for sales teams",
     "url": "https://www.clay.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -1507,7 +1507,7 @@
     "source": "zapier",
     "title": "Easy-Peasy.AI: Easy-Peasy.AI is a multifunctional tool that generates texts, images, and text-to-speech content, transcribes audio, and creates chatbots.",
     "url": "https://easy-peasy.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -1656,7 +1656,7 @@
     "source": "zapier",
     "title": "Fellow: Fellow is a privacy-focused AI meeting assistant that records and summarizes meetings with enterprise-grade security.",
     "url": "https://fellow.app",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -1804,7 +1804,7 @@
     "source": "listed",
     "title": "Fin by Intercom: AI agent that resolves customer support tickets",
     "url": "https://www.intercom.com/fin",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -1946,7 +1946,7 @@
     "source": "zapier",
     "title": "Granola: Granola is an AI notepad for teams and people in back-to-back meetings.",
     "url": "https://granola.so",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -2095,7 +2095,7 @@
     "source": "zapier",
     "title": "Instafill.ai: Instafill.ai is an AI-powered platform that fills out PDF and Word forms in seconds.",
     "url": "https://instafill.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -2244,7 +2244,7 @@
     "source": "zapier",
     "title": "Jump: Jump is an AI meeting assistant for financial advisors that automatically records, transcribes, and summarizes client conversations to capture notes and tasks.",
     "url": "https://jump.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -2389,7 +2389,7 @@
     "source": "zapier",
     "title": "Spiky.ai: Spiky.ai is an AI meeting assistant that automates meeting summaries, follow-up emails, and CRM updates to streamline your daily operations.",
     "url": "https://www.spiky.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -2536,7 +2536,7 @@
     "source": "shopify",
     "title": "Tidio: AI Chatbot & Live Chat: Sell more and support customers with an AI chatbot, live chat and email helpdesk. Product recommendations, order answers and tickets in one inbox.",
     "url": "https://www.tidio.com/pricing",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -2557,8 +2557,8 @@
     "url": "https://apps.shopify.com/tidio-chat",
     "usage": {
      "metric": "reviews",
-     "n": 1174,
-     "text": "1174 reviews, 4.8 of 5"
+     "n": 1176,
+     "text": "1176 reviews, 4.8 of 5"
     }
    }
   ],
@@ -2695,7 +2695,7 @@
     "source": "zapier",
     "title": "Veryfi OCR: Veryfi OCR is a multi-model platform that extracts structured data from any document, such as receipts, invoices & more, using AI and OCR technology.",
     "url": "https://www.veryfi.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -2842,7 +2842,7 @@
     "source": "listed",
     "title": "Writer: AI agents for marketing content, customer support and operations in the enterprise",
     "url": "https://writer.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -2871,7 +2871,7 @@
    "free": {
     "answer": true,
     "url": "https://writer.com",
-    "quote": "Try for free Request a demo Product Models WRITER Agent Control Center Enterprise Brain WRITER for Slack\u2026"
+    "quote": "Learn More Dismiss Try for free Product Updated playbook hub The AI playbooks 10x marketers run Explore the hub \u2192 Agent Overview\u2026"
    },
    "docs": {
     "answer": false,
@@ -2980,7 +2980,7 @@
     "source": "listed",
     "title": "Zendesk AI agents: resolve customer service tickets across email, chat and voice",
     "url": "https://www.zendesk.com/service/ai/",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -3122,19 +3122,19 @@
     "source": "zapier",
     "title": "Reclaim AI: Reclaim AI is a smart calendar assistant that uses AI to automatically schedule tasks, habits, and meetings to optimize your time.",
     "url": "https://reclaim.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "google-workspace",
     "title": "AI for Google Calendar\u2122: Reclaim.ai: AI scheduling for focus time, tasks, meetings, breaks & analytics. Get started for free.",
     "url": "https://reclaim.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "listed",
     "title": "Reclaim: AI calendar assistant that schedules meetings, tasks and habits",
     "url": "https://reclaim.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -3297,13 +3297,13 @@
     "source": "zapier",
     "title": "Synthflow AI: Synthflow AI is a scalable no-code platform enabling non-tech users and SMEs to create custom LLM solutions using their own data and ideas.",
     "url": "https://synthflow.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "listed",
     "title": "Synthflow: AI voice agents that answer calls, book appointments and qualify leads",
     "url": "https://synthflow.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -3451,7 +3451,7 @@
     "source": "listed",
     "title": "Fireflies: AI assistant that records meetings and writes meeting notes",
     "url": "https://fireflies.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -3587,7 +3587,7 @@
     "source": "shopify",
     "title": "Gorgias: AI Agent & Helpdesk: Improve customer experience with Gorgias: an AI chatbot and Shopify-native helpdesk that automates tickets, answer shoppers 24/7 and turn support into sales.",
     "url": "https://www.gorgias.com/pricing",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -3737,7 +3737,7 @@
     "source": "zapier",
     "title": "Lido: Lido is a data extraction application that uses AI to read documents, such as PDFs and invoices, and convert them into structured data tables.",
     "url": "https://trylido.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -3884,7 +3884,7 @@
     "source": "google-workspace",
     "title": "Plus AI for Google Slides\u2122 and Docs\u2122: Stop creating slides and docs the old way. Make work easier with the best AI tools for Google Slides\u2122 and Google Docs\u2122.",
     "url": "https://plusai.com/google-slides-ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -4041,7 +4041,7 @@
     "source": "listed",
     "title": "Rossum: AI that reads invoices and automates document data entry",
     "url": "https://rossum.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -4153,163 +4153,6 @@
   "rank": 28
  },
  {
-  "id": "whatflow-io",
-  "name": "WhatFlow: Whatsapp Automation",
-  "owner": null,
-  "description": "WhatFlow helps Shopify merchants automate order confirmations, abandoned cart recovery, fulfillment updates, and cancellations via WhatsApp, improving sales.",
-  "url": "https://whatflow.io/pricing",
-  "repo_url": null,
-  "license": null,
-  "industry": "E-commerce",
-  "jobs": [
-   "inbox-calendar",
-   "purchasing"
-  ],
-  "type": "Agent",
-  "stars": null,
-  "star_gain_7d": null,
-  "momentum_basis": null,
-  "sources": [
-   "shopify"
-  ],
-  "mentions_14d": 2,
-  "mention_links": [
-   {
-    "source": "shopify",
-    "title": "WhatFlow: Whatsapp Automation: WhatFlow helps Shopify merchants automate order confirmations, abandoned cart recovery, fulfillment updates, and cancellations via WhatsApp, improving sales.",
-    "url": "https://whatflow.io/pricing",
-    "date": "2026-12-10"
-   }
-  ],
-  "pages_checked": [
-   "https://whatflow.io/pricing",
-   "https://whatflow.io",
-   "https://whatflow.io/pricing",
-   "https://whatflow.io/security",
-   "https://whatflow.io/privacy",
-   "https://whatflow.io/docs",
-   "https://whatflow.io/case-studies",
-   "https://whatflow.io/changelog",
-   "https://whatflow.io/partners",
-   "https://whatflow.io/affiliates"
-  ],
-  "marketplace_listings": [
-   {
-    "marketplace": "Shopify App Store",
-    "url": "https://apps.shopify.com/whatflow",
-    "usage": {
-     "metric": "reviews",
-     "n": 269,
-     "text": "269 reviews, 4.1 of 5"
-    }
-   }
-  ],
-  "users": null,
-  "why": {
-   "kind": "product site",
-   "matched": "automation",
-   "topics": [],
-   "job": "inbox"
-  },
-  "checks": {
-   "pricing": {
-    "answer": true,
-    "url": "https://whatflow.io/pricing",
-    "quote": "Free $0 / month Plus usage charges 100 messages included Get started free \u2713 Automated order fulfillment alerts\u2026"
-   },
-   "free": {
-    "answer": true,
-    "url": "https://whatflow.io/pricing",
-    "quote": "\u2026free trial\u2026"
-   },
-   "docs": {
-    "answer": true,
-    "url": "https://whatflow.io/docs",
-    "quote": "Public documentation page"
-   },
-   "customer": {
-    "answer": true,
-    "url": "https://whatflow.io/pricing",
-    "quote": "\u2026Case studies\u2026"
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": true,
-    "url": "https://whatflow.io/changelog",
-    "quote": "RSS feed Covering December 18, 2024 to November 5, 2026 ."
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": true,
-    "url": "https://whatflow.io/security",
-    "quote": "Public security page / policy"
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": true,
-    "url": "https://whatflow.io",
-    "quote": "Please confirm order 1027 for $84.00 \ud83d\ude4f Confirm Order Cancel Order Confirm before you ship."
-   }
-  },
-  "score": 7,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": true,
-    "url": "https://whatflow.io/pricing",
-    "quote": "\u2026Affiliate program\u2026"
-   },
-   "hosted_by_maker": {
-    "answer": true,
-    "url": "https://whatflow.io/pricing",
-    "quote": "Free $0 / month Plus usage charges 100 messages included Get started free \u2713 Automated order fulfillment alerts \u2713 Custom WhatsApp message templates \u2713 Template library\u2026"
-   },
-   "marketplaces": [
-    "Shopify App Store"
-   ],
-   "bring_your_own": [
-    "Cursor",
-    "n8n"
-   ],
-   "self_host": false,
-   "open_source": false,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": true,
-   "url": "https://whatflow.io/pricing",
-   "quote": "\u2026Affiliate program\u2026"
-  },
-  "rank": 29
- },
- {
   "id": "hkuds-vibe-trading",
   "name": "Vibe-Trading",
   "owner": "HKUDS",
@@ -4324,8 +4167,8 @@
    "household"
   ],
   "type": "Agent",
-  "stars": 39929,
-  "star_gain_7d": 392,
+  "stars": 39964,
+  "star_gain_7d": 368,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -4336,7 +4179,7 @@
     "source": "github",
     "title": "HKUDS/Vibe-Trading",
     "url": "https://github.com/HKUDS/Vibe-Trading",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -4385,7 +4228,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/HKUDS/Vibe-Trading",
-    "quote": "Last code push 2026-12-10"
+    "quote": "Last code push 2026-12-11"
    },
    "no_training": {
     "answer": false,
@@ -4454,7 +4297,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 30
+  "rank": 29
  },
  {
   "id": "db-aeon-joshu-oss",
@@ -4596,7 +4439,7 @@
    "url": "https://www.joshu.me",
    "quote": "\u2026AI scheduling assistant Best AI executive assistants Lindy alternatives Company About News Affiliate program Contact Open source Portable Soul Works with Email Phone Desktop Gmail Outlook Google Calendar Calendly Slack Microsoft Teams Zoom Telegram WhatsApp Google Drive Dropbox Notion HubSpot Salesforce All connectors\u2026"
   },
-  "rank": 31
+  "rank": 30
  },
  {
   "id": "otter-ai",
@@ -4626,13 +4469,13 @@
     "source": "zapier",
     "title": "Otter.ai: Otter.ai is an AI-powered transcription service that converts speech to text in real-time, facilitating accurate and efficient note-taking.",
     "url": "https://otter.ai/integrations",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "listed",
     "title": "Otter: AI meeting assistant that takes meeting notes and tracks follow-ups",
     "url": "https://otter.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -4758,7 +4601,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 32
+  "rank": 31
  },
  {
   "id": "avoma-com",
@@ -4787,7 +4630,7 @@
     "source": "zapier",
     "title": "Avoma: Avoma is an AI platform that automates meeting notes, coaching, and forecasting with Conversation & Revenue Intelligence to help teams move faster and smarter",
     "url": "https://avoma.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -4902,7 +4745,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 33
+  "rank": 32
  },
  {
   "id": "clari-com",
@@ -4930,7 +4773,7 @@
     "source": "listed",
     "title": "Clari: AI that forecasts the sales pipeline and flags deals at risk",
     "url": "https://www.clari.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -5045,7 +4888,7 @@
    "url": "https://www.clari.com",
    "quote": "\u2026Reports Events Helpful Customer Stories Company About Us Why Salesloft Leadership Newsroom Become a Partner - Careers Diversity \u00a9 2026 Salesloft, Inc."
   },
-  "rank": 34
+  "rank": 33
  },
  {
   "id": "cradl-ai",
@@ -5072,7 +4915,7 @@
     "source": "zapier",
     "title": "Cradl AI: Cradl AI is an OCR-powered data extraction tool for any PDF or image. Import documents, extract data, validate, and export seamlessly.",
     "url": "https://cradl.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -5192,7 +5035,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 35
+  "rank": 34
  },
  {
   "id": "decagon-ai",
@@ -5219,7 +5062,7 @@
     "source": "listed",
     "title": "Decagon: AI agents for enterprise customer support",
     "url": "https://decagon.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -5329,7 +5172,7 @@
    "url": "https://decagon.ai/partners",
    "quote": "Become a partner Grow your business alongside ours Decagon connects to the models, data, and systems an enterprise already uses."
   },
-  "rank": 36
+  "rank": 35
  },
  {
   "id": "digiparser-com",
@@ -5358,7 +5201,7 @@
     "source": "zapier",
     "title": "DigiParser: DigiParser helps automate document workflows by extracting data from different types of documents.",
     "url": "https://www.digiparser.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -5478,7 +5321,7 @@
    "url": "https://www.digiparser.com",
    "quote": "[email protected] Quick Links Home Pricing Integrations Documentation Blog Affiliate Program Privacy Policy Terms of Service Cookie Preferences Legal Contact Us Solutions For Manufacturing\u2026"
   },
-  "rank": 37
+  "rank": 36
  },
  {
   "id": "eightfold-ai",
@@ -5505,7 +5348,7 @@
     "source": "listed",
     "title": "Eightfold: AI agents for recruiting, talent matching and hiring",
     "url": "https://eightfold.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -5614,7 +5457,7 @@
    "url": "https://eightfold.ai/partners",
    "quote": "Log in to our Partner Portal Join our global network of talent partners Become a partner Eightfold is the agentic talent intelligence company that gives every HR leader, recruiter, and people manager the intelligence to see, develop, and deploy the full depth of talent around them."
   },
-  "rank": 38
+  "rank": 37
  },
  {
   "id": "hedy-bot",
@@ -5642,7 +5485,7 @@
     "source": "zapier",
     "title": "Hedy: Hedy is a meeting assistant that coaches users through conversations, generates transcripts, and creates summaries of key discussion points and action items.",
     "url": "https://www.hedy.bot",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -5761,7 +5604,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 39
+  "rank": 38
  },
  {
   "id": "laxis-com",
@@ -5789,7 +5632,7 @@
     "source": "zapier",
     "title": "Laxis: Laxis lets you record your meetings, transcribe them, and handle them easily with AI tools.",
     "url": "https://www.laxis.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -5906,7 +5749,7 @@
    "url": "https://www.laxis.com",
    "quote": "Product Meeting Assistant Voice Keyboard Apple Watch Recorder AI Devices AI Sales Agent Spark Note & Dictation Resources Download Help Center Free Tools Blog Compare Company About Us Contact Us Affiliate Program Terms of Service Privacy Policy \u00a9 2026 Laxis Inc."
   },
-  "rank": 40
+  "rank": 39
  },
  {
   "id": "leadwinner-ai",
@@ -5934,7 +5777,7 @@
     "source": "zapier",
     "title": "LeadWinner.AI: LeadWinner.AI is a lead-response automation platform for home-service companies.",
     "url": "https://leadwinner.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -6051,7 +5894,7 @@
    "url": "https://leadwinner.ai",
    "quote": "Product Features Pricing How It Works Yelp Auto Responder Thumbtack Auto Responder Google LSA Auto Responder LeadWinner for iPhone Blog FAQ Comparisons Learn Company About Reviews Methodology Partner Program Log in Privacy Policy Terms of Use Help & Contact Contact [email protected] San Francisco, CA By industry\u2026"
   },
-  "rank": 41
+  "rank": 40
  },
  {
   "id": "leena-ai",
@@ -6076,7 +5919,7 @@
     "source": "listed",
     "title": "Leena AI: AI assistant that answers HR, IT and finance questions for employees",
     "url": "https://leena.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -6185,7 +6028,7 @@
    "url": "https://leena.ai/partners",
    "quote": "Leena AI Partner Program Resell & Embed Agentic AI Solutions New Now a Gartner\u00ae Pioneer for AI Agents in HR, twice\u2026"
   },
-  "rank": 42
+  "rank": 41
  },
  {
   "id": "salesforce-com",
@@ -6213,7 +6056,7 @@
     "source": "listed",
     "title": "Salesforce Agentforce: AI agents for sales, customer service and marketing inside Salesforce",
     "url": "https://www.salesforce.com/agentforce/",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -6332,7 +6175,7 @@
    "url": "https://www.salesforce.com/agentforce/",
    "quote": "About our partners AgentExchange (formerly AppExchange) Partner Agents Partner Apps Slack Solutions Implementation Partners Partner Program Pricing Back Pricing Find pricing options for each Salesforce product."
   },
-  "rank": 43
+  "rank": 42
  },
  {
   "id": "sembly-ai",
@@ -6361,7 +6204,7 @@
     "source": "zapier",
     "title": "Sembly AI: Sembly AI is the smartest AI team assistant, which transcribes, takes meeting notes, and produces tasks for your professional meetings.",
     "url": "https://www.sembly.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -6479,7 +6322,7 @@
    "url": "https://www.sembly.ai",
    "quote": "\u2026Affiliate Program\u2026"
   },
-  "rank": 44
+  "rank": 43
  },
  {
   "id": "spellbook-legal",
@@ -6506,7 +6349,7 @@
     "source": "listed",
     "title": "Spellbook: AI assistant that drafts and reviews contracts for lawyers",
     "url": "https://www.spellbook.legal",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -6615,7 +6458,7 @@
    "url": "https://www.spellbook.legal",
    "quote": "Customers Company Back Company Careers News & Press Contact Us Join our community Become a Partner Academic Partnerships Featured Blog Watch Kate run through Comprehensive Reviews Login Login Book a demo Book a demo Start using Spellbook today Need to discuss your specific use case?"
   },
-  "rank": 45
+  "rank": 44
  },
  {
   "id": "maestrolabs-com",
@@ -6643,7 +6486,7 @@
     "source": "zapier",
     "title": "TeamsMaestro: TeamsMaestro is an AI meeting assistant that joins your scheduled meetings, transcribes them, and shares summaries with key decisions and action items.",
     "url": "https://www.maestrolabs.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -6760,7 +6603,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 46
+  "rank": 45
  },
  {
   "id": "tldv-io",
@@ -6789,7 +6632,7 @@
     "source": "zapier",
     "title": "tl;dv: tl;dv is an AI meeting note taker that let's you record, transcribe, and summarize your Google Meet and Zoom meetings",
     "url": "https://tldv.io",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -6906,146 +6749,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 47
- },
- {
-  "id": "sipeed-picoclaw",
-  "name": "picoclaw",
-  "owner": "sipeed",
-  "description": "Tiny, Fast, and Deployable anywhere \u2014 automate the mundane, unleash your creativity",
-  "url": "https://picoclaw.io",
-  "repo_url": "https://github.com/sipeed/picoclaw",
-  "license": "MIT",
-  "industry": "General purpose",
-  "jobs": [
-   "assistant"
-  ],
-  "type": "Agent",
-  "stars": 30210,
-  "star_gain_7d": 27,
-  "momentum_basis": "measured",
-  "sources": [
-   "github"
-  ],
-  "mentions_14d": 1,
-  "mention_links": [
-   {
-    "source": "github",
-    "title": "sipeed/picoclaw",
-    "url": "https://github.com/sipeed/picoclaw",
-    "date": "2026-11-26"
-   }
-  ],
-  "pages_checked": [
-   "https://github.com/sipeed/picoclaw/blob/main/README.md",
-   "https://picoclaw.io",
-   "https://picoclaw.io/changelog"
-  ],
-  "marketplace_listings": [],
-  "users": null,
-  "why": {
-   "kind": "GitHub repo",
-   "matched": "automate",
-   "topics": [],
-   "job": "automate the mundane"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "free": {
-    "answer": true,
-    "url": "https://github.com/sipeed/picoclaw",
-    "quote": "Open-source license: MIT (free to use)"
-   },
-   "docs": {
-    "answer": true,
-    "url": "https://github.com/sipeed/picoclaw/blob/main/README.md",
-    "quote": "\u2026href=\"https://docs.picoclaw.io/\""
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "result": {
-    "answer": true,
-    "url": "https://github.com/sipeed/picoclaw/blob/main/README.md",
-    "quote": "Runs on $10 hardware with"
-   },
-   "updated": {
-    "answer": true,
-    "url": "https://github.com/sipeed/picoclaw",
-    "quote": "Last code push 2026-11-26"
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": true,
-    "url": "https://github.com/sipeed/picoclaw/blob/main/README.md",
-    "quote": "2026-02-28 \ud83d\udce6 v0.2.0 released with Docker Compose and Web UI Launcher support."
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": true,
-    "url": "https://github.com/sipeed/picoclaw/blob/main/README.md",
-    "quote": "\ud83e\udd16 AI-bootstrapped : Pure Go native implementation \u2014 95% of core code was generated by an Agent and fine-tuned through human-in-the-loop review."
-   }
-  },
-  "score": 6,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [],
-   "bring_your_own": [
-    "MCP server",
-    "Docker",
-    "REST API",
-    "npm package"
-   ],
-   "self_host": true,
-   "open_source": true,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": false,
-   "url": null,
-   "quote": null
-  },
-  "rank": 48
+  "rank": 46
  },
  {
   "id": "ibuilder-massing",
@@ -7074,7 +6778,7 @@
     "source": "github",
     "title": "ibuilder/massing",
     "url": "https://github.com/ibuilder/massing",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -7119,7 +6823,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/ibuilder/massing",
-    "quote": "Last code push 2026-12-10"
+    "quote": "Last code push 2026-12-11"
    },
    "no_training": {
     "answer": false,
@@ -7187,7 +6891,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 49
+  "rank": 47
  },
  {
   "id": "melgarafael-deskcommcrm",
@@ -7204,8 +6908,8 @@
    "paperwork"
   ],
   "type": "Agent",
-  "stars": 5713,
-  "star_gain_7d": 66,
+  "stars": 5723,
+  "star_gain_7d": 65,
   "momentum_basis": "measured",
   "sources": [
    "github",
@@ -7218,19 +6922,19 @@
     "source": "github",
     "title": "melgarafael/DeskcommCRM",
     "url": "https://github.com/melgarafael/DeskcommCRM",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "google-workspace",
     "title": "Gocase Freight Rules Agent: Look up, create and manage your e-commerce freight quote rules directly from Google Chat\u2122.",
     "url": "https://www.intelipost.com.br",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "zapier",
     "title": "D4Sign: D4Sign is an electronic signature platform to send, sign, and manage contracts and documents online with security and legal validity.",
     "url": "https://d4sign.com.br",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -7297,7 +7001,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/melgarafael/DeskcommCRM",
-    "quote": "Last code push 2026-12-10"
+    "quote": "Last code push 2026-12-11"
    },
    "no_training": {
     "answer": false,
@@ -7370,7 +7074,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 50
+  "rank": 48
  },
  {
   "id": "copy-ai",
@@ -7400,13 +7104,13 @@
     "source": "zapier",
     "title": "Copy.ai: 100x productivity without sacrificing an ounce of quality in your brand\u2019s voice, style, and authority.",
     "url": "https://copy.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "listed",
     "title": "Copy.ai: AI agents that run go-to-market outreach and marketing campaigns",
     "url": "https://www.copy.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -7525,7 +7229,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 51
+  "rank": 49
  },
  {
   "id": "hubspot-com",
@@ -7555,13 +7259,13 @@
     "source": "google-workspace",
     "title": "HubSpot Assistant for Google Sheets\u2122: Turn your spreadsheet into a smarter workspace for free. Clean your data, see the full picture on every contact, and take action without leaving Google Sheets\u2122.",
     "url": "https://www.hubspot.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "listed",
     "title": "HubSpot Breeze: AI agents that qualify leads, answer customer support questions and keep the CRM current",
     "url": "https://www.hubspot.com/products/artificial-intelligence",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -7689,7 +7393,7 @@
    "url": "https://www.hubspot.com",
    "quote": "Sustainability Community & Events UNBOUND Event Webinars HubSpot Community HubSpot User Groups Partners Solutions Partner Program Technology Partner Program Affiliate Partner Program Education Partner Program Startup Partner Program Education The Loop Marketing Playbook What Is Inbound Marketing?"
   },
-  "rank": 52
+  "rank": 50
  },
  {
   "id": "agentmatica-com",
@@ -7716,7 +7420,7 @@
     "source": "zapier",
     "title": "Agentmatica: Agentmatica is an AI sales agent for online stores. It answers shopper questions, recommends products, builds carts, captures leads and hands chats to staff.",
     "url": "https://agentmatica.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -7839,7 +7543,7 @@
    "url": "https://agentmatica.com",
    "quote": "\u2026alternative Chatwoot alternative Big Sur AI alternative Company About Contact Book a call Affiliate program For agencies Legal Terms Privacy Cookies Security DPA Data deletion llms.txt llms-full.txt \u00a9 2026 Agentmatica ."
   },
-  "rank": 53
+  "rank": 51
  },
  {
   "id": "aiassistworks-com",
@@ -7866,7 +7570,7 @@
     "source": "google-workspace",
     "title": "AiAssistWorks: AI for Sheets\u2122, Docs\u2122 & Slides\u2122: AI for Sheets\u2122 Slides\u2122 Docs\u2122: Use GPT / ChatGPT Gemini\u2122 Claude Llama & 100+ AI for content & image generation in sheets , data extraction, categorization, slide & much more. pivot chart ,fine tune,",
     "url": "https://www.aiassistworks.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -7997,7 +7701,7 @@
    "url": "https://www.aiassistworks.com",
    "quote": "Advertisement AiAssistWorks Reviews AiAssistWorks Reviews About Us Billing Help Blog Affiliate Program Referral Program Free AI Tools for Education & Non Profit Privacy Policy Term Of Service AI\u2026"
   },
-  "rank": 54
+  "rank": 52
  },
  {
   "id": "alttext-ai",
@@ -8024,7 +7728,7 @@
     "source": "zapier",
     "title": "AltText.Ai: AltText.Ai is an app that automatically generates alt text for images using AI computer vision.",
     "url": "https://alttext.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -8145,7 +7849,7 @@
    "url": "https://alttext.ai/partners",
    "quote": "\u2026Integrations Pricing Support Blog Sign In Start Free Home Solutions Partners Home Solutions Partners Partner Program Your brand."
   },
-  "rank": 55
+  "rank": 53
  },
  {
   "id": "apollo-io",
@@ -8174,7 +7878,7 @@
     "source": "listed",
     "title": "Apollo: AI sales assistant that finds prospects, writes outreach and books meetings",
     "url": "https://www.apollo.io",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -8284,7 +7988,7 @@
    "url": "https://www.apollo.io/partners",
    "quote": "Apollo.io Partner Program Grow Your Business With Sales Intelligence Products GTM Layers Data Unify data into one\u2026"
   },
-  "rank": 56
+  "rank": 54
  },
  {
   "id": "deepl-com",
@@ -8309,7 +8013,7 @@
     "source": "zapier",
     "title": "DeepL: DeepL is an AI-powered translation tool that delivers fast, accurate, and natural-sounding translations across multiple languages.",
     "url": "https://www.deepl.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -8429,7 +8133,7 @@
    "url": "https://www.deepl.com",
    "quote": "\u2026Become a Partner\u2026"
   },
-  "rank": 57
+  "rank": 55
  },
  {
   "id": "digits-com",
@@ -8458,7 +8162,7 @@
     "source": "listed",
     "title": "Digits: AI accounting that does the bookkeeping and closes the books",
     "url": "https://digits.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -8568,7 +8272,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 58
+  "rank": 56
  },
  {
   "id": "dsers-com",
@@ -8595,7 +8299,7 @@
     "source": "shopify",
     "title": "DSers: Dropship+AliExpress+AI: DSers is the official Alibaba group partner with AI automated dropshipping solution for fast fulfillment from AliExpress/1688/Agent with China&USA suppliers",
     "url": "https://www.dsers.com/pricing",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -8618,8 +8322,8 @@
     "url": "https://apps.shopify.com/dsers",
     "usage": {
      "metric": "reviews",
-     "n": 6352,
-     "text": "6352 reviews, 5.0 of 5"
+     "n": 6355,
+     "text": "6355 reviews, 5.0 of 5"
     }
    }
   ],
@@ -8723,7 +8427,7 @@
    "url": "https://www.dsers.com/pricing",
    "quote": "\u2026Affiliate Program\u2026"
   },
-  "rank": 59
+  "rank": 57
  },
  {
   "id": "getbeverly-ai",
@@ -8752,7 +8456,7 @@
     "source": "zapier",
     "title": "Get Beverly: Get Beverly is an AI teammate for real estate agents that answers new leads in seconds, books appointments, and runs the follow-up for you.",
     "url": "https://getbeverly.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -8868,7 +8572,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 60
+  "rank": 58
  },
  {
   "id": "gong-io",
@@ -8893,7 +8597,7 @@
     "source": "listed",
     "title": "Gong: AI that records sales calls, writes the notes and flags deals at risk",
     "url": "https://www.gong.io",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -9004,7 +8708,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 61
+  "rank": 59
  },
  {
   "id": "harvey-ai",
@@ -9033,7 +8737,7 @@
     "source": "listed",
     "title": "Harvey: AI assistant for legal work, contracts and due diligence",
     "url": "https://www.harvey.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -9144,7 +8848,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 62
+  "rank": 60
  },
  {
   "id": "hynote-ai",
@@ -9173,7 +8877,7 @@
     "source": "zapier",
     "title": "HyNote: HyNote is an AI note-taking app that summarizes meetings and recordings. Start a Zap when a new note is created to automate follow-ups.",
     "url": "https://hynote.ai/integrations/zapier",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -9289,7 +8993,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 63
+  "rank": 61
  },
  {
   "id": "ironcladapp-com",
@@ -9316,7 +9020,7 @@
     "source": "listed",
     "title": "Ironclad: AI contracts assistant that reviews, redlines and manages contracts",
     "url": "https://ironcladapp.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -9433,7 +9137,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 64
+  "rank": 62
  },
  {
   "id": "jambo-contact",
@@ -9461,7 +9165,7 @@
     "source": "zapier",
     "title": "Jambo Contact: Jambo Contact is an AI-enabled inbound lead response automation for forms, email, and a unified inbox.",
     "url": "https://jambo.contact",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -9584,7 +9288,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 65
+  "rank": 63
  },
  {
   "id": "usemotion-com",
@@ -9611,7 +9315,7 @@
     "source": "listed",
     "title": "Motion: AI assistant that plans your calendar, tasks and meetings",
     "url": "https://www.usemotion.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -9721,7 +9425,147 @@
    "url": null,
    "quote": null
   },
-  "rank": 66
+  "rank": 64
+ },
+ {
+  "id": "outreach-io",
+  "name": "Outreach",
+  "owner": null,
+  "description": "AI sales agents that run follow-ups and forecast the sales pipeline",
+  "url": "https://www.outreach.io",
+  "repo_url": null,
+  "license": null,
+  "industry": "Sales & marketing",
+  "jobs": [
+   "outreach",
+   "finance-reports",
+   "crm"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Outreach: AI sales agents that run follow-ups and forecast the sales pipeline",
+    "url": "https://www.outreach.io",
+    "date": "2026-12-11"
+   }
+  ],
+  "pages_checked": [
+   "https://www.outreach.io",
+   "https://www.outreach.io/pricing",
+   "https://www.outreach.io/security",
+   "https://www.outreach.io/trust",
+   "https://www.outreach.io/customers",
+   "https://www.outreach.io/case-studies",
+   "https://www.outreach.io/partners"
+  ],
+  "marketplace_listings": [],
+  "users": null,
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "outreach"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.outreach.io",
+    "quote": "\u200b Why we're different \u200b Agentic Ecosystem \u200b Outreach Insights Group \u200b About our Partners \u200b Customer stories \u200b Outreach vs."
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.outreach.io",
+    "quote": "Request a demo Request a demo Explore AI Agents Explore AI Agents 90% Reduced prospecting time Read more 45% Increase in average deal size Read more 50% Less time prepping for meetings Read more Adopted doesn\u2019t mean proven AI investment is up."
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.outreach.io/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://www.outreach.io/security",
+    "quote": "SOC 2 Type II ISO 27001 ISO 27701 ISO 42001 HIPAA Cloud Security Alliance (CSA) Security, Trust, Assurance, and Risk (STAR) Security Protecting our customers\u2019 data is the cornerstone of our security program."
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": true,
+    "url": "https://www.outreach.io/customers",
+    "quote": "\u2026but system aside, their team are great partners for our business.\u201d \u2014 Josh Harmon, Manager, GTM Strategy & Enablement, Resi What\u2019s next: Human-in-the-loop, at scale Resi is expanding Outreach AI Agents across its revenue workflows , so sellers can spend less time on tasks that don\u2019t need empathy or intuition."
+   }
+  },
+  "score": 5,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://www.outreach.io",
+    "quote": "\u2026news See the latest updates \u200b Outreach Marketplace Browse Outreach Integrations Partners \u200b Become a Partner Marketplace, Referral and Services partners \u200b Partner Portal Log in to the Partner Portal Pricing Sign in Get a demo Get a demo Agentic AI Platform for Revenue Teams Stop buying software."
+   },
+   "referral_program": {
+    "answer": true,
+    "url": "https://www.outreach.io/partners",
+    "quote": "Apply to our Referral Program Apply to our Referral Program Services partners Turn your GTM expertise into new business Bring your expertise."
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://www.outreach.io/pricing",
+    "quote": "\u2026Self-Service Forecast Configuration Territory Management Multi-Currency Parallel Forecasts Advanced Managed Services Tailored, ongoing support designed around your business, helping you scale workflows, maintain the platform, and drive consistent adoption with confidence."
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.outreach.io",
+   "quote": "\u2026news See the latest updates \u200b Outreach Marketplace Browse Outreach Integrations Partners \u200b Become a Partner Marketplace, Referral and Services partners \u200b Partner Portal Log in to the Partner Portal Pricing Sign in Get a demo Get a demo Agentic AI Platform for Revenue Teams Stop buying software."
+  },
+  "rank": 65
  },
  {
   "id": "pitchit-ai",
@@ -9749,7 +9593,7 @@
     "source": "zapier",
     "title": "Pitchit: Pitchit uses AI to instantly qualify your inbound leads from every channel, labor-free",
     "url": "https://www.pitchit.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -9867,7 +9711,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 67
+  "rank": 66
  },
  {
   "id": "responsive-io",
@@ -9895,7 +9739,7 @@
     "source": "listed",
     "title": "Responsive: AI agents that answer RFPs, RFIs and security questionnaires",
     "url": "https://www.responsive.io",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -10003,7 +9847,7 @@
    "url": "https://www.responsive.io/partners",
    "quote": "Partner Programs Responsive Platform Solutions Pricing Enterprise Resources Log in Contact sales Request\u2026"
   },
-  "rank": 68
+  "rank": 67
  },
  {
   "id": "salescloser-ai",
@@ -10030,7 +9874,7 @@
     "source": "zapier",
     "title": "SalesCloser AI: SalesCloser AI is a platform to automate the sales process with AI-driven demos and discovery calls, managing the entire journey from discovery to closing.",
     "url": "https://salescloser.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -10148,7 +9992,7 @@
    "url": "https://salescloser.ai/pricing",
    "quote": "Ask about our partner program."
   },
-  "rank": 69
+  "rank": 68
  },
  {
   "id": "spinach-io",
@@ -10175,7 +10019,7 @@
     "source": "zapier",
     "title": "Spinach AI: Spinach AI is your AI Teammate. Spinach AI helps keep meetings organized and teams on track.",
     "url": "https://www.spinach.io",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -10292,7 +10136,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 70
+  "rank": 69
  },
  {
   "id": "tipalti-com",
@@ -10321,7 +10165,7 @@
     "source": "listed",
     "title": "Tipalti: AI-powered accounts payable, invoices and supplier payments",
     "url": "https://tipalti.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -10431,7 +10275,7 @@
    "url": "https://tipalti.com",
    "quote": "\u2026Ratings & Reviews Tipalti Insiders Program For Partners Empower your clients with automation Become a Partner Partner Portal Learning Center Insights and tools to elevate your expertise Blog Resources & Guides Webinars & Events Payee FAQs Customer stories Create Music Group \u201cA primary benefit of joining Create is your\u2026"
   },
-  "rank": 71
+  "rank": 70
  },
  {
   "id": "vic-ai",
@@ -10459,7 +10303,7 @@
     "source": "listed",
     "title": "Vic.ai: AI that processes invoices and automates accounts payable",
     "url": "https://www.vic.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -10500,8 +10344,8 @@
    },
    "result": {
     "answer": true,
-    "url": "https://www.vic.ai",
-    "quote": "See if you're a good fit for Vic.ai 5 X Faster invoice processing 85 % No-touch rate by month 6 99 % Invoice accuracy rate without coding\u2026"
+    "url": "https://www.vic.ai/customers",
+    "quote": "\u2026invoice processing 40% Reduction in manual work 48 sec Processing time per invoice 25,000 Hours saved per year 2x More capacity per FTE 75% Faster invoice processing Vic.ai customers maximize AP accuracy, control, and cash flow Future-proof your finance operations with AI-powered accuracy, speed, and intelligence."
    },
    "updated": {
     "answer": false,
@@ -10568,7 +10412,7 @@
    "url": "https://www.vic.ai",
    "quote": "Read More Become a Partner News Vic.ai launches VicCard 2.0."
   },
-  "rank": 72
+  "rank": 71
  },
  {
   "id": "ziphq-com",
@@ -10596,7 +10440,7 @@
     "source": "listed",
     "title": "Zip: AI agents for procurement intake, vendors and purchase orders",
     "url": "https://ziphq.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -10704,7 +10548,7 @@
    "url": "https://ziphq.com/partners",
    "quote": "Become a referral partner Partner portal login Refer a client, earn 20% of their Year 1 ACV You make the introduction."
   },
-  "rank": 73
+  "rank": 72
  },
  {
   "id": "debpalash-voicestudio",
@@ -10719,8 +10563,8 @@
    "meeting-notes"
   ],
   "type": "Agent",
-  "stars": 125634,
-  "star_gain_7d": 3590,
+  "stars": 126058,
+  "star_gain_7d": 3587,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -10731,7 +10575,7 @@
     "source": "github",
     "title": "debpalash/VoiceStudio",
     "url": "https://github.com/debpalash/VoiceStudio",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -10778,7 +10622,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/debpalash/VoiceStudio",
-    "quote": "Last code push 2026-12-10"
+    "quote": "Last code push 2026-12-11"
    },
    "no_training": {
     "answer": false,
@@ -10846,7 +10690,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 74
+  "rank": 73
  },
  {
   "id": "bilawalsidhu-gods-eye-view",
@@ -10861,8 +10705,8 @@
    "travel"
   ],
   "type": "Agent",
-  "stars": 68941,
-  "star_gain_7d": 2824,
+  "stars": 69048,
+  "star_gain_7d": 2811,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -10873,7 +10717,7 @@
     "source": "github",
     "title": "bilawalsidhu/gods-eye-view",
     "url": "https://github.com/bilawalsidhu/gods-eye-view",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -10919,7 +10763,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/bilawalsidhu/gods-eye-view",
-    "quote": "Last code push 2026-12-10"
+    "quote": "Last code push 2026-12-11"
    },
    "no_training": {
     "answer": false,
@@ -10985,7 +10829,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 75
+  "rank": 74
  },
  {
   "id": "n8n-io-nod",
@@ -11001,8 +10845,8 @@
    "invoices"
   ],
   "type": "Agent",
-  "stars": 7341,
-  "star_gain_7d": 1023,
+  "stars": 7404,
+  "star_gain_7d": 792,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -11013,7 +10857,7 @@
     "source": "github",
     "title": "n8n-io/nod",
     "url": "https://github.com/n8n-io/nod",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -11063,7 +10907,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/n8n-io/nod",
-    "quote": "Last code push 2026-12-10"
+    "quote": "Last code push 2026-12-11"
    },
    "no_training": {
     "answer": false,
@@ -11130,7 +10974,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 76
+  "rank": 75
  },
  {
   "id": "shy3130-tick-stock-panel",
@@ -11145,8 +10989,8 @@
    "markets"
   ],
   "type": "Agent",
-  "stars": 8890,
-  "star_gain_7d": 285,
+  "stars": 8907,
+  "star_gain_7d": 268,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -11277,7 +11121,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 77
+  "rank": 76
  },
  {
   "id": "tnt-likely-panwatch",
@@ -11292,8 +11136,8 @@
    "markets"
   ],
   "type": "Agent",
-  "stars": 2666,
-  "star_gain_7d": 57,
+  "stars": 2677,
+  "star_gain_7d": 59,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -11418,7 +11262,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 78
+  "rank": 77
  },
  {
   "id": "open-nvr-open-nvr",
@@ -11434,7 +11278,7 @@
    "data-reports"
   ],
   "type": "Agent",
-  "stars": 240,
+  "stars": 241,
   "star_gain_7d": 11,
   "momentum_basis": "measured",
   "sources": [
@@ -11446,7 +11290,7 @@
     "source": "github",
     "title": "open-nvr/open-nvr",
     "url": "https://github.com/open-nvr/open-nvr",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -11497,7 +11341,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/open-nvr/open-nvr",
-    "quote": "Last code push 2026-12-10"
+    "quote": "Last code push 2026-12-11"
    },
    "no_training": {
     "answer": false,
@@ -11563,6 +11407,145 @@
    "url": null,
    "quote": null
   },
+  "rank": 78
+ },
+ {
+  "id": "huabeitech-agent-desk",
+  "name": "agent-desk",
+  "owner": "huabeitech",
+  "description": "Open-source AI customer support system. AI-first support, human-ready operations.",
+  "url": "https://agent-desk.huabei.pro",
+  "repo_url": "https://github.com/huabeitech/agent-desk",
+  "license": "Apache-2.0",
+  "industry": "Customer support",
+  "jobs": [
+   "support-tickets"
+  ],
+  "type": "Agent",
+  "stars": 323,
+  "star_gain_7d": 9,
+  "momentum_basis": "estimated",
+  "sources": [
+   "github"
+  ],
+  "mentions_14d": 1,
+  "mention_links": [
+   {
+    "source": "github",
+    "title": "huabeitech/agent-desk",
+    "url": "https://github.com/huabeitech/agent-desk",
+    "date": "2026-12-11"
+   }
+  ],
+  "pages_checked": [
+   "https://github.com/huabeitech/agent-desk/blob/main/README.md",
+   "https://agent-desk.huabei.pro",
+   "https://agent-desk.huabei.pro/docs"
+  ],
+  "marketplace_listings": [],
+  "users": null,
+  "why": {
+   "kind": "GitHub repo",
+   "matched": "agent",
+   "topics": [
+    "ai-agent"
+   ],
+   "job": "customer support"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": true,
+    "url": "https://github.com/huabeitech/agent-desk",
+    "quote": "Open-source license: APACHE-2.0 (free to use)"
+   },
+   "docs": {
+    "answer": true,
+    "url": "https://github.com/huabeitech/agent-desk/blob/main/README.md",
+    "quote": "\u2026compose up -d --build For the full English setup guide, see Docker Compose Quick Start."
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": true,
+    "url": "https://github.com/huabeitech/agent-desk",
+    "quote": "Last code push 2026-12-11"
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": true,
+    "url": "https://github.com/huabeitech/agent-desk/blob/main/README.md",
+    "quote": "\u2026customer support system with knowledge-based answers, human handoff, ticket workflows, and self-hosted deployment."
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": true,
+    "url": "https://github.com/huabeitech/agent-desk/blob/main/README.md",
+    "quote": "- Natural human handoff : Move to human agents when knowledge is insufficient, the user asks for help, or a workflow requires human confirmation."
+   }
+  },
+  "score": 5,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "Docker",
+    "npm package"
+   ],
+   "self_host": true,
+   "open_source": true,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
   "rank": 79
  },
  {
@@ -11592,7 +11575,7 @@
     "source": "github",
     "title": "edmozley/freeitsm",
     "url": "https://github.com/edmozley/freeitsm",
-    "date": "2026-12-09"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -11637,7 +11620,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/edmozley/freeitsm",
-    "quote": "Last code push 2026-12-09"
+    "quote": "Last code push 2026-12-11"
    },
    "no_training": {
     "answer": false,
@@ -11875,25 +11858,25 @@
     "source": "google-workspace",
     "title": "GPT, Gemini\u2122 Quiz Generator for Forms\u2122| Quiz Maker: AI quiz maker for Google Forms\u2122: turn a topic, PDF, Google Doc\u2122 or YouTube\u2122 video into a graded quiz in one click.",
     "url": "https://docgpt.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "google-workspace",
     "title": "GPT for Gmail\u2122 | AI Email Assistant | Gemini: AI Email Assistant - ChatGPT (GPT-5.5), Gemini, Claude for GMAIL\u2122 is AI email writer for Workspace\u2122 \ud83d\udc8c. Save hours of your time with AI-powered for one-click email writing, translation, rephrasing",
     "url": "https://docgpt.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "google-workspace",
     "title": "Create Presentation with AI ChatGPT | Slides\u2122: Create a presentation with AI ChatGPT. AI-Powered GPT for Slides\u2122 enables you to create a presentation from text or a given topic with just one click",
     "url": "https://docgpt.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "google-workspace",
     "title": "GPT for Sheets\u2122 Docs\u2122 Forms\u2122 Slides\u2122 - AI Agent: GPT for Sheets\u2122, Docs\u2122 is an AI agent with ChatGPT\u2122's GPT models, Gemini\u2122, Claude\u2122, Perplexity, DeepSeek and Grok for bulk AI tasks in Google Sheets\u2122, with up to 400 prompts per minute",
     "url": "https://docgpt.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -12050,13 +12033,13 @@
     "source": "zapier",
     "title": "Fathom: Fathom is an AI meeting partner that captures what matters, connects conversations to action, and helps teams move work forward.",
     "url": "https://fathom.video",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "listed",
     "title": "Fathom: AI notetaker that writes meeting notes and updates the CRM",
     "url": "https://fathom.video",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -12200,13 +12183,13 @@
     "source": "google-workspace",
     "title": "AI for Sheets\u2122 Gemini\u2122 Claude GPT: Sheet Agent: AI agent and AI formulas for Google Sheets\u2122. No API key needed. Use Gemini\u2122, Claude & GPT to analyze data, write formulas, translate, OCR and research the web. Free to start.",
     "url": "https://simplemetrics.xyz",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "google-workspace",
     "title": "Audio to Text: Transcribe with AI: \ud83c\udf99\ufe0f Audio to Text AI transcribes audio, video and speech to text in Google Docs\u2122. Create transcripts, meeting minutes, and SRT subtitles with no API key needed.",
     "url": "https://simplemetrics.xyz/docs",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -12359,13 +12342,13 @@
     "source": "google-workspace",
     "title": "Staircase AI app for Google Gmail\u2122 Calendar\u2122: Connect Google Gmail\u2122 and Google Calendar with Staircase AI for customer intelligence and relationship analytics",
     "url": "https://staircase.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "google-workspace",
     "title": "Staircase AI for Google Meet\u2122: Connect Google Meet\u2122 with Staircase AI for customer intelligence and relationship analytics",
     "url": "https://staircase.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -12508,8 +12491,7 @@
   "license": null,
   "industry": "General purpose",
   "jobs": [
-   "outreach",
-   "onboarding"
+   "find-leads"
   ],
   "type": "Agent",
   "stars": null,
@@ -12524,7 +12506,7 @@
     "source": "zapier",
     "title": "Atlas AI Revenue Engine: Atlas AI Revenue Engine is an expert-led AI voice platform to handle customer calls.",
     "url": "https://youratlas.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -12545,7 +12527,7 @@
    "kind": "product site",
    "matched": "ai",
    "topics": [],
-   "job": "follow-up"
+   "job": "sales"
   },
   "checks": {
    "pricing": {
@@ -12565,8 +12547,8 @@
    },
    "customer": {
     "answer": true,
-    "url": "https://youratlas.com",
-    "quote": "Landon Middleton CEO \u00b7 Drivers on Demand Atlas customer story \u2715 02 Atlas Enterprise A different enterprise process."
+    "url": "https://youratlas.com/pricing",
+    "quote": "Atlas customer story \u2715"
    },
    "result": {
     "answer": false,
@@ -12617,9 +12599,9 @@
     "quote": "White Label includes access to the partner program and brandable funnels."
    },
    "referral_program": {
-    "answer": true,
-    "url": "https://youratlas.com/partners",
-    "quote": "Log in \u2192 THE ATLAS AFFILIATE PROGRAM You bring the relationships."
+    "answer": false,
+    "url": null,
+    "quote": null
    },
    "hosted_by_maker": {
     "answer": false,
@@ -12667,7 +12649,7 @@
     "source": "zapier",
     "title": "ChatbotGen: ChatbotGen is an AI chatbot builder for websites, WhatsApp and Telegram that captures leads and hands visitors to your team.",
     "url": "https://www.chatbotgen.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -12790,152 +12772,6 @@
   "rank": 87
  },
  {
-  "id": "chatty-net",
-  "name": "Chatty AI Chatbot & Live Chat",
-  "owner": null,
-  "description": "With AI Sales Agent, Chatty is the sales-first chat platform for Shopify to provide exceptional customer support to boost sales. See which orders chat closed.",
-  "url": "https://chatty.net/pricing",
-  "repo_url": null,
-  "license": null,
-  "industry": "E-commerce",
-  "jobs": [
-   "support-tickets"
-  ],
-  "type": "Agent",
-  "stars": null,
-  "star_gain_7d": null,
-  "momentum_basis": null,
-  "sources": [
-   "shopify"
-  ],
-  "mentions_14d": 2,
-  "mention_links": [
-   {
-    "source": "shopify",
-    "title": "Chatty AI Chatbot & Live Chat: With AI Sales Agent, Chatty is the sales-first chat platform for Shopify to provide exceptional customer support to boost sales. See which orders chat closed.",
-    "url": "https://chatty.net/pricing",
-    "date": "2026-12-10"
-   }
-  ],
-  "pages_checked": [
-   "https://chatty.net/pricing",
-   "https://chatty.net",
-   "https://chatty.net/pricing"
-  ],
-  "marketplace_listings": [
-   {
-    "marketplace": "Shopify App Store",
-    "url": "https://apps.shopify.com/chatty",
-    "usage": {
-     "metric": "reviews",
-     "n": 1804,
-     "text": "1804 reviews, 4.9 of 5"
-    }
-   }
-  ],
-  "users": null,
-  "why": {
-   "kind": "product site",
-   "matched": "ai",
-   "topics": [],
-   "job": "sales"
-  },
-  "checks": {
-   "pricing": {
-    "answer": true,
-    "url": "https://chatty.net/pricing",
-    "quote": "\u2026People who need inbox access 1 2 3 5 10 15 25 50 monthly Yearly \u221215% Recommended plan: Pro, $68.99 per month."
-   },
-   "free": {
-    "answer": true,
-    "url": "https://chatty.net/pricing",
-    "quote": "\u2026free trial\u2026"
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "customer": {
-    "answer": true,
-    "url": "https://chatty.net",
-    "quote": "\u2026in 8 months $121K assisted revenue 3,439 orders , 27 min median from chat to order See all customer stories Assisted revenue is the revenue from orders that followed a Chatty conversation."
-   },
-   "result": {
-    "answer": true,
-    "url": "https://chatty.net",
-    "quote": "DRIP Agency, 117 brands, 2025 to 2026 2.7x higher conversion rate for returning visitors than for first-time visitors."
-   },
-   "updated": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   }
-  },
-  "score": 4,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [
-    "Shopify App Store"
-   ],
-   "bring_your_own": [],
-   "self_host": false,
-   "open_source": false,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": false,
-   "url": null,
-   "quote": null
-  },
-  "rank": 88
- },
- {
   "id": "contactsflow-ai",
   "name": "Contacts AI Auto-Updater by ContactsFlow\u2122",
   "owner": null,
@@ -12960,7 +12796,7 @@
     "source": "google-workspace",
     "title": "Contacts AI Auto-Updater by ContactsFlow\u2122: AI-based add-on that detects new contacts and the contact changes in Gmail\u2122 and auto-updates your Google Contacts\u2122 instantly. Add notes and share contacts with your team, right from your inbox.",
     "url": "https://www.contactsflow.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -13084,6 +12920,156 @@
    "url": "https://www.contactsflow.ai/partners",
    "quote": "Become a Reseller - ContactsFlow\u00e2\u0084\u00a2 for Gmail\u00c2\u00ae Features Admin Console Pricing Partners Blogs Get it - free\u2026"
   },
+  "rank": 88
+ },
+ {
+  "id": "helpcenterapp-com",
+  "name": "HelpCenter: AI Helpdesk & Chat",
+  "owner": null,
+  "description": "Deliver fast & accurate customer support service with FAQ page builder, all-in-one help desk ticketing, live chat, and product tabs for Shopify stores.",
+  "url": "https://www.helpcenterapp.com/pricing",
+  "repo_url": null,
+  "license": null,
+  "industry": "E-commerce",
+  "jobs": [
+   "support-tickets"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "shopify"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "shopify",
+    "title": "HelpCenter: AI Helpdesk & Chat: Deliver fast & accurate customer support service with FAQ page builder, all-in-one help desk ticketing, live chat, and product tabs for Shopify stores.",
+    "url": "https://www.helpcenterapp.com/pricing",
+    "date": "2026-12-11"
+   }
+  ],
+  "pages_checked": [
+   "https://www.helpcenterapp.com/pricing",
+   "https://www.helpcenterapp.com",
+   "https://www.helpcenterapp.com/pricing",
+   "https://www.helpcenterapp.com/changelog",
+   "https://www.helpcenterapp.com/partners"
+  ],
+  "marketplace_listings": [
+   {
+    "marketplace": "Shopify App Store",
+    "url": "https://apps.shopify.com/helpcenter",
+    "usage": {
+     "metric": "reviews",
+     "n": 270,
+     "text": "270 reviews, 4.6 of 5"
+    }
+   }
+  ],
+  "users": null,
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "customer service"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://www.helpcenterapp.com/pricing",
+    "quote": "\u2026$40 / month\u2026"
+   },
+   "free": {
+    "answer": true,
+    "url": "https://www.helpcenterapp.com/pricing",
+    "quote": "Pricing & Plans (FREE plan available) - HelpCenter app -- Features FAQ Builder for E-commerce Create a comprehensive FAQ page from scratch in 10 minutes for your eshop with our FAQ builder."
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.helpcenterapp.com/pricing",
+    "quote": "Drive Success with Exceptional Service 2x faster FAQ creation 20% reduction in tickets-per-order 38% reduction in resolution time Start Free\u2026"
+   },
+   "updated": {
+    "answer": true,
+    "url": "https://www.helpcenterapp.com/changelog",
+    "quote": "For Shopify Resources Pricing Blog Login Start for Free Customer service app HelpCenter Changelog Published on 30 May 2023 5 min read table of contents December 8, 2026 Introduced a Feedback System: Introduced a Feedback System to collect customer feedback for both Live Chat and Email Tickets."
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 4,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [
+    "Shopify App Store"
+   ],
+   "bring_your_own": [
+    "REST API"
+   ],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
   "rank": 89
  },
  {
@@ -13113,7 +13099,7 @@
     "source": "zapier",
     "title": "Invofox: Invofox is a document data extraction platform that uses AI to extract and structure data from invoices and business documents.",
     "url": "https://invofox.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -13254,7 +13240,7 @@
     "source": "google-workspace",
     "title": "Kincode AI: Kincode AI is your Culture Copilot. Measure engagement, guide cultural transformation, and empower teams through pulse surveys, insights, and smart nudges for Google Chat\u2122.",
     "url": "https://kincode.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -13408,7 +13394,7 @@
     "source": "listed",
     "title": "Levelpath: AI procurement assistant for intake, vendors and sourcing",
     "url": "https://www.levelpath.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -13546,7 +13532,7 @@
     "source": "google-workspace",
     "title": "MeetingJuice: AI Notetaker for Google Meet\u2122: Free AI meeting notes, recorder & transcription for Google Meet\u2122. Automatic transcripts, AI summaries and action items in seconds. Record, transcribe & share notes in one click.",
     "url": "https://meetingjuice.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -13699,7 +13685,7 @@
     "source": "listed",
     "title": "Moveworks: AI assistant that resolves IT and HR help desk requests",
     "url": "https://www.moveworks.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -13812,146 +13798,6 @@
   "rank": 94
  },
  {
-  "id": "outreach-io",
-  "name": "Outreach",
-  "owner": null,
-  "description": "AI sales agents that run follow-ups and forecast the sales pipeline",
-  "url": "https://www.outreach.io",
-  "repo_url": null,
-  "license": null,
-  "industry": "Sales & marketing",
-  "jobs": [
-   "outreach",
-   "finance-reports",
-   "crm"
-  ],
-  "type": "Agent",
-  "stars": null,
-  "star_gain_7d": null,
-  "momentum_basis": null,
-  "sources": [
-   "listed"
-  ],
-  "mentions_14d": 2,
-  "mention_links": [
-   {
-    "source": "listed",
-    "title": "Outreach: AI sales agents that run follow-ups and forecast the sales pipeline",
-    "url": "https://www.outreach.io",
-    "date": "2026-12-10"
-   }
-  ],
-  "pages_checked": [
-   "https://www.outreach.io",
-   "https://www.outreach.io/pricing",
-   "https://www.outreach.io/security",
-   "https://www.outreach.io/trust",
-   "https://www.outreach.io/customers",
-   "https://www.outreach.io/case-studies",
-   "https://www.outreach.io/partners"
-  ],
-  "marketplace_listings": [],
-  "users": null,
-  "why": {
-   "kind": "product site",
-   "matched": "ai",
-   "topics": [],
-   "job": "outreach"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "free": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "customer": {
-    "answer": true,
-    "url": "https://www.outreach.io",
-    "quote": "\u200b Why we're different \u200b Agentic Ecosystem \u200b Outreach Insights Group \u200b About our Partners \u200b Customer stories \u200b Outreach vs."
-   },
-   "result": {
-    "answer": true,
-    "url": "https://www.outreach.io",
-    "quote": "Request a demo Request a demo Explore AI Agents Explore AI Agents 90% Reduced prospecting time Read more 45% Increase in average deal size Read more 50% Less time prepping for meetings Read more Adopted doesn\u2019t mean proven AI investment is up."
-   },
-   "updated": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": true,
-    "url": "https://www.outreach.io/security",
-    "quote": "Public security page / policy"
-   },
-   "certification": {
-    "answer": true,
-    "url": "https://www.outreach.io/security",
-    "quote": "SOC 2 Type II ISO 27001 ISO 27701 ISO 42001 HIPAA Cloud Security Alliance (CSA) Security, Trust, Assurance, and Risk (STAR) Security Protecting our customers\u2019 data is the cornerstone of our security program."
-   },
-   "your_env": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   }
-  },
-  "score": 4,
-  "get_it": {
-   "reseller_program": {
-    "answer": true,
-    "url": "https://www.outreach.io",
-    "quote": "\u2026news See the latest updates \u200b Outreach Marketplace Browse Outreach Integrations Partners \u200b Become a Partner Marketplace, Referral and Services partners \u200b Partner Portal Log in to the Partner Portal Pricing Sign in Get a demo Get a demo Agentic AI Platform for Revenue Teams Stop buying software."
-   },
-   "referral_program": {
-    "answer": true,
-    "url": "https://www.outreach.io/partners",
-    "quote": "Apply to our Referral Program Apply to our Referral Program Services partners Turn your GTM expertise into new business Bring your expertise."
-   },
-   "hosted_by_maker": {
-    "answer": true,
-    "url": "https://www.outreach.io/pricing",
-    "quote": "\u2026Self-Service Forecast Configuration Territory Management Multi-Currency Parallel Forecasts Advanced Managed Services Tailored, ongoing support designed around your business, helping you scale workflows, maintain the platform, and drive consistent adoption with confidence."
-   },
-   "marketplaces": [],
-   "bring_your_own": [],
-   "self_host": false,
-   "open_source": false,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": true,
-   "url": "https://www.outreach.io",
-   "quote": "\u2026news See the latest updates \u200b Outreach Marketplace Browse Outreach Integrations Partners \u200b Become a Partner Marketplace, Referral and Services partners \u200b Partner Portal Log in to the Partner Portal Pricing Sign in Get a demo Get a demo Agentic AI Platform for Revenue Teams Stop buying software."
-  },
-  "rank": 95
- },
- {
   "id": "quilgo-com",
   "name": "Quilgo: Timer & AI Proctoring for Google Forms\u2122",
   "owner": null,
@@ -13977,7 +13823,7 @@
     "source": "google-workspace",
     "title": "Quilgo: Timer & AI Proctoring for Google Forms\u2122: Quiz timer, time limits, scheduling, form limiter and AI proctoring for Google Forms\u2122. Prevent cheating in online tests and exams with Quilgo.",
     "url": "https://quilgo.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -14101,7 +13947,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 96
+  "rank": 95
  },
  {
   "id": "regie-ai",
@@ -14130,7 +13976,7 @@
     "source": "listed",
     "title": "Regie.ai: AI sales agents that prospect, write outreach and book meetings",
     "url": "https://www.regie.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -14228,7 +14074,9 @@
     "quote": null
    },
    "marketplaces": [],
-   "bring_your_own": [],
+   "bring_your_own": [
+    "MCP server"
+   ],
    "self_host": false,
    "open_source": false,
    "listed_managers": [],
@@ -14239,7 +14087,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 97
+  "rank": 96
  },
  {
   "id": "secureframe-com",
@@ -14266,7 +14114,7 @@
     "source": "listed",
     "title": "Secureframe: AI compliance assistant for SOC 2, HIPAA and GDPR audits",
     "url": "https://secureframe.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -14381,7 +14229,7 @@
    "url": "https://secureframe.com",
    "quote": "\u2026Become a Partner\u2026"
   },
-  "rank": 98
+  "rank": 97
  },
  {
   "id": "semrush-com",
@@ -14408,7 +14256,7 @@
     "source": "google-workspace",
     "title": "Semrush SEO Writing Assistant: Optimize your copy for reader engagement and SEO with our smart writing editor",
     "url": "https://www.semrush.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -14531,7 +14379,7 @@
    "url": "https://www.semrush.com",
    "quote": "\u2026Data Integrations App Center Data Products About Semrush About Us Careers Stats and Facts Affiliate Program Contact Us Explore our latest research into which brands are winning in AI visibility and why."
   },
-  "rank": 99
+  "rank": 98
  },
  {
   "id": "setsmart-io",
@@ -14559,7 +14407,7 @@
     "source": "zapier",
     "title": "SetSmart: SetSmart is the AI assistant that automates lead engagement and books your sales calls effortlessly.",
     "url": "https://setsmart.io",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -14680,7 +14528,7 @@
    "url": "https://setsmart.io/affiliates",
    "quote": "SetSmart Affiliate Program set smart How it works?"
   },
-  "rank": 100
+  "rank": 99
  },
  {
   "id": "surferseo-com",
@@ -14707,7 +14555,7 @@
     "source": "listed",
     "title": "Surfer: AI that researches, writes and optimizes SEO content",
     "url": "https://surferseo.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -14820,154 +14668,7 @@
    "url": "https://surferseo.com",
    "quote": "Plac Solny 14/3 50-062 Wroc\u00c5\u0082aw, Poland VAT ID: PL8971860264 English Fran\u00c3\u00a7ais Deutsch Office Address Affiliate Program AI Instructions Contact Platform Monitor AI Search Visibility Connect Surfer via MCP Improve\u2026"
   },
-  "rank": 101
- },
- {
-  "id": "translationlab-app",
-  "name": "T Lab \u2011 AI Language Translate",
-  "owner": null,
-  "description": "Use AI to translate your Shopify store into multiple languages, add local currencies, boost global sales, and improve multilingual SEO with AI automation.",
-  "url": "https://translationlab.app/pricing",
-  "repo_url": null,
-  "license": null,
-  "industry": "E-commerce",
-  "jobs": [
-   "content"
-  ],
-  "type": "Agent",
-  "stars": null,
-  "star_gain_7d": null,
-  "momentum_basis": null,
-  "sources": [
-   "shopify"
-  ],
-  "mentions_14d": 2,
-  "mention_links": [
-   {
-    "source": "shopify",
-    "title": "T Lab \u2011 AI Language Translate: Use AI to translate your Shopify store into multiple languages, add local currencies, boost global sales, and improve multilingual SEO with AI automation.",
-    "url": "https://translationlab.app/pricing",
-    "date": "2026-12-10"
-   }
-  ],
-  "pages_checked": [
-   "https://translationlab.app/pricing",
-   "https://translationlab.app",
-   "https://translationlab.app/pricing",
-   "https://translationlab.app/privacy"
-  ],
-  "marketplace_listings": [
-   {
-    "marketplace": "Shopify App Store",
-    "url": "https://apps.shopify.com/content-translation",
-    "usage": {
-     "metric": "reviews",
-     "n": 1017,
-     "text": "1017 reviews, 5.0 of 5"
-    }
-   }
-  ],
-  "users": null,
-  "why": {
-   "kind": "product site",
-   "matched": "ai",
-   "topics": [],
-   "job": "translation"
-  },
-  "checks": {
-   "pricing": {
-    "answer": true,
-    "url": "https://translationlab.app/pricing",
-    "quote": "Pick your plan Billing period Monthly Yearly save 17% Free Get started with the essentials $0 / month $0 / year Install free 1 AI translation language 500 products per language 20 each of collections,\u2026"
-   },
-   "free": {
-    "answer": true,
-    "url": "https://translationlab.app/pricing",
-    "quote": "The Free plan includes unlimited manual translations and AI translation for 1 language."
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "no_training": {
-    "answer": true,
-    "url": "https://translationlab.app/privacy",
-    "quote": "We do not use your store content to train our own AI models."
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": true,
-    "url": "https://translationlab.app",
-    "quote": "It works with any Judge.me plan, and on Premium, Autopilot translates new reviews automatically."
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   }
-  },
-  "score": 4,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [
-    "Shopify App Store"
-   ],
-   "bring_your_own": [],
-   "self_host": true,
-   "open_source": false,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": false,
-   "url": null,
-   "quote": null
-  },
-  "rank": 102
+  "rank": 100
  },
  {
   "id": "titletrackr-com",
@@ -14996,7 +14697,7 @@
     "source": "zapier",
     "title": "TitleTrackr: TitleTrackr is an AI-powered platform to extract key words from real estate documents and auto-generate reports for title searchers, abstractors, and typists.",
     "url": "https://titletrackr.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -15121,7 +14822,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 103
+  "rank": 101
  },
  {
   "id": "vanta-com",
@@ -15148,7 +14849,7 @@
     "source": "listed",
     "title": "Vanta: AI agent that automates SOC 2, ISO 27001 and HIPAA compliance",
     "url": "https://www.vanta.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -15261,7 +14962,7 @@
    "url": "https://www.vanta.com",
    "quote": "AWS Continuous compliance for teams building with AWS Partners Partner program overview Set yourself apart with Vanta."
   },
-  "rank": 104
+  "rank": 102
  },
  {
   "id": "zhulinsen-daily-stock-analysis",
@@ -15277,8 +14978,8 @@
    "data-reports"
   ],
   "type": "Agent",
-  "stars": 77110,
-  "star_gain_7d": 1355,
+  "stars": 77159,
+  "star_gain_7d": 1268,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -15403,7 +15104,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 105
+  "rank": 103
  },
  {
   "id": "thu-maic-openmaic",
@@ -15418,8 +15119,8 @@
    "teaching"
   ],
   "type": "Agent",
-  "stars": 46688,
-  "star_gain_7d": 1124,
+  "stars": 46875,
+  "star_gain_7d": 1193,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -15430,7 +15131,7 @@
     "source": "github",
     "title": "THU-MAIC/OpenMAIC",
     "url": "https://github.com/THU-MAIC/OpenMAIC",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -15474,7 +15175,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/THU-MAIC/OpenMAIC",
-    "quote": "Last code push 2026-12-10"
+    "quote": "Last code push 2026-12-11"
    },
    "no_training": {
     "answer": false,
@@ -15541,7 +15242,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 106
+  "rank": 104
  },
  {
   "id": "alpha-dojo-dojoagents",
@@ -15557,8 +15258,8 @@
    "research"
   ],
   "type": "Agent",
-  "stars": 3755,
-  "star_gain_7d": 129,
+  "stars": 3632,
+  "star_gain_7d": 124,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -15681,7 +15382,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 107
+  "rank": 105
  },
  {
   "id": "krushnavardhanreddy-paperpilot",
@@ -15696,8 +15397,8 @@
    "paperwork"
   ],
   "type": "Agent",
-  "stars": 804,
-  "star_gain_7d": 77,
+  "stars": 805,
+  "star_gain_7d": 76,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -15708,7 +15409,7 @@
     "source": "github",
     "title": "KrushnaVardhanReddy/PaperPilot",
     "url": "https://github.com/KrushnaVardhanReddy/PaperPilot",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -15752,7 +15453,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/KrushnaVardhanReddy/PaperPilot",
-    "quote": "Last code push 2026-12-10"
+    "quote": "Last code push 2026-12-11"
    },
    "no_training": {
     "answer": false,
@@ -15824,7 +15525,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 108
+  "rank": 106
  },
  {
   "id": "bruce848647703-atlas-multiasset-advisor",
@@ -15841,7 +15542,7 @@
   ],
   "type": "Agent",
   "stars": 231,
-  "star_gain_7d": 62,
+  "star_gain_7d": 53,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -15964,280 +15665,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 109
- },
- {
-  "id": "phantommelody-scam-shield-arena",
-  "name": "scam-shield-arena",
-  "owner": "PhantomMelody",
-  "description": "AI Anti-Fraud Trainer 2026: Interactive Scam Defense Simulation",
-  "url": "https://github.com/PhantomMelody/scam-shield-arena",
-  "repo_url": "https://github.com/PhantomMelody/scam-shield-arena",
-  "license": null,
-  "industry": "General purpose",
-  "jobs": [
-   "diligence"
-  ],
-  "type": "Agent",
-  "stars": 87,
-  "star_gain_7d": 11,
-  "momentum_basis": "estimated",
-  "sources": [
-   "github"
-  ],
-  "mentions_14d": 1,
-  "mention_links": [
-   {
-    "source": "github",
-    "title": "PhantomMelody/scam-shield-arena",
-    "url": "https://github.com/PhantomMelody/scam-shield-arena",
-    "date": "2026-12-10"
-   }
-  ],
-  "pages_checked": [
-   "https://github.com/PhantomMelody/scam-shield-arena/blob/main/README.md"
-  ],
-  "marketplace_listings": [],
-  "users": null,
-  "why": {
-   "kind": "GitHub repo",
-   "matched": "ai",
-   "topics": [],
-   "job": "fraud"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "free": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "customer": {
-    "answer": true,
-    "url": "https://github.com/PhantomMelody/scam-shield-arena/blob/main/README.md",
-    "quote": "Q: Can I import my existing fraud case studies? A: Yes, provided they are formatted according to the JSON scenario schema."
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": true,
-    "url": "https://github.com/PhantomMelody/scam-shield-arena",
-    "quote": "Last code push 2026-12-10"
-   },
-   "no_training": {
-    "answer": true,
-    "url": "https://github.com/PhantomMelody/scam-shield-arena/blob/main/README.md",
-    "quote": "It is never used to train shared models, and it is never stored in a public database."
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": true,
-    "url": "https://github.com/PhantomMelody/scam-shield-arena/blob/main/README.md",
-    "quote": "- v2.3.1 (2025-12-02): Optimized the decision latency metric to filter out network-induced delays in on-premise deployments."
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   }
-  },
-  "score": 4,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [],
-   "bring_your_own": [],
-   "self_host": true,
-   "open_source": false,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": false,
-   "url": null,
-   "quote": null
-  },
-  "rank": 110
- },
- {
-  "id": "lethe044-hermes-life-os",
-  "name": "hermes-life-os",
-  "owner": "Lethe044",
-  "description": "Local-first personal OS: mood, sleep, habits, tasks, day planning and a memory that connects the dots. Works with Ollama, OpenAI, Anthropic and OpenRouter.",
-  "url": "https://github.com/Lethe044/hermes-life-os",
-  "repo_url": "https://github.com/Lethe044/hermes-life-os",
-  "license": "MIT",
-  "industry": "Personal & everyday",
-  "jobs": [
-   "health",
-   "household"
-  ],
-  "type": "Agent",
-  "stars": 252,
-  "star_gain_7d": 4,
-  "momentum_basis": "measured",
-  "sources": [
-   "github"
-  ],
-  "mentions_14d": 1,
-  "mention_links": [
-   {
-    "source": "github",
-    "title": "Lethe044/hermes-life-os",
-    "url": "https://github.com/Lethe044/hermes-life-os",
-    "date": "2026-12-08"
-   }
-  ],
-  "pages_checked": [
-   "https://github.com/Lethe044/hermes-life-os/blob/main/README.md",
-   "https://github.com/Lethe044/hermes-life-os/blob/main/SECURITY.md"
-  ],
-  "marketplace_listings": [],
-  "users": null,
-  "why": {
-   "kind": "GitHub repo",
-   "matched": "agent",
-   "topics": [
-    "llm-agent",
-    "llm-agents"
-   ],
-   "job": "habits"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "free": {
-    "answer": true,
-    "url": "https://github.com/Lethe044/hermes-life-os",
-    "quote": "Open-source license: MIT (free to use)"
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": true,
-    "url": "https://github.com/Lethe044/hermes-life-os",
-    "quote": "Last code push 2026-12-08"
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": true,
-    "url": "https://github.com/Lethe044/hermes-life-os/blob/main/SECURITY.md",
-    "quote": "Public security page / policy"
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": true,
-    "url": "https://github.com/Lethe044/hermes-life-os/blob/main/README.md",
-    "quote": "\u2026hermes-life-os docker compose\u2026"
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   }
-  },
-  "score": 4,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [],
-   "bring_your_own": [
-    "Docker",
-    "REST API",
-    "Python package"
-   ],
-   "self_host": true,
-   "open_source": true,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": false,
-   "url": null,
-   "quote": null
-  },
-  "rank": 111
+  "rank": 107
  },
  {
   "id": "jogonono2-bot-scam-shield-arena",
@@ -16369,7 +15797,148 @@
    "url": null,
    "quote": null
   },
-  "rank": 112
+  "rank": 108
+ },
+ {
+  "id": "lethe044-hermes-life-os",
+  "name": "hermes-life-os",
+  "owner": "Lethe044",
+  "description": "Local-first personal OS: mood, sleep, habits, tasks, day planning and a memory that connects the dots. Works with Ollama, OpenAI, Anthropic and OpenRouter.",
+  "url": "https://github.com/Lethe044/hermes-life-os",
+  "repo_url": "https://github.com/Lethe044/hermes-life-os",
+  "license": "MIT",
+  "industry": "Personal & everyday",
+  "jobs": [
+   "health",
+   "household"
+  ],
+  "type": "Agent",
+  "stars": 252,
+  "star_gain_7d": 3,
+  "momentum_basis": "measured",
+  "sources": [
+   "github"
+  ],
+  "mentions_14d": 1,
+  "mention_links": [
+   {
+    "source": "github",
+    "title": "Lethe044/hermes-life-os",
+    "url": "https://github.com/Lethe044/hermes-life-os",
+    "date": "2026-12-08"
+   }
+  ],
+  "pages_checked": [
+   "https://github.com/Lethe044/hermes-life-os/blob/main/README.md",
+   "https://github.com/Lethe044/hermes-life-os/blob/main/SECURITY.md"
+  ],
+  "marketplace_listings": [],
+  "users": null,
+  "why": {
+   "kind": "GitHub repo",
+   "matched": "agent",
+   "topics": [
+    "llm-agent",
+    "llm-agents"
+   ],
+   "job": "habits"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": true,
+    "url": "https://github.com/Lethe044/hermes-life-os",
+    "quote": "Open-source license: MIT (free to use)"
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": true,
+    "url": "https://github.com/Lethe044/hermes-life-os",
+    "quote": "Last code push 2026-12-08"
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://github.com/Lethe044/hermes-life-os/blob/main/SECURITY.md",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": true,
+    "url": "https://github.com/Lethe044/hermes-life-os/blob/main/README.md",
+    "quote": "\u2026hermes-life-os docker compose\u2026"
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 4,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "Docker",
+    "REST API",
+    "Python package"
+   ],
+   "self_host": true,
+   "open_source": true,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 109
  },
  {
   "id": "galz10-fo",
@@ -16505,7 +16074,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 113
+  "rank": 110
  },
  {
   "id": "qualtir-com",
@@ -16532,37 +16101,37 @@
     "source": "google-workspace",
     "title": "Mail Agent for Gmail\u2122: a powerful AI Agent that automatically replies to your emails to automate your support, sales inquiries, customer questions, internal team requests, compliance-aware acknowledgments and notifications",
     "url": "https://qualtir.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "google-workspace",
     "title": "AI Docs\u2122: Write, edit, and generate images directly in Google Docs\u2122. Features AI grammar checks, rephrasing, instant translation, and AI image generation.",
     "url": "https://qualtir.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "google-workspace",
     "title": "GPT Workspace for Gmail\u2122: Write emails 10x faster with AI. Generate email replies in Gmail\u2122 with GPT latest models.",
     "url": "https://qualtir.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "google-workspace",
     "title": "GPT Workspace: A powerful GPT-6 and Claude Opus 5.5 agent in Google Sheets\u2122, Docs\u2122, Slides\u2122, Gmail\u2122 and Drive\u2122",
     "url": "https://qualtir.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "google-workspace",
     "title": "AI Forms\u2122: Generate full Google Forms\u2122 instantly! Use AI to turn prompts, PDFs, images, or webpages into surveys and quizzes. Save hours on manual entry with the ultimate AI form builder",
     "url": "https://qualtir.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "google-workspace",
     "title": "AI Slides\u2122: AI Slides\u2122 \u2014 Turn any idea into stunning professional Google Slides\u2122 instantly! AI-powered addon generates full decks, edits & designs with one prompt inside Google Slides. Get started free!",
     "url": "https://qualtir.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -16685,7 +16254,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 114
+  "rank": 111
  },
  {
   "id": "read-ai",
@@ -16716,19 +16285,19 @@
     "source": "zapier",
     "title": "Read AI: Read AI is a leading productivity tool that makes work easy with meeting summaries and transcripts, search, and recommendations across platforms.",
     "url": "https://www.read.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "google-workspace",
     "title": "Read AI: AI-powered meeting notes and analytics, seamlessly integrated into Google Meet\u2122",
     "url": "https://www.read.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "listed",
     "title": "Read AI: AI assistant for meetings, email and messages that writes notes and follow-ups",
     "url": "https://www.read.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -16859,7 +16428,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 115
+  "rank": 112
  },
  {
   "id": "instantbooks-ai",
@@ -16888,7 +16457,7 @@
     "source": "google-workspace",
     "title": "AI Bookkeeper: Keeping your books up-to-date",
     "url": "https://instantbooks.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -17010,7 +16579,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 116
+  "rank": 113
  },
  {
   "id": "autogenai-com",
@@ -17039,7 +16608,7 @@
     "source": "listed",
     "title": "AutogenAI: AI that writes bids, proposals and grant applications",
     "url": "https://autogenai.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -17147,7 +16716,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 117
+  "rank": 114
  },
  {
   "id": "bizcrush-ai",
@@ -17174,7 +16743,7 @@
     "source": "zapier",
     "title": "BizCrush: BizCrush is a meeting intelligence platform that automatically records, transcribes, and summarizes your meetings with AI.",
     "url": "https://bizcrush.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -17290,7 +16859,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 118
+  "rank": 115
  },
  {
   "id": "elfsight-com",
@@ -17319,7 +16888,7 @@
     "source": "zapier",
     "title": "Elfsight AI Chatbot: Elfsight AI Chatbot is a data-trained virtual assistant that automates customer support, captures leads, and helps drive sales 24/7.",
     "url": "https://elfsight.com/ai-chatbot-widget",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -17418,7 +16987,7 @@
    "hosted_by_maker": {
     "answer": true,
     "url": "https://elfsight.com",
-    "quote": "Get Started for Free Widgets AI Chatbot Google Reviews Instagram Feed Countdown Timer LinkedIn Feed WhatsApp Chat\u2026"
+    "quote": "Get started for free Widgets AI Chatbot Google Reviews Instagram Feed Countdown Timer LinkedIn Feed WhatsApp Chat\u2026"
    },
    "marketplaces": [
     "Zapier"
@@ -17437,7 +17006,7 @@
    "url": "https://elfsight.com/ai-chatbot-widget",
    "quote": "\u2026Affiliate program\u2026"
   },
-  "rank": 119
+  "rank": 116
  },
  {
   "id": "extracta-ai",
@@ -17464,7 +17033,7 @@
     "source": "zapier",
     "title": "Extracta.ai: Extracta.ai automates data extraction from any document or image, converting unstructured content into structured, customizable output.",
     "url": "https://extracta.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -17580,7 +17149,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 120
+  "rank": 117
  },
  {
   "id": "forethought-ai",
@@ -17607,7 +17176,7 @@
     "source": "listed",
     "title": "Forethought: AI agent that answers and triages customer support tickets",
     "url": "https://forethought.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -17716,7 +17285,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 121
+  "rank": 118
  },
  {
   "id": "fountain-com",
@@ -17744,7 +17313,7 @@
     "source": "listed",
     "title": "Fountain: AI recruiting agent for high-volume hourly hiring and onboarding",
     "url": "https://www.fountain.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -17853,7 +17422,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 122
+  "rank": 119
  },
  {
   "id": "growbots-com",
@@ -17882,7 +17451,7 @@
     "source": "zapier",
     "title": "Growbots: Growbots is an all-in-one AI tool for automated outbound sales, combining scalable prospecting and targeted email outreach.",
     "url": "https://www.growbots.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -17998,7 +17567,7 @@
    "url": "https://www.growbots.com/pricing",
    "quote": "Do you have a referral program?"
   },
-  "rank": 123
+  "rank": 120
  },
  {
   "id": "indexgpt-app",
@@ -18025,7 +17594,7 @@
     "source": "shopify",
     "title": "IndexGPT: SEO for AI & ChatGPT: Get traffic from ChatGPT & Gemini. Boost your AI Score, activate Schema Markup, publish smart content, track GEO visibility, and improve your AI SEO.",
     "url": "https://indexgpt.app/pricing",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -18145,154 +17714,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 124
- },
- {
-  "id": "junip-co",
-  "name": "Junip Product Reviews App & AI",
-  "owner": null,
-  "description": "Help every shopper make the right decision. Increase conversions & grow your business with product reviews, photo reviews & our AI sales agent. You...",
-  "url": "https://www.junip.co/pricing",
-  "repo_url": null,
-  "license": null,
-  "industry": "Sales & marketing",
-  "jobs": [],
-  "type": "Agent",
-  "stars": null,
-  "star_gain_7d": null,
-  "momentum_basis": null,
-  "sources": [
-   "shopify"
-  ],
-  "mentions_14d": 2,
-  "mention_links": [
-   {
-    "source": "shopify",
-    "title": "Junip Product Reviews App & AI: Help every shopper make the right decision. Increase conversions & grow your business with product reviews, photo reviews & our AI sales agent. You...",
-    "url": "https://www.junip.co/pricing",
-    "date": "2026-12-10"
-   }
-  ],
-  "pages_checked": [
-   "https://www.junip.co/pricing",
-   "https://www.junip.co",
-   "https://www.junip.co/pricing",
-   "https://www.junip.co/customers",
-   "https://www.junip.co/changelog",
-   "https://www.junip.co/partners"
-  ],
-  "marketplace_listings": [
-   {
-    "marketplace": "Shopify App Store",
-    "url": "https://apps.shopify.com/junip",
-    "usage": {
-     "metric": "reviews",
-     "n": 1093,
-     "text": "1093 reviews, 4.8 of 5"
-    }
-   }
-  ],
-  "users": null,
-  "why": {
-   "kind": "product site",
-   "matched": "ai",
-   "topics": [],
-   "job": "sales"
-  },
-  "checks": {
-   "pricing": {
-    "answer": true,
-    "url": "https://www.junip.co/pricing",
-    "quote": "\u2026integration - - - Organization User accounts 2 3 7 25 Storefronts 1 1 1 3 stores included, then $99/mo per additional store Support Knowledge base Email and chat support Limited Onboarding call - - - Ready to start collecting more reviews?"
-   },
-   "free": {
-    "answer": true,
-    "url": "https://www.junip.co/pricing",
-    "quote": "\u2026free trial\u2026"
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "result": {
-    "answer": true,
-    "url": "https://www.junip.co/changelog",
-    "quote": "Nov 10, 2026 Improvement Faster review imports Faster review imports Large imports now process 2x faster than before."
-   },
-   "updated": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   }
-  },
-  "score": 3,
-  "get_it": {
-   "reseller_program": {
-    "answer": true,
-    "url": "https://www.junip.co/partners",
-    "quote": "Become a partner Become a partner We\u00e2\u0080\u0099ve moved our partnerships to Mantle!"
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": true,
-    "url": "https://www.junip.co/pricing",
-    "quote": "\u2026Sign up free\u2026"
-   },
-   "marketplaces": [
-    "Shopify App Store"
-   ],
-   "bring_your_own": [],
-   "self_host": false,
-   "open_source": false,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": true,
-   "url": "https://www.junip.co/partners",
-   "quote": "Become a partner Become a partner We\u00e2\u0080\u0099ve moved our partnerships to Mantle!"
-  },
-  "rank": 125
+  "rank": 121
  },
  {
   "id": "plagiarismguard-ai",
@@ -18319,7 +17741,7 @@
     "source": "google-workspace",
     "title": "Plagiarism Guard | plagiarism, AI text, humanize: Check plagiarism and AI-generated text in Google Docs\u2122 and Slides\u2122. Detect copied or AI-written content, rewrite it to sound human, and protect your work\u2014all within your Docs and Slides.",
     "url": "https://plagiarismguard.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -18441,7 +17863,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 126
+  "rank": 122
  },
  {
   "id": "scriben-ai",
@@ -18469,7 +17891,7 @@
     "source": "zapier",
     "title": "Scriben: Scriben is an AI notetaker that turns in-person and online meetings into notes, action items and searchable memories.",
     "url": "https://home.scriben.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -18587,7 +18009,7 @@
    "url": "https://home.scriben.ai/partners",
    "quote": "Partner Program \u00b7 Scriben Skip to content Product + AI Note Taker Pen AI Note Taker Card Integrations Lawyers\u2026"
   },
-  "rank": 127
+  "rank": 123
  },
  {
   "id": "settermaxer-com",
@@ -18615,7 +18037,7 @@
     "source": "zapier",
     "title": "SetterMaxer: SetterMaxer is a lead engagement platform where AI agents chat with website and messaging leads, qualify them, and book appointments in your calendar.",
     "url": "https://settermaxer.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -18729,7 +18151,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 128
+  "rank": 124
  },
  {
   "id": "smith-ai",
@@ -18758,7 +18180,7 @@
     "source": "listed",
     "title": "Smith.ai: AI receptionist that answers calls, books appointments and qualifies leads",
     "url": "https://smith.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -18779,8 +18201,8 @@
   "checks": {
    "pricing": {
     "answer": true,
-    "url": "https://smith.ai/pricing",
-    "quote": "30 calls $300 / month Get started 1 free transfer destination."
+    "url": "https://smith.ai",
+    "quote": "100% AI Fast and efficient, with some limitations Hybrid solutions Maximum flexibility, control, and cost efficiency 100% Human Warm and skilled with nuance, but harder to scale AI-first Start risk free at $50 /month Answers on the first ring, day or night."
    },
    "free": {
     "answer": false,
@@ -18869,7 +18291,7 @@
    "url": "https://smith.ai",
    "quote": "\u2026Partner programs\u2026"
   },
-  "rank": 129
+  "rank": 125
  },
  {
   "id": "suki-ai",
@@ -18897,7 +18319,7 @@
     "source": "listed",
     "title": "Suki: AI assistant for clinical notes and medical billing codes",
     "url": "https://www.suki.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -19003,7 +18425,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 130
+  "rank": 126
  },
  {
   "id": "talknotes-io",
@@ -19030,7 +18452,7 @@
     "source": "zapier",
     "title": "TalkNotes: Talknotes turns messy thoughts into actionable notes. Speak, pick a style and the AI will turn your voice into a note, clean transcript, task list, and more!",
     "url": "https://talknotes.io",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -19144,7 +18566,7 @@
    "url": "https://talknotes.io",
    "quote": "Use cases Brainstorming Content creators Students Entrepreneurs Links Reviews Pricing Download Affiliate Program F.A.Q Blog Learn How to transcribe voice memos Brainstorming AI Free tools Voice memo transcription\u2026"
   },
-  "rank": 131
+  "rank": 127
  },
  {
   "id": "transcy-io",
@@ -19171,7 +18593,7 @@
     "source": "shopify",
     "title": "Transcy: AI Language Translate: Translate your Shopify store with AI and convert currencies in real time. Keep your SEO rankings, show each visitor their language, and sell globally.",
     "url": "https://transcy.io/pricing",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -19185,8 +18607,8 @@
     "url": "https://apps.shopify.com/transcy-multiple-languages",
     "usage": {
      "metric": "reviews",
-     "n": 2281,
-     "text": "2281 reviews, 4.6 of 5"
+     "n": 2282,
+     "text": "2282 reviews, 4.6 of 5"
     }
    }
   ],
@@ -19290,150 +18712,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 132
- },
- {
-  "id": "hugohe3-ppt-master",
-  "name": "ppt-master",
-  "owner": "hugohe3",
-  "description": "AI turns documents or topics into real, native PowerPoint decks\u2014with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. \u00b7 by Hugo He",
-  "url": "https://hugohe3.github.io/ppt-master-examples/",
-  "repo_url": "https://github.com/hugohe3/ppt-master",
-  "license": "MIT",
-  "industry": "General purpose",
-  "jobs": [
-   "paperwork",
-   "presentations"
-  ],
-  "type": "Agent",
-  "stars": 83766,
-  "star_gain_7d": 1707,
-  "momentum_basis": "measured",
-  "sources": [
-   "github"
-  ],
-  "mentions_14d": 1,
-  "mention_links": [
-   {
-    "source": "github",
-    "title": "hugohe3/ppt-master",
-    "url": "https://github.com/hugohe3/ppt-master",
-    "date": "2026-12-10"
-   }
-  ],
-  "pages_checked": [
-   "https://github.com/hugohe3/ppt-master/blob/main/README.md",
-   "https://github.com/hugohe3/ppt-master/blob/main/SECURITY.md",
-   "https://hugohe3.github.io/ppt-master-examples/"
-  ],
-  "marketplace_listings": [],
-  "users": null,
-  "why": {
-   "kind": "GitHub repo",
-   "matched": "ai",
-   "topics": [
-    "ai-agent"
-   ],
-   "job": "documents"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "free": {
-    "answer": true,
-    "url": "https://github.com/hugohe3/ppt-master",
-    "quote": "Open-source license: MIT (free to use)"
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": true,
-    "url": "https://github.com/hugohe3/ppt-master",
-    "quote": "Last code push 2026-12-10"
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": true,
-    "url": "https://github.com/hugohe3/ppt-master/blob/main/SECURITY.md",
-    "quote": "Public security page / policy"
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   }
-  },
-  "score": 3,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [],
-   "bring_your_own": [
-    "Claude Code",
-    "Cursor",
-    "Codex",
-    "Python package",
-    "npm package"
-   ],
-   "self_host": false,
-   "open_source": true,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": false,
-   "url": null,
-   "quote": null
-  },
-  "rank": 133
+  "rank": 128
  },
  {
   "id": "wangzan101-mika",
@@ -19448,8 +18727,8 @@
    "assistant"
   ],
   "type": "Agent",
-  "stars": 11220,
-  "star_gain_7d": 557,
+  "stars": 11277,
+  "star_gain_7d": 541,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -19460,7 +18739,7 @@
     "source": "github",
     "title": "wangzan101/Mika",
     "url": "https://github.com/wangzan101/Mika",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -19507,7 +18786,7 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/wangzan101/Mika",
-    "quote": "Last code push 2026-12-10"
+    "quote": "Last code push 2026-12-11"
    },
    "no_training": {
     "answer": false,
@@ -19573,7 +18852,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 134
+  "rank": 129
  },
  {
   "id": "alisharjeell-openbua",
@@ -19720,7 +18999,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 135
+  "rank": 130
  },
  {
   "id": "hirevue-com",
@@ -19749,13 +19028,13 @@
     "source": "google-workspace",
     "title": "HireVue Hiring Assistant Calendar Integration: This HireVue app helps in scheduling interviews by looking at Interviewer free-busy times. HireVue client organization IT admins can chose to install this app for their domain.",
     "url": "https://hirevue.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "listed",
     "title": "HireVue: AI hiring assistant for candidate screening, assessments and video interviews",
     "url": "https://www.hirevue.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -19880,7 +19159,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 136
+  "rank": 131
  },
  {
   "id": "aitoolsite-top",
@@ -19907,13 +19186,13 @@
     "source": "google-workspace",
     "title": "AI Detector - AI Checker: Detects whether the text is generated by AI or GPT.",
     "url": "https://www.aitoolsite.top/ai-detector",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "google-workspace",
     "title": "AI Voice Generator - Text to Speech & TTS: Convert text into lifelike speech using OpenAI's text to speech (TTS) model.",
     "url": "https://www.aitoolsite.top/text-to-speech",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -20045,7 +19324,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 137
+  "rank": 132
  },
  {
   "id": "devfortress-com",
@@ -20072,13 +19351,13 @@
     "source": "google-workspace",
     "title": "AI Recommender For AliExpress: AI that helps teams discover and purchase the best business supplies\u2014like office utilities and furniture\u2014collaboratively, right in the middle of a live meeting.",
     "url": "https://devfortress.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "source": "google-workspace",
     "title": "Athena AI: Prompt the AI with your team. Answer will be shared in real-time in Google Meet\u2122",
     "url": "https://devfortress.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -20202,7 +19481,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 138
+  "rank": 133
  },
  {
   "id": "abridge-com",
@@ -20230,7 +19509,7 @@
     "source": "listed",
     "title": "Abridge: AI that writes clinical notes from patient visits",
     "url": "https://www.abridge.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -20337,148 +19616,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 139
- },
- {
-  "id": "alphamoon-ai",
-  "name": "Alphamoon",
-  "owner": null,
-  "description": "Alphamoon is an AI-Based Document Processing Automation Platform.",
-  "url": "https://alphamoon.ai",
-  "repo_url": null,
-  "license": null,
-  "industry": "General purpose",
-  "jobs": [
-   "paperwork"
-  ],
-  "type": "Agent",
-  "stars": null,
-  "star_gain_7d": null,
-  "momentum_basis": null,
-  "sources": [
-   "zapier"
-  ],
-  "mentions_14d": 2,
-  "mention_links": [
-   {
-    "source": "zapier",
-    "title": "Alphamoon: Alphamoon is an AI-Based Document Processing Automation Platform.",
-    "url": "https://alphamoon.ai",
-    "date": "2026-12-10"
-   }
-  ],
-  "pages_checked": [
-   "https://alphamoon.ai",
-   "https://alphamoon.ai/privacy"
-  ],
-  "marketplace_listings": [
-   {
-    "marketplace": "Zapier",
-    "url": "https://zapier.com/apps/alphamoon-workspace/integrations",
-    "usage": null
-   }
-  ],
-  "users": null,
-  "why": {
-   "kind": "product site",
-   "matched": "ai",
-   "topics": [],
-   "job": "document"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "free": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "customer": {
-    "answer": true,
-    "url": "https://alphamoon.ai",
-    "quote": "Read more Explore the world of IDP Articles Case Studies How to create efficient document workflows All Articles , Process Automation Every company establishes dozens or even hundreds of document workflows - it's part of the firm's..."
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "updated": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "your_env": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "human_approval": {
-    "answer": true,
-    "url": "https://alphamoon.ai",
-    "quote": "Learn more Human in the loop Supervise the entire automation workflow \u2013 accept or edit data, benefit from continual learning feature and keep log of the changes."
-   }
-  },
-  "score": 2,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [
-    "Zapier"
-   ],
-   "bring_your_own": [],
-   "self_host": false,
-   "open_source": false,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": false,
-   "url": null,
-   "quote": null
-  },
-  "rank": 140
+  "rank": 134
  },
  {
   "id": "ampwise-ai",
@@ -20507,7 +19645,7 @@
     "source": "google-workspace",
     "title": "Ampwise AI: Ampwise AI reads your emails and detects inquiries, orders, purchase order confirmations and invoices, validates and sends them to your business software automatically.",
     "url": "https://ampwise.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -20628,7 +19766,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 141
+  "rank": 135
  },
  {
   "id": "blaze-ai",
@@ -20655,7 +19793,7 @@
     "source": "zapier",
     "title": "Blaze.ai: Create and ship an entire marketing campaign in 60 seconds.",
     "url": "https://blaze.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -20774,7 +19912,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 142
+  "rank": 136
  },
  {
   "id": "writesonic-com",
@@ -20802,7 +19940,7 @@
     "source": "zapier",
     "title": "Botsonic: Botsonic is a GPT-4 powered no-code AI chatbot builder by WriteSonic. It can be used for customer support, redirecting to specific product or services and more.",
     "url": "https://bot.writesonic.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -20925,7 +20063,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 143
+  "rank": 137
  },
  {
   "id": "chatbotbuilder-net",
@@ -20950,7 +20088,7 @@
     "source": "zapier",
     "title": "Chatbot Builder: Chatbot Builder builds AI-powered chatbots with our user-friendly bot builder. Train with unlimited data and deploy within minutes.",
     "url": "https://chatbotbuilder.net",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -21063,7 +20201,154 @@
    "url": null,
    "quote": null
   },
-  "rank": 144
+  "rank": 138
+ },
+ {
+  "id": "junip-co",
+  "name": "Junip Product Reviews App & AI",
+  "owner": null,
+  "description": "Help every shopper make the right decision. Increase conversions & grow your business with product reviews, photo reviews & our AI sales agent. You...",
+  "url": "https://www.junip.co/pricing",
+  "repo_url": null,
+  "license": null,
+  "industry": "Sales & marketing",
+  "jobs": [],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "shopify"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "shopify",
+    "title": "Junip Product Reviews App & AI: Help every shopper make the right decision. Increase conversions & grow your business with product reviews, photo reviews & our AI sales agent. You...",
+    "url": "https://www.junip.co/pricing",
+    "date": "2026-12-11"
+   }
+  ],
+  "pages_checked": [
+   "https://www.junip.co/pricing",
+   "https://www.junip.co",
+   "https://www.junip.co/pricing",
+   "https://www.junip.co/customers",
+   "https://www.junip.co/changelog",
+   "https://www.junip.co/partners"
+  ],
+  "marketplace_listings": [
+   {
+    "marketplace": "Shopify App Store",
+    "url": "https://apps.shopify.com/junip",
+    "usage": {
+     "metric": "reviews",
+     "n": 1093,
+     "text": "1093 reviews, 4.8 of 5"
+    }
+   }
+  ],
+  "users": null,
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "sales"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://www.junip.co/pricing",
+    "quote": "\u2026integration - - - Organization User accounts 2 3 7 25 Storefronts 1 1 1 3 stores included, then $99/mo per additional store Support Knowledge base Email and chat support Limited Onboarding call - - - Ready to start collecting more reviews?"
+   },
+   "free": {
+    "answer": true,
+    "url": "https://www.junip.co/pricing",
+    "quote": "\u2026free trial\u2026"
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 2,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://www.junip.co/partners",
+    "quote": "Become a partner Become a partner We\u00e2\u0080\u0099ve moved our partnerships to Mantle!"
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://www.junip.co/pricing",
+    "quote": "\u2026Sign up free\u2026"
+   },
+   "marketplaces": [
+    "Shopify App Store"
+   ],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.junip.co/partners",
+   "quote": "Become a partner Become a partner We\u00e2\u0080\u0099ve moved our partnerships to Mantle!"
+  },
+  "rank": 139
  },
  {
   "id": "leadbridge360-com",
@@ -21091,7 +20376,7 @@
     "source": "zapier",
     "title": "LeadBridge: LeadBridge is a lead management platform that automates instant replies, follow-ups, and customer communication for service businesses.",
     "url": "https://leadbridge360.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -21214,7 +20499,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 145
+  "rank": 140
  },
  {
   "id": "magicalapi-com",
@@ -21241,7 +20526,7 @@
     "source": "zapier",
     "title": "MagicalAPI: MagicalAPI is a cutting-edge AI platform for resume parsing, profile data, and career insights",
     "url": "https://magicalapi.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -21355,7 +20640,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 146
+  "rank": 141
  },
  {
   "id": "meera-ai",
@@ -21383,7 +20668,7 @@
     "source": "zapier",
     "title": "Meera AI: Meera AI is an AI-powered SMS platform that nurtures leads, answers inquiries, automates engagement, converts prospects, and supports existing customers.",
     "url": "https://meera.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -21497,7 +20782,7 @@
    "url": "https://meera.ai",
    "quote": "\u2026Partner with us\u2026"
   },
-  "rank": 147
+  "rank": 142
  },
  {
   "id": "paradox-ai",
@@ -21524,7 +20809,7 @@
     "source": "listed",
     "title": "Paradox: AI recruiting assistant that screens candidates and schedules interviews",
     "url": "https://www.paradox.ai",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -21632,7 +20917,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 148
+  "rank": 143
  },
  {
   "id": "picsart-com",
@@ -21659,7 +20944,7 @@
     "source": "google-workspace",
     "title": "Picsart AI Photo Editor & Graphic Design: The Picsart photo editor offers a robust suite of image editing & graphic design tools to help you fulfill your creative potential. Add text to photos, apply filters, create with templates & more.",
     "url": "https://picsart.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -21787,7 +21072,7 @@
    "url": "https://picsart.com/pricing",
    "quote": "\u2026Affiliate Program\u2026"
   },
-  "rank": 149
+  "rank": 144
  },
  {
   "id": "heyrosie-com",
@@ -21814,7 +21099,7 @@
     "source": "zapier",
     "title": "Rosie: Rosie is an AI answering service for businesses. Grow your business while Rosie answers your phone calls, takes messages and sets appointments 24/7.",
     "url": "https://heyrosie.com",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ],
   "pages_checked": [
@@ -21927,6 +21212,736 @@
    "answer": true,
    "url": "https://heyrosie.com",
    "quote": "Do you offer an agency or partner program?"
+  },
+  "rank": 145
+ },
+ {
+  "id": "salesape-ai",
+  "name": "SalesAPE.ai",
+  "owner": null,
+  "description": "SalesAPE.ai is an AI sales agent that instantly engages, qualifies, and books your leads so your team can focus on closing deals.",
+  "url": "https://www.salesape.ai",
+  "repo_url": null,
+  "license": null,
+  "industry": "Sales & marketing",
+  "jobs": [
+   "find-leads"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "zapier"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "zapier",
+    "title": "SalesAPE.ai: SalesAPE.ai is an AI sales agent that instantly engages, qualifies, and books your leads so your team can focus on closing deals.",
+    "url": "https://www.salesape.ai",
+    "date": "2026-12-11"
+   }
+  ],
+  "pages_checked": [
+   "https://www.salesape.ai",
+   "https://www.salesape.ai/case-studies"
+  ],
+  "marketplace_listings": [
+   {
+    "marketplace": "Zapier",
+    "url": "https://zapier.com/apps/salesapeai/integrations",
+    "usage": null
+   }
+  ],
+  "users": null,
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "sales"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.salesape.ai",
+    "quote": "SalesAPE.ai - Your Own AI Sales Assistant Sign in About Us Case Studies Articles Careers AI for real-life businesses."
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.salesape.ai",
+    "quote": "\ue9c3 90% cheaper than hiring more people, delivering human-like, hyper-personalized responses in milliseconds\u2026"
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 2,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [
+    "Zapier"
+   ],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 146
+ },
+ {
+  "id": "stampli-com",
+  "name": "Stampli",
+  "owner": null,
+  "description": "AI assistant for accounts payable, invoices and payments",
+  "url": "https://www.stampli.com",
+  "repo_url": null,
+  "license": null,
+  "industry": "Finance",
+  "jobs": [
+   "purchasing",
+   "bills",
+   "invoices"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Stampli: AI assistant for accounts payable, invoices and payments",
+    "url": "https://www.stampli.com",
+    "date": "2026-12-11"
+   }
+  ],
+  "pages_checked": [
+   "https://www.stampli.com",
+   "https://www.stampli.com/pricing",
+   "https://www.stampli.com/privacy",
+   "https://www.stampli.com/customers",
+   "https://www.stampli.com/case-studies",
+   "https://www.stampli.com/partners"
+  ],
+  "marketplace_listings": [],
+  "users": null,
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "procurement"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.stampli.com",
+    "quote": "\u2026Customer Stories\u2026"
+   },
+   "result": {
+    "answer": true,
+    "url": "https://www.stampli.com/case-studies",
+    "quote": "\u202699% Reduction\u2026"
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 2,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://www.stampli.com",
+    "quote": "\u2026Become a Partner\u2026"
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://www.stampli.com/pricing",
+    "quote": "\u2026managed services\u2026"
+   },
+   "marketplaces": [],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.stampli.com",
+   "quote": "\u2026Become a Partner\u2026"
+  },
+  "rank": 147
+ },
+ {
+  "id": "superhuman-com",
+  "name": "Superhuman",
+  "owner": null,
+  "description": "AI email assistant that triages your inbox and drafts replies",
+  "url": "https://superhuman.com",
+  "repo_url": null,
+  "license": null,
+  "industry": "General purpose",
+  "jobs": [
+   "inbox-calendar"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Superhuman: AI email assistant that triages your inbox and drafts replies",
+    "url": "https://superhuman.com",
+    "date": "2026-12-11"
+   }
+  ],
+  "pages_checked": [
+   "https://superhuman.com",
+   "https://superhuman.com/pricing",
+   "https://superhuman.com/privacy",
+   "https://superhuman.com/docs",
+   "https://superhuman.com/partners"
+  ],
+  "marketplace_listings": [],
+  "users": null,
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "inbox"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": true,
+    "url": "https://superhuman.com/docs",
+    "quote": "Public documentation page"
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://superhuman.com",
+    "quote": "\u2026Email Assistant Agent Store Connections Connectors Mail MCP Docs MCP Resources What\u2019s new Customer stories Help center Company blog Business resources Trust Partners Superhuman Store Pricing Go + Agents Mail Docs Superhuman Suite Love Contact sales Sign in Go AI that works where you do."
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 2,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://superhuman.com/partners",
+    "quote": "Partner Program Superhuman Products Solutions AI Resources Pricing Love Contact sales Sign in Products Superhuman\u2026"
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [
+    "Zapier"
+   ],
+   "bring_your_own": [
+    "MCP server",
+    "Cursor"
+   ],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://superhuman.com/partners",
+   "quote": "Partner Program Superhuman Products Solutions AI Resources Pricing Love Contact sales Sign in Products Superhuman\u2026"
+  },
+  "rank": 148
+ },
+ {
+  "id": "yozo-ai",
+  "name": "Yozo: Email,SMS, CX AI Agent",
+  "owner": null,
+  "description": "AI full-stack marketing agent for Shopify stores\u2014autonomously runs campaigns, optimizes listings, recovers carts and converts traffic into revenue",
+  "url": "https://yozo.ai",
+  "repo_url": null,
+  "license": null,
+  "industry": "E-commerce",
+  "jobs": [
+   "content"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "shopify"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "shopify",
+    "title": "Yozo: Email,SMS, CX AI Agent: AI full-stack marketing agent for Shopify stores\u2014autonomously runs campaigns, optimizes listings, recovers carts and converts traffic into revenue",
+    "url": "https://yozo.ai",
+    "date": "2026-12-11"
+   }
+  ],
+  "pages_checked": [
+   "https://yozo.ai",
+   "https://yozo.ai/pricing",
+   "https://yozo.ai/security",
+   "https://yozo.ai/trust",
+   "https://yozo.ai/privacy",
+   "https://yozo.ai/docs",
+   "https://yozo.ai/customers",
+   "https://yozo.ai/case-studies",
+   "https://yozo.ai/changelog",
+   "https://yozo.ai/partners",
+   "https://yozo.ai/affiliates"
+  ],
+  "marketplace_listings": [
+   {
+    "marketplace": "Shopify App Store",
+    "url": "https://apps.shopify.com/yozo-ai-catalog",
+    "usage": {
+     "metric": "reviews",
+     "n": 52,
+     "text": "52 reviews, 5.0 of 5"
+    }
+   }
+  ],
+  "users": null,
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "marketing"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": true,
+    "url": "https://yozo.ai/docs",
+    "quote": "Public documentation page"
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://yozo.ai/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 2,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [
+    "Shopify App Store"
+   ],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 149
+ },
+ {
+  "id": "zopi-io",
+  "name": "Zopi: AI AliExpress Dropship",
+  "owner": null,
+  "description": "Find trending products to dropship and let Zopi handle imports, suppliers, and order fulfillment for your Shopify store.",
+  "url": "https://ds.zopi.io",
+  "repo_url": null,
+  "license": null,
+  "industry": "E-commerce",
+  "jobs": [
+   "data-reports",
+   "purchasing"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "shopify"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "shopify",
+    "title": "Zopi: AI AliExpress Dropship: Find trending products to dropship and let Zopi handle imports, suppliers, and order fulfillment for your Shopify store.",
+    "url": "https://ds.zopi.io",
+    "date": "2026-12-11"
+   }
+  ],
+  "pages_checked": [
+   "https://ds.zopi.io",
+   "https://ds.zopi.io/pricing",
+   "https://ds.zopi.io/security",
+   "https://ds.zopi.io/trust",
+   "https://ds.zopi.io/privacy",
+   "https://ds.zopi.io/docs",
+   "https://ds.zopi.io/customers",
+   "https://ds.zopi.io/case-studies",
+   "https://ds.zopi.io/changelog",
+   "https://ds.zopi.io/partners",
+   "https://ds.zopi.io/affiliates"
+  ],
+  "marketplace_listings": [
+   {
+    "marketplace": "Shopify App Store",
+    "url": "https://apps.shopify.com/ali-orders-by-fireapps",
+    "usage": {
+     "metric": "reviews",
+     "n": 248,
+     "text": "248 reviews, 4.4 of 5"
+    }
+   }
+  ],
+  "users": null,
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "sales"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "docs": {
+    "answer": true,
+    "url": "https://ds.zopi.io/docs",
+    "quote": "Public documentation page"
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://ds.zopi.io/security",
+    "quote": "Public security page / policy"
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   }
+  },
+  "score": 2,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [
+    "Shopify App Store"
+   ],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
   },
   "rank": 150
  }
