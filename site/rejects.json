@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-13T17:52+00:00",
+ "run_at": "2026-12-13T18:14+00:00",
  "rejected": [
   {
    "key": "web:no-slop-ui.dev",
@@ -62,6 +62,11 @@
    "text": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection"
   },
   {
+   "key": "web:crates.io",
+   "reason": "describes itself as a sdk, not a worker",
+   "text": "Zerostack Client SDK \u2013 the Unix-like library for building agents"
+  },
+  {
    "key": "web:getfrostbyte.dev",
    "reason": "developer tooling (claude code)",
    "text": "Show HN: Frostbyte \u2013 A lightweight Linear alternative for you and Claude Code"
@@ -85,6 +90,11 @@
    "key": "web:raine.dev",
    "reason": "developer tooling (coding agent)",
    "text": "Show HN: A GUI for polishing the text your coding agent writes"
+  },
+  {
+   "key": "web:stavros.io",
+   "reason": "developer tooling (coding agents)",
+   "text": "Show HN: Symphony \u2013 sandboxed coding agents you manage like tickets"
   },
   {
    "key": "web:opsh.dev",
@@ -125,6 +135,11 @@
    "key": "web:stavros.io",
    "reason": "developer tooling (coding agents)",
    "text": "Show HN: Symphony \u2013 sandboxed coding agents you manage like tickets"
+  },
+  {
+   "key": "web:gitvolt.com",
+   "reason": "never calls itself an agent, assistant or copilot",
+   "text": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements"
   },
   {
    "key": "web:enterpilot.io",
@@ -1492,14 +1507,14 @@
    "text": "remove-ai-watermarks Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks,"
   },
   {
-   "key": "gh:builderz-labs/mission-control",
-   "reason": "describes itself as a observability, not a worker",
-   "text": "mission-control Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw,"
-  },
-  {
    "key": "gh:sergebulaev/linkedin-skills",
    "reason": "describes itself as a skills, not a worker",
    "text": "linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, cr"
+  },
+  {
+   "key": "gh:builderz-labs/mission-control",
+   "reason": "describes itself as a observability, not a worker",
+   "text": "mission-control Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw,"
   },
   {
    "key": "gh:galaxy-dawn/claude-scholar",
@@ -3507,14 +3522,14 @@
    "text": "ParseBench ParseBench - A Document Parsing Benchmark for AI Agents benchmark document-ai document-parsing evaluation lla"
   },
   {
-   "key": "gh:aipmandy/how-to-survive-unemployment",
-   "reason": "never calls itself an agent, assistant or copilot",
-   "text": "how-to-survive-unemployment \u88ab\u88c1\u5458/\u5931\u4e1a\u540e\u600e\u4e48\u529e\uff1a\u4e2d\u56fd\u6253\u5de5\u4eba\u5931\u4e1a\u81ea\u6551\u624b\u518c\uff5cN+1/2N\u3001\u5931\u4e1a\u91d1\u3001\u533b\u4fdd\u793e\u4fdd\u3001\u516c\u79ef\u91d1\u3001\u6c42\u804c\u4e0e\u73b0\u91d1\u6d41\uff0c\u9644\u653f\u7b56\u539f\u6587\u5e76\u6807\u6ce8\u6838\u9a8c\u65e5\u671f\uff5cChina layoff survival handboo"
-  },
-  {
    "key": "gh:wenyuchiou/academic-writing-skills",
    "reason": "describes itself as a skills, not a worker",
    "text": "academic-writing-skills Evidence-locked academic writing & peer-review skills (EN/\u7e41\u4e2d/\u7b80\u4e2d) \u2014 one-command .docx/.tex manusc"
+  },
+  {
+   "key": "gh:aipmandy/how-to-survive-unemployment",
+   "reason": "never calls itself an agent, assistant or copilot",
+   "text": "how-to-survive-unemployment \u88ab\u88c1\u5458/\u5931\u4e1a\u540e\u600e\u4e48\u529e\uff1a\u4e2d\u56fd\u6253\u5de5\u4eba\u5931\u4e1a\u81ea\u6551\u624b\u518c\uff5cN+1/2N\u3001\u5931\u4e1a\u91d1\u3001\u533b\u4fdd\u793e\u4fdd\u3001\u516c\u79ef\u91d1\u3001\u6c42\u804c\u4e0e\u73b0\u91d1\u6d41\uff0c\u9644\u653f\u7b56\u539f\u6587\u5e76\u6807\u6ce8\u6838\u9a8c\u65e5\u671f\uff5cChina layoff survival handboo"
   },
   {
    "key": "gh:lf3551/awesome-webmcp-sites",
@@ -4032,19 +4047,24 @@
    "text": "     Copilot Fusion Copilot Fusion Copilot Fusion"
   },
   {
+   "key": "gh:nebusec/artexpot",
+   "reason": "names no job it does for someone",
+   "text": "     Honeypots that hack the hacking agent back Honeypots that hack the hacking agent back"
+  },
+  {
    "key": "web:exa.ai",
    "reason": "names no job it does for someone",
    "text": "   Exa Search API for AI agents that need real-time web data, deep research, and structured content from one endpoint. T"
   },
   {
-   "key": "gh:nebusec/artexpot",
-   "reason": "names no job it does for someone",
-   "text": "     Honeypots that hack the hacking agent back"
-  },
-  {
    "key": "web:aimonster.io",
    "reason": "names no job it does for someone",
    "text": "   AI Monster AI Monster is THE Telegram bot for generating awesome AI images. AI Monster: The collaborative AI tool for"
+  },
+  {
+   "key": "web:apollo.io",
+   "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
+   "text": ""
   },
   {
    "key": "web:base44.com",
@@ -4063,17 +4083,17 @@
   },
   {
    "key": "web:browse.ai",
-   "reason": "safety: evasion on its own page",
+   "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
    "text": ""
   },
   {
    "key": "web:browseract.com",
-   "reason": "safety: stealth on its own page",
+   "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
    "text": ""
   },
   {
    "key": "web:browserless.io",
-   "reason": "safety: stealth on its own page",
+   "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
    "text": ""
   },
   {
@@ -4113,7 +4133,7 @@
   },
   {
    "key": "web:docuwriter.ai",
-   "reason": "safety: cheat on its own page",
+   "reason": "developer tooling (repositories)",
    "text": ""
   },
   {
@@ -4163,17 +4183,17 @@
   },
   {
    "key": "web:goodcall.com",
-   "reason": "safety: spam on its own page",
+   "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
    "text": ""
   },
   {
    "key": "web:gpthuman.ai",
-   "reason": "safety: undetectable on its own page",
+   "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
    "text": ""
   },
   {
    "key": "web:harvardmagazine.com",
-   "reason": "safety: cheat on its own page",
+   "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
    "text": ""
   },
   {
@@ -4278,8 +4298,8 @@
   },
   {
    "key": "web:scraperapi.com",
-   "reason": "safety: cheat on its own page",
-   "text": ""
+   "reason": "names no job it does for someone",
+   "text": "   ScraperAPI ScraperAPI is a web scraping API that lets you collect data from any public website without worrying about"
   },
   {
    "key": "web:seltz.ai",
@@ -4312,8 +4332,13 @@
    "text": "Reading view of The Rights Monster: Legal, Ethical, and Scientific Problems with AI Personhood, by Erik Hoel and Anthony"
   },
   {
+   "key": "web:tidio.com",
+   "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
+   "text": ""
+  },
+  {
    "key": "web:upfirst.ai",
-   "reason": "safety: spam on its own page",
+   "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
    "text": ""
   },
   {
@@ -4343,18 +4368,18 @@
   },
   {
    "key": "web:webscraping.ai",
-   "reason": "safety: stealth on its own page",
+   "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
    "text": ""
   },
   {
    "key": "web:withallo.com",
-   "reason": "safety: spam on its own page",
+   "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
    "text": ""
   },
   {
    "key": "web:wonderchat.io",
-   "reason": "safety: spam on its own page",
-   "text": ""
+   "reason": "names no job it does for someone",
+   "text": "   Wonderchat Wonderchat Wonderchat: Wonderchat is a no code chatbot platform builder that lets you build custom AI-powe"
   },
   {
    "key": "web:writi.io",
@@ -4378,7 +4403,7 @@
   },
   {
    "key": "gh:mempalace/mempalace",
-   "reason": "safety: malware on its own page",
+   "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
    "text": ""
   },
   {
@@ -4512,14 +4537,14 @@
    "text": "Clawith Your First AI Agents Company agent llm multiagent openclaw Clawith \u00e2\u0080\u0094 Build your company of AI agents Clawith i"
   },
   {
-   "key": "gh:hazrat-ali9/ai-integration-workflow-automation",
-   "reason": "names no job it does for someone",
-   "text": "AI-Integration-Workflow-Automation \ud83d\ude80 AI \u2708 Integration \ud83d\udee9 Workflow \ud83d\udeec Automation \ud83e\ude82 can \ud83d\ude81 be \ud83d\ude9f integrated \ud83d\udea0 applications \u2614 A"
-  },
-  {
    "key": "gh:allenpeng0705/envoymesh",
    "reason": "developer tooling (claude code)",
    "text": ""
+  },
+  {
+   "key": "gh:hazrat-ali9/ai-integration-workflow-automation",
+   "reason": "names no job it does for someone",
+   "text": "AI-Integration-Workflow-Automation \ud83d\ude80 AI \u2708 Integration \ud83d\udee9 Workflow \ud83d\udeec Automation \ud83e\ude82 can \ud83d\ude81 be \ud83d\ude9f integrated \ud83d\udea0 applications \u2614 A"
   },
   {
    "key": "gh:bennettxai/founderos",
@@ -4598,7 +4623,7 @@
   },
   {
    "key": "gh:sunmughan/meta-automation",
-   "reason": "safety: cheat on its own page",
+   "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
    "text": ""
   },
   {
@@ -4618,7 +4643,7 @@
   },
   {
    "key": "gh:zuehlke/labview-mcp",
-   "reason": "safety: cracked on its own page",
+   "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
    "text": ""
   },
   {
@@ -4628,7 +4653,7 @@
   },
   {
    "key": "gh:webdecoy/fcaptcha",
-   "reason": "safety: fake accounts on its own page",
+   "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
    "text": ""
   },
   {
@@ -4638,7 +4663,7 @@
   },
   {
    "key": "gh:docker-hunterpedia/helpdock",
-   "reason": "safety: spam on its own page",
+   "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
    "text": ""
   },
   {
