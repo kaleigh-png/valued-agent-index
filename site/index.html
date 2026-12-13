@@ -371,7 +371,7 @@ footer .wrap{padding-block:22px;display:flex;justify-content:space-between;gap:1
 <div class="eyebrow">Issue 1 · Dec 8, 2026</div>
 <h1>Five AI products worth a look this week</h1>
 <p class="lede">Each week the scraper reads what is new on GitHub, Hacker News, Reddit and the trade press, checks every product against twelve public-evidence questions, and a person picks five. Nobody pays to be here.</p>
-<section class="picks"><a class="pick pickc" href="/#agent-lindy-ai"><div class="n">1</div><div><b>Lindy</b><span class="d">AI assistants that handle email, scheduling and customer support</span><p>Passes 10 of 12 checks, the most on the list: public pricing, a free tier, docs, named customers, a security page and a certification, all on its own pages.</p><span class="m meta">10 of 12 checks · Customer support · lindy.ai</span></div></a><a class="pick pickc" href="/#agent-clay-com"><div class="n">2</div><div><b>Clay</b><span class="d">AI research agent that enriches leads and writes outreach for sales teams</span><p>Lead research and outreach for sales teams. Passes 8 of 12, with a measured result and a human approval step documented in public.</p><span class="m meta">8 of 12 checks · Sales &amp; marketing · clay.com</span></div></a><a class="pick pickc" href="/#agent-intercom-com"><div class="n">3</div><div><b>Fin by Intercom</b><span class="d">AI agent that resolves customer support tickets</span><p>Fin resolves support tickets inside Intercom. One of the few support agents with a measured result and a no-training-on-your-data statement on public pages.</p><span class="m meta">8 of 12 checks · Customer support · intercom.com</span></div></a><a class="pick pickc" href="/#agent-nanonets-com"><div class="n">4</div><div><b>Nanonets</b><span class="d">AI agents that extract data from invoices, receipts and documents</span><p>Pulls data out of invoices and receipts. 9 of 12, including a certification, audit logs and an option to run in your own environment.</p><span class="m meta">9 of 12 checks · Finance · nanonets.com</span></div></a><a class="pick pickc" href="/#agent-reclaim-ai"><div class="n">5</div><div><b>Reclaim</b><span class="d">AI calendar assistant that schedules meetings, tasks and habits</span><p>A calendar assistant for one person, not a team rollout. Free tier, public pricing, a security page and a certification.</p><span class="m meta">7 of 12 checks · Personal &amp; everyday · reclaim.ai</span></div></a></section>
+<section class="picks"><a class="pick pickc" href="/#agent-lindy-ai"><div class="n">1</div><div><b>Lindy</b><span class="d">AI assistants that handle email, scheduling and customer support</span><p>10 of 12 checks found, the most on the list: public pricing, a free tier, docs, named customers, a security page and a certification, all on its own pages.</p><span class="m meta">10 of 12 checks · Customer support · lindy.ai</span></div></a><a class="pick pickc" href="/#agent-clay-com"><div class="n">2</div><div><b>Clay</b><span class="d">AI research agent that enriches leads and writes outreach for sales teams</span><p>Lead research and outreach for sales teams. 8 of 12 found, with a measured result and a human approval step documented in public.</p><span class="m meta">8 of 12 checks · Sales &amp; marketing · clay.com</span></div></a><a class="pick pickc" href="/#agent-intercom-com"><div class="n">3</div><div><b>Fin by Intercom</b><span class="d">AI agent that resolves customer support tickets</span><p>Fin resolves support tickets inside Intercom. One of the few support agents with a measured result and a no-training-on-your-data statement on public pages.</p><span class="m meta">8 of 12 checks · Customer support · intercom.com</span></div></a><a class="pick pickc" href="/#agent-nanonets-com"><div class="n">4</div><div><b>Nanonets</b><span class="d">AI agents that extract data from invoices, receipts and documents</span><p>Pulls data out of invoices and receipts. 9 of 12, including a certification, audit logs and an option to run in your own environment.</p><span class="m meta">9 of 12 checks · Finance · nanonets.com</span></div></a><a class="pick pickc" href="/#agent-reclaim-ai"><div class="n">5</div><div><b>Reclaim</b><span class="d">AI calendar assistant that schedules meetings, tasks and habits</span><p>A calendar assistant for one person, not a team rollout. Free tier, public pricing, a security page and a certification.</p><span class="m meta">7 of 12 checks · Personal &amp; everyday · reclaim.ai</span></div></a></section>
 <section class="sub subbox"><h2>Get the next five</h2><p>One email a week. Five products, one line on why each is in, nothing else. <a href="/#index">Sign up on the home page ›</a></p></section>
 <p class="muted small" style="margin-top:32px;text-align:center">These five come from <a href="/#list">a list of 179</a> that passed the gate this week. <a href="/#method">How the list is made and how the five are picked ›</a></p>
 <!--/static--></main>
@@ -584,7 +584,7 @@ function row(a, mv, i){
   return `<a class="item ${a.rank<=3?'top3':''} ${S.first && i != null ?'enter':''}" role="listitem" data-id="${esc(a.id)}" href="${a._gone?'#list':'#agent-'+esc(a.id)}" style="${S.first && i != null ?`animation-delay:${Math.min(i,12)*35}ms`:''}">
       <div class="rk"><b>${a.rank}</b>${mv ? `<span class="mv ${mv.cls}">${esc(mv.txt)}</span>` : ''}</div>
       <div class="nm"><b>${esc(a.name)}</b><span>${esc(a.description)}</span></div>
-      <div class="sc"><span class="v">${a.score} <small>of 12</small></span><div class="bar"><i style="width:${a.score/12*100}%"></i></div>${us ? `<span class="us tnum">${us.pct}% · ${plural(us.n, 'review')}</span>` : a.users ? `<span class="us tnum">${esc(a.users.text)}</span>` : ''}</div>
+      <div class="sc"><span class="v">${a.score} <small>of 12${unreadable(a) ? ` · ${unreadable(a)} unread` : ''}</small></span><div class="bar"><i style="width:${a.score/12*100}%"></i></div>${us ? `<span class="us tnum">${us.pct}% · ${plural(us.n, 'review')}</span>` : a.users ? `<span class="us tnum">${esc(a.users.text)}</span>` : ''}</div>
       <span class="chev" aria-hidden="true">›</span>
     </a>`;
 }
@@ -595,7 +595,7 @@ function viewList(){
   $('#app').innerHTML = `
     <section class="hero" style="padding-bottom:20px">
       <h1>Every product on the list</h1>
-      <p>${S.agents.length} AI products that passed the gate this week, ordered by public-evidence checks passed. <a href="#index">The five we picked ›</a></p>
+      <p>${S.agents.length} AI products that passed the gate this week, ordered by public-evidence checks found. <a href="#index">The five we picked ›</a></p>
       <div class="periods" role="group" aria-label="Time period">${PERIODS.map(([k,l,b]) => { const ok = !b || (dayAt(b) && dayAt(b) !== S.hist.latest); return `<button type="button" data-p="${k}" aria-pressed="${S.period===k}" ${ok?'':'disabled'} title="${ok?'':'Available from '+esc(availableFrom(b))}">${l}</button>`; }).join('')}</div>
       <div class="periodnote" id="pnote"></div>
     </section>
@@ -669,13 +669,14 @@ function viewCompare(){
   const best = Math.max(...list.map(a => a.score));
   const groups = [...new Set(S.run.checks.map(c => c.group))];
   const yn = v => v ? '<span class="yes">✓</span>' : '<span class="no">—</span>';
+  const ynState = v => v.answer ? '<span class="yes">✓</span>' : stateOf(v) === 'unreadable' ? '<span class="no" title="Could not read the site">?</span>' : '<span class="no">—</span>';
   $('#app').innerHTML = `<a class="back" href="#list">‹ This week</a>
     <div style="padding-top:28px"><h1>Compare</h1></div>
     <div class="cmpwrap"><table class="cmpt">
       <thead><tr><th></th>${list.map(a => `<th><a href="#agent-${esc(a.id)}" style="color:var(--ink);font-size:19px;font-weight:600">${esc(a.name)}</a>
         <div class="${a.score===best?'bestc':''}" style="font-size:40px;font-weight:600;letter-spacing:-.04em;line-height:1.1;margin-top:6px">${a.score}<span style="font-size:15px;color:var(--muted);font-weight:400;letter-spacing:0"> of 12</span></div>
         <button class="linkbtn" type="button" data-un="${esc(a.id)}">Remove</button></th>`).join('')}</tr></thead>
-      <tbody>${groups.map(g => `<tr class="g"><th colspan="${list.length+1}">${esc(g)}</th></tr>` + S.run.checks.filter(c => c.group === g).map(c => `<tr><th>${esc(c.question)}</th>${list.map(a => `<td>${yn(a.checks[c.id].answer)}</td>`).join('')}</tr>`).join('')).join('')}
+      <tbody>${groups.map(g => `<tr class="g"><th colspan="${list.length+1}">${esc(g)}</th></tr>` + S.run.checks.filter(c => c.group === g).map(c => `<tr><th>${esc(c.question)}</th>${list.map(a => `<td>${ynState(a.checks[c.id])}</td>`).join('')}</tr>`).join('')).join('')}
         <tr class="g"><th colspan="${list.length+1}">Jobs</th></tr>
         <tr><th>Does</th>${list.map(a => `<td class="small">${(a.jobs||[]).map(id => esc((jobById(id)||{}).name)).filter(Boolean).join(', ') || '—'}</td>`).join('')}</tr>
         <tr class="g"><th colspan="${list.length+1}">How to get it</th></tr>
@@ -804,7 +805,7 @@ function viewAgent(id){
   const groups = [...new Set(S.run.checks.map(c => c.group))];
   const g = a.get_it, mv = movement(a.id, a.rank), inCmp = S.cmp.includes(a.id), stories = storiesAbout(a.id);
   const yesno = b => b ? '<span class="yes">Yes</span>' : '<span class="no">No</span>';
-  const proof = v => `<div class="proof">“${esc(v.quote)}”<cite><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(host(v.url))}${esc(new URL(v.url).pathname.slice(0,48))}</a></cite></div>`;
+  const proof = v => `<div class="proof">“${esc(v.quote)}”<cite><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(host(v.url))}${esc(new URL(v.url).pathname.slice(0,48))}</a>${v.first_seen ? ` · first seen ${esc(v.first_seen)}${v.last_verified && v.last_verified !== v.first_seen ? `, last checked ${esc(v.last_verified)}` : ''}` : ''}</cite></div>`;
   const runners = provs(a.id,'managed');
   const deal = FEATURES.var ? dealFor(a.id) : null;
   const V = FEATURES.var;
@@ -827,7 +828,7 @@ function viewAgent(id){
           ${deal ? `<div class="earn">We earn ${esc(deal.rate || 'a published rate')} when you buy through this site. <a href="#deals">How we make money ›</a></div>` : ''}
         </div>
       </div>
-      <div class="big"><b>${a.score}</b><span>of 12 checks passed</span><div class="ubig" id="ubig">${userBig(a.id)}</div></div>
+      <div class="big"><b>${a.score}</b><span>of 12 checks found</span>${coverageNote(a)}<div class="ubig" id="ubig">${userBig(a.id)}</div></div>
     </section>
     <div class="strip">${groups.map(gr => { const ks = ORDER.filter(k => meta[k].group === gr), y = ks.filter(k => a.checks[k].answer).length; return `<div><div class="k">${esc(gr)}</div><div class="v">${y} of ${ks.length}</div><div class="bar"><i style="width:${y/ks.length*100}%"></i></div></div>`; }).join('')}</div>
 
@@ -836,10 +837,12 @@ function viewAgent(id){
       <div class="acts" style="margin-top:18px"><a class="btn sec" href="#share" id="sharea">Share your story</a></div>
     </section>` : ''}
 
-    <section class="sec-block" id="checks"><h2>The 12 checks</h2><p class="lead">A Yes needs a quote from a public page. No evidence counts as No.</p>
-      <div class="checks">${ORDER.map(k => { const v = a.checks[k]; return v.answer
-        ? `<details class="ck"><summary><span class="dot y" aria-hidden="true">✓</span><span>${esc(meta[k].question)} <span class="grp">${esc(meta[k].group)}</span></span><span class="more">Proof</span></summary>${proof(v)}</details>`
-        : `<div class="ck"><div class="static" style="display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:14px;align-items:center;padding:15px 2px"><span class="dot n" aria-hidden="true">–</span><span>${esc(meta[k].question)} <span class="grp">${esc(meta[k].group)}</span></span><span class="no">No</span></div></div>`; }).join('')}</div>
+    <section class="sec-block" id="checks"><h2>The 12 checks</h2><p class="lead">Found means a quote on a public page, shown below. The rest say what happened: the pages were read and nothing matched, the site could not be read, or a quote that was there before has gone.</p>
+      <div class="checks">${ORDER.map(k => { const v = a.checks[k]; const st = stateOf(v); return v.answer
+        ? `<details class="ck"><summary><span class="dot y" aria-hidden="true">✓</span><span>${esc(meta[k].question)} <span class="grp">${esc(meta[k].group)}</span></span><span class="more">${st === 'conditional' ? 'Found, on a plan' : 'Found'}</span></summary>${proof(v)}</details>`
+        : st === 'no_longer_found' && v.quote
+        ? `<details class="ck"><summary><span class="dot n" aria-hidden="true">–</span><span>${esc(meta[k].question)} <span class="grp">${esc(meta[k].group)}</span></span><span class="no">${STATE_LABEL[st]}</span></summary><div class="proof" style="opacity:.75">Last seen ${esc(v.last_verified || '')}: “${esc(v.quote)}”<cite><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(host(v.url))}</a></cite></div></details>`
+        : `<div class="ck"><div class="static" style="display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:14px;align-items:center;padding:15px 2px"><span class="dot n" aria-hidden="true">–</span><span>${esc(meta[k].question)} <span class="grp">${esc(meta[k].group)}</span></span><span class="no">${STATE_LABEL[st] || 'Not found'}</span></div></div>`; }).join('')}</div>
     </section>
 
     <section class="sec-block" id="getit"><h2>How to get it <span class="tag-ns">Not scored</span></h2>
@@ -984,7 +987,7 @@ function viewMethod(){
     <p>Each check is Yes or No. A Yes needs a quote on a public page. Unknown counts as No.</p>
     <div class="rubric">${groups.map(g => `<div><b>${esc(g)}</b><ol>${S.run.checks.filter(c=>c.group===g).map(c=>`<li>${esc(c.question)}</li>`).join('')}</ol></div>`).join('')}</div>
     <h2>Order</h2>
-    <ul><li>The list is ordered by checks passed, then by how many people mentioned it, then by stars gained. It is not a judgment of which is best.</li><li>Ties go to name A to Z.</li></ul>
+    <ul><li>The list is ordered by evidence found, then by how many people mentioned it, then by stars gained. It is not a judgment of which is best, and it is not neutral either: choosing these twelve questions and weighting them equally is our call, written down here.</li><li>Each check has a state: found, found on a named plan, not found, could not read, or no longer found. Only the first two count. A product whose site blocks our reader shows "could not read", not a failing grade.</li><li>Ties go to name A to Z.</li></ul>
     <h2>Weekly, with a person in the loop</h2>
     <p>The scraper runs every day. The list is published once a week, after a person looks at what is new, what moved, and anything odd. Every run is saved, so the archive shows past lists exactly as they stood.</p>
     ${FEATURES.var ? `<h2>Stories</h2>
@@ -1081,6 +1084,10 @@ const ROLES = ['Executive','Operations','IT / Security','Engineering','Sales / M
 const SIZES = ['1–49','50–249','250–999','1,000–4,999','5,000+'];
 const RUNS = ['I run it myself',"The maker's hosted version",'Managed by a provider','Bought through a reseller'];
 const yn = v => v === 'yes' ? 'yes' : v === 'no' ? 'no' : null;
+const STATE_LABEL = { found: 'Found', conditional: 'Found, on a plan', not_found: 'Not found', unreadable: 'Could not read', no_longer_found: 'No longer found' };
+const stateOf = v => v.state || (v.answer ? 'found' : 'not_found');
+const unreadable = a => (a.coverage && a.coverage.unreadable) || 0;
+const coverageNote = a => { const u = unreadable(a), g = (a.coverage && a.coverage.no_longer_found) || 0; const bits = []; if (u) bits.push(`${u} could not be read`); if (g) bits.push(`${g} no longer found`); return bits.length ? `<div class="covnote">${esc(bits.join(' · '))}</div>` : ''; };
 const pick = (v, list) => list.includes(v) ? v : null;
 function reviewsPanel(a){
   return `<section class="sec-block" id="reviews"><h2>What users say <span class="tag-ns">Not scored</span></h2>

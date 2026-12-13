@@ -34,10 +34,32 @@ th{color:var(--muted);font-weight:500}
 </head>
 <body><div class="wrap">
 <h1>Editor</h1>
-<div class="nav"><a href="#subs">Subscribers</a><a href="#pending">Pending stories</a><a href="#reports">Reports</a><a href="#jobs">Jobs named</a><a href="#help">Help requests</a><a href="#quotes">Quotes</a><a href="#partners-apps">Partners</a><a href="#claims">Claims</a><a href="#partners">Partner programs</a><a href="#next">Next publish</a><a href="#why">This week's list</a><a href="#rej">Rejected</a></div>
+<div class="nav"><a href="#five">Check the five</a><a href="#subs">Subscribers</a><a href="#pending">Pending stories</a><a href="#reports">Reports</a><a href="#jobs">Jobs named</a><a href="#help">Help requests</a><a href="#quotes">Quotes</a><a href="#partners-apps">Partners</a><a href="#claims">Claims</a><a href="#partners">Partner programs</a><a href="#next">Next publish</a><a href="#why">This week's list</a><a href="#rej">Rejected</a></div>
 <form class="key" id="f"><input class="k" id="k" type="password" placeholder="Admin key" autocomplete="off"><button type="submit">Load</button></form>
 <p class="msg" id="m"></p>
 <div id="out"></div>
+<h2 id="five">Before the issue goes out: read the five's evidence</h2>
+<p class="msg">Every quote behind the latest issue's picks, in one place. Read each against its page, tick it, and fix the pick or the note if a quote is wrong. Ticks are kept in this browser only.</p>
+<div id="fiveBox" class="msg">Loading…</div>
+<script>
+(async () => {
+  const [ag, iss] = await Promise.all([fetch('/agents.json').then(r => r.json()).catch(() => []), fetch('/issues.json').then(r => r.json()).catch(() => ({issues: []}))]);
+  const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const issue = (iss.issues || [])[0];
+  const box = document.getElementById('fiveBox');
+  if (!issue) { box.textContent = 'No issue in issues.json yet.'; return; }
+  const byId = Object.fromEntries(ag.map(a => [a.id, a]));
+  const ticks = JSON.parse(localStorage.getItem('five-ticks-' + issue.date) || '{}');
+  const LABEL = { conditional: 'found, on a plan', no_longer_found: 'no longer found', unreadable: 'could not read', not_found: 'not found' };
+  box.outerHTML = `<div id="fiveBox">${(issue.picks || []).map(p => { const a = byId[p.agent]; if (!a) return `<p class="msg">${esc(p.agent)} is not on the list any more.</p>`;
+    const found = Object.entries(a.checks || {}).filter(([k, v]) => v.answer);
+    const lost = Object.entries(a.checks || {}).filter(([k, v]) => !v.answer && v.state && v.state !== 'not_found');
+    return `<div class="card"><h3 style="margin:0 0 4px"><a href="/#agent-${esc(a.id)}">${esc(a.name)}</a> <span style="font-weight:400;color:var(--muted)">${a.score} of 12 found${a.coverage && a.coverage.unreadable ? ` · ${a.coverage.unreadable} could not be read` : ''}</span></h3><p style="margin:0 0 10px;color:var(--muted)">Note in the issue: ${esc(p.note)}</p>
+      <table><tr><th></th><th>check</th><th>quote</th><th>page</th></tr>${found.map(([k, v]) => `<tr><td><input type="checkbox" data-tick="${esc(a.id)}:${esc(k)}" ${ticks[a.id + ':' + k] ? 'checked' : ''}></td><td>${esc(k)}${v.state === 'conditional' ? ' <small>(on a plan)</small>' : ''}</td><td>“${esc(v.quote)}”</td><td><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(new URL(v.url).hostname.replace(/^www\./, ''))}${esc(new URL(v.url).pathname.slice(0, 40))}</a></td></tr>`).join('')}
+      ${lost.map(([k, v]) => `<tr style="opacity:.6"><td></td><td>${esc(k)}</td><td colspan="2">${esc(LABEL[v.state] || v.state)}${v.quote ? ` · was: “${esc(v.quote)}”` : ''}</td></tr>`).join('')}</table></div>`; }).join('')}</div>`;
+  document.getElementById('fiveBox').addEventListener('change', e => { const t = e.target.dataset.tick; if (!t) return; ticks[t] = e.target.checked; localStorage.setItem('five-ticks-' + issue.date, JSON.stringify(ticks)); });
+})();
+</script>
 <h2 id="next">Next publish: what Monday would change</h2>
 <div id="diff" class="msg">Loading…</div>
 <h2 id="why">This week's list: why each agent is in</h2>

@@ -16,7 +16,7 @@ Usage:
 Run it once a day (cron, GitHub Actions, etc.). Each run saves a snapshot in
 data/snapshots/, so star momentum becomes exact after 7 days of history.
 """
-import argparse, datetime as dt, html as htmllib, json, os, re, sys, time
+import argparse, datetime as dt, hashlib, html as htmllib, json, os, re, sys, time
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -24,7 +24,7 @@ from jobmap import jobs_for
 
 import requests
 
-RUBRIC_VERSION = "1.0"
+RUBRIC_VERSION = "1.1"  # 1.1: block-bounded quotes, evidence states, observation dates. Same 12 questions.
 UA = "AgentIndexBot/1.0 (+public evidence only; respects robots.txt)"
 TIMEOUT = 15
 OUT = Path(__file__).parent / "data"
@@ -619,11 +619,18 @@ SITE_PATHS = ["", "/pricing", "/security", "/trust", "/privacy", "/docs",
               "/customers", "/case-studies", "/changelog", "/partners", "/affiliates"]
 
 
+BLOCK_END = re.compile(r"(?i)</(p|li|h[1-6]|div|section|article|td|th|tr|dd|dt|blockquote|figcaption|summary)>|<br\s*/?>|<hr\s*/?>")
+
+
 def strip_html(html):
-    html = re.sub(r"(?is)<(script|style|noscript|svg).*?</\1>", " ", html)
+    """Page text with navigation, footers and controls removed, and ' | ' where a block
+    ends, so a quote never runs from one menu item into the next."""
+    html = re.sub(r"(?is)<(script|style|noscript|svg|nav|footer|aside|button|select|form|template).*?</\1>", " ", html)
+    html = BLOCK_END.sub(" | ", html)
     text = re.sub(r"(?s)<[^>]+>", " ", html)
     text = htmllib.unescape(text).replace("\xa0", " ")
-    return re.sub(r"\s+", " ", text).strip()
+    text = re.sub(r"\s+", " ", text)
+    return re.sub(r"(\s*\|\s*){2,}", " | ", text).strip(" |")
 
 
 def robots_allows(base, path):
@@ -703,7 +710,31 @@ def clean_quote(t):
     return re.sub(r"\s+", " ", t).strip()
 
 
-SENTENCE_END = re.compile(r"[.!?](?=\s|$)")
+SENTENCE_END = re.compile(r"[.!?](?=\s|$)|\|")
+
+
+def menu_like(t):
+    """True for a run of navigation labels: mostly Capitalised short words, or repeats."""
+    words = re.findall(r"[A-Za-z][A-Za-z'’-]*", t)
+    if len(words) < 8:
+        return False
+    caps = sum(1 for w in words if w[0].isupper())
+    repeats = len(words) - len({w.lower() for w in words})
+    return caps / len(words) > 0.6 or repeats / len(words) > 0.3
+
+
+def quote_quality(q):
+    """Higher is better: prose with a verb-ish length beats a label, labels beat menus."""
+    score = 0
+    if not menu_like(q):
+        score += 3
+    if re.search(r"[.!?]$", q.rstrip("…")):
+        score += 1
+    if 40 <= len(q) <= 300:
+        score += 1
+    if q.startswith("…") or q.endswith("…"):
+        score -= 1
+    return score
 
 
 def quote_around(text, s, e, pad=90, reach=150, cap=320):
@@ -729,6 +760,8 @@ def quote_around(text, s, e, pad=90, reach=150, cap=320):
         end = text.find(" ", e + pad, hi)
         end, tail = (end, "…") if end != -1 else (e + pad, "…")
     sentence_edge = bool(ends) or bool(m)
+    if end - start > 120 and menu_like(text[start:end]):   # a run of labels, not prose: keep it short
+        sentence_edge = False
     if not sentence_edge and end - start > 120:          # menu or badge text with no sentences: keep it short
         start = text.rfind(" ", max(0, s - 45), s) + 1 or max(0, s - 45)
         end = text.find(" ", e, min(len(text), e + 45))
@@ -752,18 +785,25 @@ def find(pages, pattern, kinds=None, negation_guard=True, accept=None):
     """First match on a public page. negation_guard skips matches like
     'no audit log'. accept(match_text) can reject a match (e.g. off-domain)."""
     rx = re.compile(pattern, re.I)
+    best = None
     for pg in pages:
         if kinds and pg["kind"] not in kinds:
             continue
-        for m in rx.finditer(pg["text"]):
+        for n, m in enumerate(rx.finditer(pg["text"])):
+            if n >= 8:                      # the first few matches on a page are enough to pick from
+                break
             before = pg["text"][max(0, m.start() - 60):m.start()]
             if negation_guard and NEGATION.search(before):
                 continue
             if accept and not accept(m.group(0)):
                 continue
             quote = clean_quote(quote_around(pg["text"], m.start(), m.end()))
-            return {"answer": True, "url": pg["url"], "quote": quote}
-    return None
+            q = quote_quality(quote)
+            if best is None or q > best[0]:
+                best = (q, {"answer": True, "url": pg["url"], "quote": quote})
+            if q >= 5:                      # a clean sentence; stop looking
+                return best[1]
+    return best[1] if best else None
 
 
 def root(host):
@@ -791,6 +831,58 @@ CHECKS = [
     ("audit_logs", "Control", "Audit logs or activity history?"),
     ("human_approval", "Control", "Human approval step before it acts?"),
 ]
+
+
+CONDITIONAL = re.compile(r"\b(enterprise|business|team|pro|premium|scale) (plan|tier|edition|customers?)\b|\badd-on\b|\bon request\b|\bcontact (us|sales)\b|\bupon request\b", re.I)
+
+# Evidence states. The score counts "found" (and "conditional", which is found with a plan
+# restriction in the quote). The others are not failures and the pages say so:
+#   found           a quote on a public page
+#   conditional     found, and the quote names a plan, tier or add-on
+#   not_found       the site was read and nothing matched
+#   no_longer_found it matched on an earlier run; the site was read and it does not now
+#   unreadable      nothing on the site could be read this run (blocked, down or empty)
+
+
+def with_states(checks, pages, prev):
+    readable = bool(pages)
+    out = {}
+    for k, v in checks.items():
+        old = (prev or {}).get(k) or {}
+        if v.get("answer"):
+            state = "conditional" if CONDITIONAL.search(v.get("quote") or "") else "found"
+            first = old.get("first_seen") if old.get("answer") else None
+            rec = {**v, "state": state, "first_seen": first or TODAY, "last_verified": TODAY}
+            if old.get("answer") and old.get("quote") and old.get("quote") != v.get("quote"):
+                rec["previous_quote"] = old["quote"]
+        else:
+            state = "not_found" if readable else "unreadable"
+            if readable and old.get("answer"):
+                state = "no_longer_found"
+            rec = {"answer": False, "url": old.get("url") if state == "no_longer_found" else None,
+                   "quote": old.get("quote") if state == "no_longer_found" else None, "state": state,
+                   "first_seen": old.get("first_seen"), "last_verified": old.get("last_verified")}
+        rec["last_attempted"] = TODAY
+        rec["rule"] = RUBRIC_VERSION
+        rec["hash"] = hashlib.sha1((rec.get("quote") or "").encode()).hexdigest()[:12] if rec.get("quote") else None
+        out[k] = rec
+    return out
+
+
+def load_previous():
+    """The published list's records by id, so first-seen dates and lost claims carry
+    forward. Records from before 1.1 have no dates; that run's date stands in."""
+    site = Path(__file__).parent / "site"
+    try:
+        prev = {a["id"]: a for a in json.loads((site / "agents.json").read_text())}
+        run_day = json.loads((site / "run.json").read_text()).get("run_at", "")[:10] or None
+    except (OSError, ValueError):
+        return {}
+    for a in prev.values():
+        for c in (a.get("checks") or {}).values():
+            if c.get("answer") and not c.get("first_seen"):
+                c["first_seen"] = run_day
+    return prev
 
 
 def run_checks(agent, pages):
@@ -937,6 +1029,7 @@ def main():
     min_sources = min(a.min_sources, max(1, len(live_sources)))
 
     snap7 = load_snapshot(7) or {}
+    previous = load_previous()
     rows = []
     for k, ag in agents.items():
         srcs = sorted({m["source"] for m in ag["mentions"]})
@@ -979,7 +1072,9 @@ def main():
         pages = collect_pages(ag)
         hit = next((h for h in (nefarious_hit(pg["text"][:6000]) for pg in pages if pg["kind"] in ("readme", "home", "product")) if h), None)
         if hit:
-            reject(ag["key"], f"safety: {hit.group(0).lower()} on its own page"); continue
+            # The matched words stay out of the public log: a rule matching is not a finding
+            # about the maker. The rule is public in this file; makers can write to correct it.
+            reject(ag["key"], "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it"); continue
         meta = ag.get("_meta") or {}
         own = " ".join([repo.get("name") or "", repo.get("description") or "", " ".join(repo.get("topics", [])),
                         meta.get("name", ""), meta.get("description", "")] +
@@ -991,7 +1086,11 @@ def main():
         if not job:
             reject(ag["key"], "names no job it does for someone", own); continue
         ag["_why"]["job"] = job
-        checks = run_checks(ag, pages)
+        agent_id = re.sub(r"[^a-z0-9]+", "-", ag["key"].split(":", 1)[1].lower()).strip("-")
+        checks = with_states(run_checks(ag, pages), pages, (previous.get(agent_id) or {}).get("checks"))
+        coverage = {"read": len(pages), "unreadable": sum(1 for c in checks.values() if c["state"] == "unreadable"),
+                    "not_found": sum(1 for c in checks.values() if c["state"] == "not_found"),
+                    "no_longer_found": sum(1 for c in checks.values() if c["state"] == "no_longer_found")}
         # A named mention (a hand-written listing first, then a marketplace entry) supplies the
         # name and description when the maker's own page is unreadable or says nothing useful.
         named = next((m for m in ag["mentions"] if m["source"] == "listed" and m.get("name")), None) \
@@ -1012,7 +1111,7 @@ def main():
                 reject(ag["key"], "its own homepage " + r, meta["description"]); continue
         blob = " ".join([desc, " ".join(repo.get("topics", []))])
         out.append({
-            "id": re.sub(r"[^a-z0-9]+", "-", ag["key"].split(":", 1)[1].lower()).strip("-"),
+            "id": agent_id,
             "name": name, "owner": repo.get("owner", {}).get("login"),
             "description": desc, "url": repo.get("homepage") or repo.get("html_url")
             or ag["mentions"][0]["url"],
@@ -1025,6 +1124,8 @@ def main():
             "mention_links": [{"source": m["source"], "title": m["title"], "url": m["url"],
                                "date": m["date"][:10]} for m in ag["mentions"]][:8],
             "pages_checked": [p["url"] for p in pages],
+            "page_hashes": {p["url"]: hashlib.sha1(p["text"].encode()).hexdigest()[:12] for p in pages},
+            "coverage": coverage,
             # Where the app directories list it, with the number each one publishes. Not scored.
             "marketplace_listings": listings,
             "users": top_usage,

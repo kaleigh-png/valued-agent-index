@@ -10,11 +10,11 @@
       "picks": [
         {
           "agent": "lindy-ai",
-          "note": "Passes 10 of 12 checks, the most on the list: public pricing, a free tier, docs, named customers, a security page and a certification, all on its own pages."
+          "note": "10 of 12 checks found, the most on the list: public pricing, a free tier, docs, named customers, a security page and a certification, all on its own pages."
         },
         {
           "agent": "clay-com",
-          "note": "Lead research and outreach for sales teams. Passes 8 of 12, with a measured result and a human approval step documented in public."
+          "note": "Lead research and outreach for sales teams. 8 of 12 found, with a measured result and a human approval step documented in public."
         },
         {
           "agent": "intercom-com",

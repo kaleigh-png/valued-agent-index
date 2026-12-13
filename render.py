@@ -117,6 +117,16 @@ def shell(cfg, *, title, description, path, body, stamp):
 """
 
 
+def coverage_line(a):
+    c = a.get("coverage") or {}
+    bits = []
+    if c.get("unreadable"):
+        bits.append(f"{c['unreadable']} could not be read because the site did not answer our reader")
+    if c.get("no_longer_found"):
+        bits.append(f"{c['no_longer_found']} matched on an earlier run and no longer do")
+    return (" " + "; ".join(bits) + ".") if bits else ""
+
+
 def product_page(a, run, jobs_by_id, cfg, stamp, n_total):
     meta = {c["id"]: c for c in run["checks"]}
     rows = []
@@ -130,14 +140,14 @@ def product_page(a, run, jobs_by_id, cfg, stamp, n_total):
     jobs = [jobs_by_id[j]["name"] for j in a.get("jobs") or [] if j in jobs_by_id]
     link = a.get("url") or a.get("repo_url") or ""
     title = f"{a['name']}: {a['description']}"
-    desc = f"{a['name']} passes {a['score']} of 12 public-evidence checks. {a['description']}. Rank {a['rank']} on this week's list of {n_total} AI products."
+    desc = f"{a['name']}: {a['score']} of 12 public-evidence checks found. {a['description']}. Rank {a['rank']} on this week's list of {n_total} AI products."
     body = f"""
 <div class="eyebrow">#{a['rank']} · {e(a.get('industry'))}</div>
 <h1>{e(a['name'])}</h1>
 <p class="lede">{e(a['description'])}</p>
 {"<p class='muted small'>Jobs: " + e(", ".join(jobs)) + "</p>" if jobs else ""}
 {"<p class='muted small'>Listed on " + " · ".join(f'<a href="{e(l["url"])}" rel="nofollow noopener">{e(l["marketplace"])}</a>' + (f' ({e(l["usage"]["text"])})' if l.get("usage") else "") for l in a.get("marketplace_listings") or []) + ". The numbers are what each directory publishes.</p>" if a.get("marketplace_listings") else ""}
-<p><strong>{a['score']} of 12</strong> checks passed. A Yes needs a quote from a public page; no evidence counts as No.</p>
+<p><strong>{a['score']} of 12</strong> checks found. Found means a quote on a public page.{coverage_line(a)}</p>
 <table>{''.join(rows)}</table>
 <p>{f'<a class="btn" href="{e(link)}" rel="noopener">Get it from the maker ›</a>' if link else ''}<a class="btn sec" href="/#agent-{e(a['id'])}">Rank history, reviews and sources ›</a></p>
 <h2>Why it is on the list</h2>

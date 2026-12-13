@@ -126,4 +126,21 @@ for given, want in COUNT_CASES:
 
 if failed:
     print("\n".join(failed)); sys.exit(1)
-print(f"gate ok: {len(AGENTS)+len(DEV_TOOLS)+len(NOT_AGENTS)+len(PRODUCT_URLS)+len(ARTICLE_URLS)+len(JOB_CASES)+len(VENDOR_CASES)+len(COUNT_CASES)} cases")
+
+# --- page text and quote cleanliness (1.1) ---------------------------------
+import html as _h; ns["htmllib"] = _h
+exec(src[src.index("BLOCK_END = "):src.index("def robots_allows(")], ns)
+exec(src[src.index("def clean_quote("):src.index("NEGATION = ")], ns)
+html = "<nav><a>Pricing</a><a>Security</a><a>Log in</a></nav><main><h1>Acme</h1><p>Acme never trains on your data.</p><p>SOC 2 Type II certified.</p></main><footer>© Acme</footer>"
+text = ns["strip_html"](html)
+assert "Log in" not in text and "©" not in text, text
+assert " | " in text, text
+assert ns["menu_like"]("Product Solutions Resources Company Pricing Log in Get a demo Start free trial Product") is True
+assert ns["menu_like"]("Fin has the reliability global enterprises depend on, and the certs you expect.") is False
+m = re.search(r"SOC 2 Type II", text)
+q = ns["quote_around"](text, m.start(), m.end())
+assert q.strip(" …") == "SOC 2 Type II certified.", q
+assert ns["quote_quality"]("Acme never trains on your data.") > ns["quote_quality"]("Product Solutions Resources Company Pricing Log in Get a demo Start free trial Product")
+n_extra = 7
+
+print(f"gate ok: {len(AGENTS)+len(DEV_TOOLS)+len(NOT_AGENTS)+len(PRODUCT_URLS)+len(ARTICLE_URLS)+len(JOB_CASES)+len(VENDOR_CASES)+len(COUNT_CASES)+n_extra} cases")
