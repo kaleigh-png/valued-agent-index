@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-13T18:14+00:00",
+ "run_at": "2026-12-13T19:39+00:00",
  "rejected": [
   {
    "key": "web:no-slop-ui.dev",
@@ -135,11 +135,6 @@
    "key": "web:stavros.io",
    "reason": "developer tooling (coding agents)",
    "text": "Show HN: Symphony \u2013 sandboxed coding agents you manage like tickets"
-  },
-  {
-   "key": "web:gitvolt.com",
-   "reason": "never calls itself an agent, assistant or copilot",
-   "text": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements"
   },
   {
    "key": "web:enterpilot.io",
@@ -1295,6 +1290,11 @@
    "key": "gh:cordum-io/cordum",
    "reason": "describes itself as a framework, not a worker",
    "text": "cordum The action firewall for AI agents. Enforce policy and human approval before risky tool calls, shell commands, wor"
+  },
+  {
+   "key": "gh:chainreactors/cyber-harness",
+   "reason": "describes itself as a harness, not a worker",
+   "text": "cyber-harness Cross-platform, single-binary agent harness for cybersecurity \u2014 composing auditable, distributed productio"
   },
   {
    "key": "gh:makson179/bello",
@@ -3007,14 +3007,14 @@
    "text": "muse4ai Muse4AI \u2014 open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) "
   },
   {
-   "key": "gh:appeeky/aso-skills",
-   "reason": "describes itself as a skills, not a worker",
-   "text": "aso-skills AI agent skills for App Store Optimization (ASO) and app marketing. Built for indie developers, app marketers"
-  },
-  {
    "key": "gh:illyism/seo-skills",
    "reason": "describes itself as a skills, not a worker",
    "text": "seo-skills 30 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex & AI agents: technical SEO roasts, Ahrefs"
+  },
+  {
+   "key": "gh:appeeky/aso-skills",
+   "reason": "describes itself as a skills, not a worker",
+   "text": "aso-skills AI agent skills for App Store Optimization (ASO) and app marketing. Built for indie developers, app marketers"
   },
   {
    "key": "gh:hashgraph-online/awesome-codex-plugins",
@@ -4042,6 +4042,11 @@
    "text": "     Show HN: Minimail \u2013 A Gmail client for multiple accounts and AI agents Show HN: Minimail \u2013 A Gmail client for multi"
   },
   {
+   "key": "web:air.security",
+   "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
+   "text": ""
+  },
+  {
    "key": "web:github.com",
    "reason": "names no job it does for someone",
    "text": "     Copilot Fusion Copilot Fusion Copilot Fusion"
@@ -4580,11 +4585,6 @@
    "key": "gh:vellum-ai/vellum-assistant",
    "reason": "names no job it does for someone",
    "text": "vellum-assistant An AI Assistant that\u2019s easy to setup, does your work 24/7, knows your preferences and gets better over "
-  },
-  {
-   "key": "gh:apeireth/apeireth",
-   "reason": "names no job it does for someone",
-   "text": "Apeireth Apeireth \u2014 a digital companion that grows with you. Pure Safe Rust AGI cognitive microkernel: memory that fades"
   },
   {
    "key": "gh:stevoisiak/stevos-ai-blocklist",
