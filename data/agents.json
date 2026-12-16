@@ -284,7 +284,7 @@
    "https://www.lindy.ai/affiliates"
   ],
   "page_hashes": {
-   "https://www.lindy.ai": "7fb6fe40298e",
+   "https://www.lindy.ai": "45c2877eb565",
    "https://www.lindy.ai/pricing": "ba6c6f6ed5db",
    "https://www.lindy.ai/security": "d62b5782aa90",
    "https://www.lindy.ai/trust": "5e74730d6573",
@@ -312,14 +312,15 @@
   "checks": {
    "pricing": {
     "answer": true,
-    "url": "https://www.lindy.ai",
-    "quote": "After that, plans start at $49.99 per user per month, and your whole team draws from one shared pool of credits.",
+    "url": "https://www.lindy.ai/pricing",
+    "quote": "After that, paid usage starts at $49.99 per user per month.",
     "state": "found",
     "first_seen": "2026-12-13",
     "last_verified": "2026-12-16",
+    "previous_quote": "After that, plans start at $49.99 per user per month, and your whole team draws from one shared pool of credits.",
     "last_attempted": "2026-12-16",
     "rule": "1.1",
-    "hash": "a59e20c3c9ba"
+    "hash": "5c3e4de5f0fe"
    },
    "free": {
     "answer": true,
@@ -378,14 +379,15 @@
    },
    "no_training": {
     "answer": true,
-    "url": "https://www.lindy.ai/pricing",
-    "quote": "Your data is encrypted, never sold, and never used to train models.",
+    "url": "https://www.lindy.ai",
+    "quote": "SOC 2 Type II, GDPR and PIPEDA, encrypted in transit and at rest, and never used to train models.",
     "state": "found",
     "first_seen": "2026-12-13",
     "last_verified": "2026-12-16",
+    "previous_quote": "Your data is encrypted, never sold, and never used to train models.",
     "last_attempted": "2026-12-16",
     "rule": "1.1",
-    "hash": "f9b792ea7b33"
+    "hash": "14a7b2d4aa79"
    },
    "security_page": {
     "answer": true,
@@ -401,13 +403,14 @@
    "certification": {
     "answer": true,
     "url": "https://www.lindy.ai",
-    "quote": "SOC 2 Type II, audited by Johanson Group.",
+    "quote": "SOC 2 Type II, GDPR and PIPEDA, encrypted in transit and at rest, and never used to train models.",
     "state": "found",
     "first_seen": "2026-12-13",
     "last_verified": "2026-12-16",
+    "previous_quote": "SOC 2 Type II, audited by Johanson Group.",
     "last_attempted": "2026-12-16",
     "rule": "1.1",
-    "hash": "31052a64f12d"
+    "hash": "14a7b2d4aa79"
    },
    "your_env": {
     "answer": false,
@@ -422,14 +425,15 @@
    },
    "audit_logs": {
     "answer": true,
-    "url": "https://www.lindy.ai",
-    "quote": "Enterprise adds SSO, audit logs, and HIPAA with a signed BAA.",
+    "url": "https://www.lindy.ai/pricing",
+    "quote": "Lindy is SOC 2 and GDPR compliant, and Enterprise adds SSO, audit logs, and HIPAA with a signed BAA.",
     "state": "found",
     "first_seen": "2026-12-13",
     "last_verified": "2026-12-16",
+    "previous_quote": "Enterprise adds SSO, audit logs, and HIPAA with a signed BAA.",
     "last_attempted": "2026-12-16",
     "rule": "1.1",
-    "hash": "bb71311e104f"
+    "hash": "7aa52fa4f7b5"
    },
    "human_approval": {
     "answer": true,
@@ -942,8 +946,8 @@
    "content"
   ],
   "type": "Agent",
-  "stars": 1256,
-  "star_gain_7d": 39,
+  "stars": 1259,
+  "star_gain_7d": 42,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -954,7 +958,7 @@
     "source": "github",
     "title": "warmbly/warmbly",
     "url": "https://github.com/warmbly/warmbly",
-    "date": "2026-12-14"
+    "date": "2026-12-16"
    }
   ],
   "pages_checked": [
@@ -968,10 +972,10 @@
   "page_hashes": {
    "https://github.com/warmbly/warmbly/blob/main/README.md": "d8521b5c7f05",
    "https://warmbly.com": "b28c30472955",
-   "https://warmbly.com/pricing": "0683116975d4",
+   "https://warmbly.com/pricing": "d9f89e4d26a6",
    "https://warmbly.com/trust": "77ae9ffad1ee",
    "https://warmbly.com/privacy": "b42e62cee391",
-   "https://warmbly.com/changelog": "e7c4ac3f028c"
+   "https://warmbly.com/changelog": "1c1118f73eb5"
   },
   "coverage": {
    "read": 6,
@@ -1046,13 +1050,14 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/warmbly/warmbly",
-    "quote": "Last code push 2026-12-14",
+    "quote": "Last code push 2026-12-16",
     "state": "found",
     "first_seen": "2026-12-13",
     "last_verified": "2026-12-16",
+    "previous_quote": "Last code push 2026-12-14",
     "last_attempted": "2026-12-16",
     "rule": "1.1",
-    "hash": "7d26b2a895ae"
+    "hash": "ad7313caf6ee"
    },
    "no_training": {
     "answer": true,
@@ -2152,7 +2157,7 @@
   ],
   "page_hashes": {
    "https://granola.so": "de2311797770",
-   "https://granola.so/pricing": "390e9ea5d9e8",
+   "https://granola.so/pricing": "0d173e54204a",
    "https://granola.so/security": "912dca7b3d6d",
    "https://granola.so/privacy": "ffdbbbd31adf",
    "https://granola.so/docs": "0421b752397e",
@@ -3513,8 +3518,8 @@
    "home-money"
   ],
   "type": "Agent",
-  "stars": 15820,
-  "star_gain_7d": 915,
+  "stars": 15851,
+  "star_gain_7d": 912,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -3537,7 +3542,7 @@
   ],
   "page_hashes": {
    "https://github.com/CopilotKit/OpenBot/blob/main/README.md": "d1fccc67a77a",
-   "https://open.bot": "3bddbaa22e4a",
+   "https://open.bot": "81a70f905d7e",
    "https://open.bot/pricing": "bc0fb3862bd4",
    "https://open.bot/docs": "c14f0970a851",
    "https://open.bot/changelog": "b35d8618c436"
@@ -3746,8 +3751,8 @@
    "assistant"
   ],
   "type": "Agent",
-  "stars": 5895,
-  "star_gain_7d": 15,
+  "stars": 5897,
+  "star_gain_7d": 17,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -3758,7 +3763,7 @@
     "source": "github",
     "title": "ForeactLabs/OpenExecutive",
     "url": "https://github.com/ForeactLabs/OpenExecutive",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    }
   ],
   "pages_checked": [
@@ -3777,7 +3782,7 @@
    "https://openexecutive.ai/affiliates"
   ],
   "page_hashes": {
-   "https://github.com/ForeactLabs/OpenExecutive/blob/main/README.md": "7e4ae2fa7c1e",
+   "https://github.com/ForeactLabs/OpenExecutive/blob/main/README.md": "1b2a2afd02a7",
    "https://github.com/ForeactLabs/OpenExecutive/blob/main/SECURITY.md": "ab0f77405611",
    "https://openexecutive.ai": "ad973d95eb7c",
    "https://openexecutive.ai/pricing": "1eb24ce4f430",
@@ -3866,14 +3871,14 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/ForeactLabs/OpenExecutive",
-    "quote": "Last code push 2026-12-15",
+    "quote": "Last code push 2026-12-16",
     "state": "found",
     "first_seen": "2026-12-13",
     "last_verified": "2026-12-16",
     "previous_quote": "Last code push 2026-12-14",
     "last_attempted": "2026-12-16",
     "rule": "1.1",
-    "hash": "ab4215d600d7"
+    "hash": "ad7313caf6ee"
    },
    "no_training": {
     "answer": true,
@@ -4054,14 +4059,14 @@
     "url": "https://workspace.google.com/marketplace/app/ai_for_google_calendar_reclaimai/950518663892",
     "usage": {
      "metric": "users",
-     "n": 1129104,
+     "n": 1128933,
      "text": "1M+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 1129104,
+   "n": 1128933,
    "text": "1M+ users"
   },
   "why": {
@@ -4756,11 +4761,11 @@
   "page_hashes": {
    "https://www.intercom.com/fin": "b8be3add6780",
    "https://www.intercom.com": "3828e8dc8331",
-   "https://www.intercom.com/pricing": "62c01a57c7ca",
+   "https://www.intercom.com/pricing": "c5e5191e7c27",
    "https://www.intercom.com/security": "113dc0c941de",
    "https://www.intercom.com/privacy": "9a4ca33173f5",
    "https://www.intercom.com/docs": "c152bcf1da54",
-   "https://www.intercom.com/customers": "5edcdcd0a596",
+   "https://www.intercom.com/customers": "308a1cea0b6a",
    "https://www.intercom.com/partners": "00d6160bfbb6",
    "https://www.intercom.com/affiliates": "00d6160bfbb6"
   },
@@ -5201,7 +5206,7 @@
    "https://instafill.ai/case-studies"
   ],
   "page_hashes": {
-   "https://instafill.ai": "92e78058dc7b",
+   "https://instafill.ai": "81f64cf5d4a3",
    "https://instafill.ai/pricing": "a51e166e46fd",
    "https://instafill.ai/security": "27b8f07ce6f0",
    "https://instafill.ai/docs": "d35004fc2769",
@@ -5680,14 +5685,14 @@
     "url": "https://workspace.google.com/marketplace/app/plus_ai_for_google_slides_and_docs/214277172452",
     "usage": {
      "metric": "users",
-     "n": 1885137,
+     "n": 1885931,
      "text": "1M+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 1885137,
+   "n": 1885931,
    "text": "1M+ users"
   },
   "why": {
@@ -6316,6 +6321,236 @@
   "rank": 27
  },
  {
+  "id": "n8n-io-nod",
+  "name": "nod",
+  "owner": "n8n-io",
+  "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+  "url": "https://nod.n8n.io/",
+  "repo_url": "https://github.com/n8n-io/nod",
+  "license": "Apache-2.0",
+  "industry": "Finance",
+  "jobs": [
+   "assistant",
+   "invoices"
+  ],
+  "type": "Agent",
+  "stars": 7616,
+  "star_gain_7d": 347,
+  "momentum_basis": "measured",
+  "sources": [
+   "github"
+  ],
+  "mentions_14d": 1,
+  "mention_links": [
+   {
+    "source": "github",
+    "title": "n8n-io/nod",
+    "url": "https://github.com/n8n-io/nod",
+    "date": "2026-12-16"
+   }
+  ],
+  "pages_checked": [
+   "https://github.com/n8n-io/nod/blob/main/README.md",
+   "https://github.com/n8n-io/nod/blob/main/SECURITY.md",
+   "https://nod.n8n.io",
+   "https://nod.n8n.io/docs"
+  ],
+  "page_hashes": {
+   "https://github.com/n8n-io/nod/blob/main/README.md": "1a82573e9438",
+   "https://github.com/n8n-io/nod/blob/main/SECURITY.md": "545fed4df158",
+   "https://nod.n8n.io": "e6d55b1bbafd",
+   "https://nod.n8n.io/docs": "6bdf98a8d158"
+  },
+  "coverage": {
+   "read": 4,
+   "unreadable": 0,
+   "not_found": 5,
+   "no_longer_found": 0
+  },
+  "marketplace_listings": [],
+  "users": null,
+  "why": {
+   "kind": "GitHub repo",
+   "matched": "agent",
+   "topics": [
+    "agents",
+    "ai-agent",
+    "personal-agent"
+   ],
+   "job": "personal agent"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "free": {
+    "answer": true,
+    "url": "https://github.com/n8n-io/nod",
+    "quote": "Open-source license: APACHE-2.0 (free to use)",
+    "state": "found",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "074353518b1b"
+   },
+   "docs": {
+    "answer": true,
+    "url": "https://github.com/n8n-io/nod/blob/main/README.md",
+    "quote": "A scheduled price check reports a change from $1,200 to $1,500.](docs/src/assets/readme/price-watch.webp)](https://nod.n8n.io/docs/use/schedules/) It checks a page on your schedule and tells you only when something changes.",
+    "state": "found",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "a5169ff2f054"
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "result": {
+    "answer": true,
+    "url": "https://nod.n8n.io",
+    "quote": "Ready to chat in seconds, with 37% less memory on 8 GB laptops.",
+    "state": "found",
+    "first_seen": "2026-12-16",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "9e4c238e5502"
+   },
+   "updated": {
+    "answer": true,
+    "url": "https://github.com/n8n-io/nod",
+    "quote": "Last code push 2026-12-16",
+    "state": "found",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-16",
+    "previous_quote": "Last code push 2026-12-14",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "ad7313caf6ee"
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://github.com/n8n-io/nod/blob/main/SECURITY.md",
+    "quote": "Public security page / policy",
+    "state": "found",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "a417d5133163"
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "your_env": {
+    "answer": true,
+    "url": "https://github.com/n8n-io/nod/blob/main/README.md",
+    "quote": "server](https://nod.n8n.io/docs/deploy/self-host/)",
+    "state": "found",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "53913551238c"
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "human_approval": {
+    "answer": true,
+    "url": "https://nod.n8n.io",
+    "quote": "Approve each one",
+    "state": "found",
+    "first_seen": "2026-12-16",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "d053420f847e"
+   }
+  },
+  "score": 7,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://github.com/n8n-io/nod/blob/main/README.md",
+    "quote": "A hosted version is next on the list."
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "MCP server",
+    "n8n",
+    "Docker",
+    "REST API"
+   ],
+   "self_host": true,
+   "open_source": true,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 28
+ },
+ {
   "id": "hkuds-vibe-trading",
   "name": "Vibe-Trading",
   "owner": "HKUDS",
@@ -6330,8 +6565,8 @@
    "household"
   ],
   "type": "Agent",
-  "stars": 40099,
-  "star_gain_7d": 214,
+  "stars": 40122,
+  "star_gain_7d": 237,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -6342,7 +6577,7 @@
     "source": "github",
     "title": "HKUDS/Vibe-Trading",
     "url": "https://github.com/HKUDS/Vibe-Trading",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    }
   ],
   "pages_checked": [
@@ -6352,7 +6587,7 @@
    "https://vibetrading.wiki/docs"
   ],
   "page_hashes": {
-   "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md": "cc1dca64eb0e",
+   "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md": "a25e819aae42",
    "https://github.com/HKUDS/Vibe-Trading/blob/main/SECURITY.md": "e0d79d883f69",
    "https://vibetrading.wiki": "b13c8be52e88",
    "https://vibetrading.wiki/docs": "495a00530fdd"
@@ -6433,14 +6668,14 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/HKUDS/Vibe-Trading",
-    "quote": "Last code push 2026-12-15",
+    "quote": "Last code push 2026-12-16",
     "state": "found",
     "first_seen": "2026-12-13",
     "last_verified": "2026-12-16",
     "previous_quote": "Last code push 2026-12-14",
     "last_attempted": "2026-12-16",
     "rule": "1.1",
-    "hash": "ab4215d600d7"
+    "hash": "ad7313caf6ee"
    },
    "no_training": {
     "answer": false,
@@ -6478,13 +6713,14 @@
    "your_env": {
     "answer": true,
     "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md",
-    "quote": "Self-hosting on an always-on server lets submitted jobs continue after the client disconnects.",
+    "quote": "docker compose up --build The PyPI package includes the CLI, API and MCP server.",
     "state": "found",
     "first_seen": "2026-12-13",
     "last_verified": "2026-12-16",
+    "previous_quote": "Self-hosting on an always-on server lets submitted jobs continue after the client disconnects.",
     "last_attempted": "2026-12-16",
     "rule": "1.1",
-    "hash": "54f65647e007"
+    "hash": "8d58fe6ae14b"
    },
    "audit_logs": {
     "answer": true,
@@ -6545,7 +6781,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 28
+  "rank": 29
  },
  {
   "id": "db-aeon-joshu-oss",
@@ -6588,7 +6824,7 @@
    "https://www.joshu.me": "38252325febc",
    "https://www.joshu.me/security": "768850cff78d",
    "https://www.joshu.me/privacy": "f26d28271539",
-   "https://www.joshu.me/docs": "db98e9c8b0b4",
+   "https://www.joshu.me/docs": "afd6ebb2e885",
    "https://www.joshu.me/affiliates": "4fed69152858"
   },
   "coverage": {
@@ -6773,7 +7009,7 @@
    "url": "https://www.joshu.me/affiliates",
    "quote": "Connect Stripe from the Affiliate program panel on your Joshu page ."
   },
-  "rank": 29
+  "rank": 30
  },
  {
   "id": "cradl-ai",
@@ -7005,7 +7241,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 30
+  "rank": 31
  },
  {
   "id": "decagon-ai",
@@ -7228,7 +7464,7 @@
    "url": "https://decagon.ai/partners",
    "quote": "Become a partner"
   },
-  "rank": 31
+  "rank": 32
  },
  {
   "id": "digiparser-com",
@@ -7461,7 +7697,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 32
+  "rank": 33
  },
  {
   "id": "hedy-bot",
@@ -7692,7 +7928,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 33
+  "rank": 34
  },
  {
   "id": "laxis-com",
@@ -7920,7 +8156,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 34
+  "rank": 35
  },
  {
   "id": "leena-ai",
@@ -8139,7 +8375,7 @@
    "url": "https://leena.ai/partners",
    "quote": "Leena AI Partner Program"
   },
-  "rank": 35
+  "rank": 36
  },
  {
   "id": "usemotion-com",
@@ -8360,7 +8596,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 36
+  "rank": 37
  },
  {
   "id": "salescloser-ai",
@@ -8591,7 +8827,7 @@
    "url": "https://salescloser.ai/pricing",
    "quote": "Ask about our partner program."
   },
-  "rank": 37
+  "rank": 38
  },
  {
   "id": "salesforce-com",
@@ -8635,7 +8871,7 @@
   ],
   "page_hashes": {
    "https://www.salesforce.com/agentforce/": "9811878c182a",
-   "https://www.salesforce.com": "071d92ef6c81",
+   "https://www.salesforce.com": "bec30e92f89c",
    "https://www.salesforce.com/pricing": "3491a10fd572",
    "https://www.salesforce.com/security": "6bdd316f96f9",
    "https://www.salesforce.com/trust": "1e3e669d9221",
@@ -8826,7 +9062,7 @@
    "url": "https://www.salesforce.com/partners",
    "quote": "Become a Partner"
   },
-  "rank": 38
+  "rank": 39
  },
  {
   "id": "sembly-ai",
@@ -9056,7 +9292,7 @@
    "url": "https://www.sembly.ai",
    "quote": "About Us Blog Webinars Affiliate Program Reseller Program Trust Center Help Center"
   },
-  "rank": 39
+  "rank": 40
  },
  {
   "id": "maestrolabs-com",
@@ -9095,11 +9331,11 @@
    "https://www.maestrolabs.com/affiliates"
   ],
   "page_hashes": {
-   "https://www.maestrolabs.com": "404eddb4467a",
-   "https://www.maestrolabs.com/pricing": "aa2f66bf4dc1",
-   "https://www.maestrolabs.com/security": "b34bf4c1d2fe",
-   "https://www.maestrolabs.com/privacy": "e54c76b54e97",
-   "https://www.maestrolabs.com/affiliates": "404eddb4467a"
+   "https://www.maestrolabs.com": "48f865ff6d3e",
+   "https://www.maestrolabs.com/pricing": "cbf311c2bc98",
+   "https://www.maestrolabs.com/security": "4cec2b4c8fc2",
+   "https://www.maestrolabs.com/privacy": "c21d01eb6783",
+   "https://www.maestrolabs.com/affiliates": "48f865ff6d3e"
   },
   "coverage": {
    "read": 5,
@@ -9135,14 +9371,15 @@
    },
    "free": {
     "answer": true,
-    "url": "https://www.maestrolabs.com/pricing",
-    "quote": "Every paid plan starts with a free trial.",
+    "url": "https://www.maestrolabs.com",
+    "quote": "Both products have a free plan, and every paid plan starts with a 14-day free trial.",
     "state": "found",
     "first_seen": "2026-12-13",
     "last_verified": "2026-12-16",
+    "previous_quote": "Every paid plan starts with a free trial.",
     "last_attempted": "2026-12-16",
     "rule": "1.1",
-    "hash": "2f6cac9cdaae"
+    "hash": "934da603e6bc"
    },
    "docs": {
     "answer": false,
@@ -9212,14 +9449,15 @@
    },
    "certification": {
     "answer": true,
-    "url": "https://www.maestrolabs.com",
-    "quote": "Maestro Labs is SOC 2 Type II, GDPR compliant, HIPAA compliant (BAA on request), and attested by Microsoft and Google.",
-    "state": "conditional",
+    "url": "https://www.maestrolabs.com/security",
+    "quote": "Regular security audits, SOC 2 Type II certification, and penetration testing.",
+    "state": "found",
     "first_seen": "2026-12-13",
     "last_verified": "2026-12-16",
+    "previous_quote": "Maestro Labs is SOC 2 Type II, GDPR compliant, HIPAA compliant (BAA on request), and attested by Microsoft and Google.",
     "last_attempted": "2026-12-16",
     "rule": "1.1",
-    "hash": "c95ee2ac117f"
+    "hash": "a5cdaae68599"
    },
    "your_env": {
     "answer": false,
@@ -9275,7 +9513,9 @@
    "marketplaces": [
     "Zapier"
    ],
-   "bring_your_own": [],
+   "bring_your_own": [
+    "Cursor"
+   ],
    "self_host": false,
    "open_source": false,
    "listed_managers": [],
@@ -9286,7 +9526,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 40
+  "rank": 41
  },
  {
   "id": "tldv-io",
@@ -9515,7 +9755,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 41
+  "rank": 42
  },
  {
   "id": "whatflow-io",
@@ -9761,7 +10001,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 42
+  "rank": 43
  },
  {
   "id": "tnt-likely-panwatch",
@@ -9776,8 +10016,8 @@
    "markets"
   ],
   "type": "Agent",
-  "stars": 2686,
-  "star_gain_7d": 24,
+  "stars": 2689,
+  "star_gain_7d": 27,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -9987,7 +10227,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 43
+  "rank": 44
  },
  {
   "id": "ibuilder-massing",
@@ -10016,7 +10256,7 @@
     "source": "github",
     "title": "ibuilder/massing",
     "url": "https://github.com/ibuilder/massing",
-    "date": "2026-12-11"
+    "date": "2026-12-16"
    }
   ],
   "pages_checked": [
@@ -10102,13 +10342,14 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/ibuilder/massing",
-    "quote": "Last code push 2026-12-11",
+    "quote": "Last code push 2026-12-16",
     "state": "found",
     "first_seen": "2026-12-13",
     "last_verified": "2026-12-16",
+    "previous_quote": "Last code push 2026-12-11",
     "last_attempted": "2026-12-16",
     "rule": "1.1",
-    "hash": "282ee9a79a4d"
+    "hash": "ad7313caf6ee"
    },
    "no_training": {
     "answer": false,
@@ -10212,7 +10453,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 44
+  "rank": 45
  },
  {
   "id": "melgarafael-deskcommcrm",
@@ -10227,8 +10468,8 @@
    "crm"
   ],
   "type": "Agent",
-  "stars": 5754,
-  "star_gain_7d": 42,
+  "stars": 5759,
+  "star_gain_7d": 47,
   "momentum_basis": "measured",
   "sources": [
    "github",
@@ -10284,8 +10525,8 @@
   "page_hashes": {
    "https://github.com/melgarafael/DeskcommCRM/blob/main/README.md": "f430c88af65d",
    "https://github.com/melgarafael/DeskcommCRM/blob/main/SECURITY.md": "d38de5bd26ac",
-   "https://deskcomm.com.br": "a085cca92e8f",
-   "https://deskcomm.com.br/changelog": "bbc47d92d606"
+   "https://deskcomm.com.br": "130dc1f7d38b",
+   "https://deskcomm.com.br/changelog": "8f9ecbaf47d0"
   },
   "coverage": {
    "read": 4,
@@ -10299,7 +10540,7 @@
     "url": "https://workspace.google.com/marketplace/app/gocase_freight_rules_agent/776582344154",
     "usage": {
      "metric": "users",
-     "n": 1251,
+     "n": 1256,
      "text": "1K+ users"
     }
    },
@@ -10311,7 +10552,7 @@
   ],
   "users": {
    "metric": "users",
-   "n": 1251,
+   "n": 1256,
    "text": "1K+ users"
   },
   "why": {
@@ -10497,7 +10738,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 45
+  "rank": 46
  },
  {
   "id": "copy-ai",
@@ -10737,7 +10978,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 46
+  "rank": 47
  },
  {
   "id": "otter-ai",
@@ -10991,7 +11232,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 47
+  "rank": 48
  },
  {
   "id": "agentmatica-com",
@@ -11227,7 +11468,7 @@
    "url": "https://agentmatica.com/privacy",
    "quote": "Affonso : affiliate program management and referral attribution."
   },
-  "rank": 48
+  "rank": 49
  },
  {
   "id": "aiassistworks-com",
@@ -11295,14 +11536,14 @@
     "url": "https://workspace.google.com/marketplace/app/aiassistworks_ai_for_sheets_docs_slides/667105635531",
     "usage": {
      "metric": "users",
-     "n": 83027,
+     "n": 83057,
      "text": "83K+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 83027,
+   "n": 83057,
    "text": "83K+ users"
   },
   "why": {
@@ -11476,7 +11717,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 49
+  "rank": 50
  },
  {
   "id": "alttext-ai",
@@ -11710,7 +11951,7 @@
    "url": "https://alttext.ai/partners",
    "quote": "The partner program is for businesses that serve multiple clients \u2014 agencies, platforms, and multi-property teams."
   },
-  "rank": 50
+  "rank": 51
  },
  {
   "id": "avoma-com",
@@ -11937,7 +12178,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 51
+  "rank": 52
  },
  {
   "id": "clari-com",
@@ -12171,7 +12412,243 @@
    "url": null,
    "quote": null
   },
-  "rank": 52
+  "rank": 53
+ },
+ {
+  "id": "contactsflow-ai",
+  "name": "Contacts AI Auto-Updater by ContactsFlow\u2122",
+  "owner": null,
+  "description": "AI-based add-on that detects new contacts and the contact changes in Gmail\u2122 and auto-updates your Google Contacts\u2122 instantly. Add notes and share contacts with your team, right from your inbox.",
+  "url": "https://www.contactsflow.ai",
+  "repo_url": null,
+  "license": null,
+  "industry": "General purpose",
+  "jobs": [
+   "inbox-calendar"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "google-workspace"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "google-workspace",
+    "title": "Contacts AI Auto-Updater by ContactsFlow\u2122: AI-based add-on that detects new contacts and the contact changes in Gmail\u2122 and auto-updates your Google Contacts\u2122 instantly. Add notes and share contacts with your team, right from your inbox.",
+    "url": "https://www.contactsflow.ai",
+    "date": "2026-12-16"
+   }
+  ],
+  "pages_checked": [
+   "https://www.contactsflow.ai",
+   "https://www.contactsflow.ai/pricing",
+   "https://www.contactsflow.ai/partners"
+  ],
+  "page_hashes": {
+   "https://www.contactsflow.ai": "dd8de836a263",
+   "https://www.contactsflow.ai/pricing": "c4bd74dcd798",
+   "https://www.contactsflow.ai/partners": "8b2a9cbf5398"
+  },
+  "coverage": {
+   "read": 3,
+   "unreadable": 0,
+   "not_found": 7,
+   "no_longer_found": 0
+  },
+  "marketplace_listings": [
+   {
+    "marketplace": "Google Workspace Marketplace",
+    "url": "https://workspace.google.com/marketplace/app/contacts_ai_autoupdater_by_contactsflow/411072400724",
+    "usage": {
+     "metric": "users",
+     "n": 310768,
+     "text": "310K+ users"
+    }
+   }
+  ],
+  "users": {
+   "metric": "users",
+   "n": 310768,
+   "text": "310K+ users"
+  },
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "inbox"
+  },
+  "checks": {
+   "pricing": {
+    "answer": true,
+    "url": "https://www.contactsflow.ai/pricing",
+    "quote": "$ 2.49 /user/mo",
+    "state": "found",
+    "first_seen": "2026-12-16",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "2177c6a4150d"
+   },
+   "free": {
+    "answer": true,
+    "url": "https://www.contactsflow.ai",
+    "quote": "Sign In Book a demo Get it - free forever",
+    "state": "found",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-16",
+    "previous_quote": "And you can try it for free.",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "275db7cae9ff"
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "no_training": {
+    "answer": true,
+    "url": "https://www.contactsflow.ai",
+    "quote": "Certified GDPR and SOC-2 compliance, we will never use your data.",
+    "state": "found",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "3a4aba883171"
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "your_env": {
+    "answer": true,
+    "url": "https://www.contactsflow.ai",
+    "quote": "Host ContactsFlow\u2122 on your own servers or any certified cloud (EU, US, etc.).",
+    "state": "found",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-16",
+    "previous_quote": "Host ContactsFlow\u00e2\u0084\u00a2 on your own servers or any certified cloud (EU, US, etc.).",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "b5df393b8063"
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://www.contactsflow.ai",
+    "quote": "Granular admin control and audit logging",
+    "state": "found",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "587eef8e622a"
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   }
+  },
+  "score": 5,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://www.contactsflow.ai/partners",
+    "quote": "The ContactsFlow\u2122 partnership program is designed to help you close more Google Workspace deals, increase your Google reseller margin and avoid losing customers to competitors."
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [
+    "Google Workspace Marketplace",
+    "Zapier"
+   ],
+   "bring_your_own": [],
+   "self_host": true,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.contactsflow.ai/partners",
+   "quote": "WHY THE PARTNER PROGRAM ?"
+  },
+  "rank": 54
  },
  {
   "id": "deepl-com",
@@ -12398,7 +12875,7 @@
    "url": "https://www.deepl.com/privacy",
    "quote": "DeepL uses a Partner Relationship Management (PRM) platform to administer its Partner Program, which includes resellers, distributors and other strategic partners."
   },
-  "rank": 53
+  "rank": 55
  },
  {
   "id": "digits-com",
@@ -12623,7 +13100,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 54
+  "rank": 56
  },
  {
   "id": "dsers-com",
@@ -12692,8 +13169,8 @@
     "url": "https://apps.shopify.com/dsers",
     "usage": {
      "metric": "reviews",
-     "n": 6366,
-     "text": "6366 reviews, 5.0 of 5"
+     "n": 6365,
+     "text": "6365 reviews, 5.0 of 5"
     }
    }
   ],
@@ -12869,7 +13346,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 55
+  "rank": 57
  },
  {
   "id": "eightfold-ai",
@@ -13090,7 +13567,7 @@
    "url": "https://eightfold.ai/partners",
    "quote": "Become a partner"
   },
-  "rank": 56
+  "rank": 58
  },
  {
   "id": "getbeverly-ai",
@@ -13319,7 +13796,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 57
+  "rank": 59
  },
  {
   "id": "gong-io",
@@ -13540,7 +14017,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 58
+  "rank": 60
  },
  {
   "id": "harvey-ai",
@@ -13765,7 +14242,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 59
+  "rank": 61
  },
  {
   "id": "ironcladapp-com",
@@ -14000,7 +14477,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 60
+  "rank": 62
  },
  {
   "id": "jambo-contact",
@@ -14242,7 +14719,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 61
+  "rank": 63
  },
  {
   "id": "leadwinner-ai",
@@ -14472,7 +14949,7 @@
    "url": "https://leadwinner.ai/privacy",
    "quote": "We run a Partner Program in which independent partners earn a commission when a business they refer becomes a paying customer."
   },
-  "rank": 62
+  "rank": 64
  },
  {
   "id": "outreach-io",
@@ -14699,7 +15176,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 63
+  "rank": 65
  },
  {
   "id": "pitchit-ai",
@@ -14929,7 +15406,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 64
+  "rank": 66
  },
  {
   "id": "setsmart-io",
@@ -14968,7 +15445,7 @@
    "https://setsmart.io/affiliates"
   ],
   "page_hashes": {
-   "https://setsmart.io": "2409a51cea00",
+   "https://setsmart.io": "d41c1d5a0535",
    "https://setsmart.io/pricing": "db99108930db",
    "https://setsmart.io/privacy": "ddc7fc413ccf",
    "https://setsmart.io/case-studies": "4b3aeedf0f90",
@@ -15163,7 +15640,7 @@
    "url": "https://setsmart.io/affiliates",
    "quote": "Become an affiliate Get resources"
   },
-  "rank": 65
+  "rank": 67
  },
  {
   "id": "spellbook-legal",
@@ -15384,7 +15861,7 @@
    "url": "https://www.spellbook.legal/partners",
    "quote": "The Spellbook Partner Program brings together consultants, technology providers, legal communities, bar associations and law schools who help legal teams adopt AI for contract drafting, review and management."
   },
-  "rank": 66
+  "rank": 68
  },
  {
   "id": "spinach-io",
@@ -15613,7 +16090,248 @@
    "url": null,
    "quote": null
   },
-  "rank": 67
+  "rank": 69
+ },
+ {
+  "id": "weglot-com",
+  "name": "Weglot: AI Translation & SEO",
+  "owner": null,
+  "description": "Weglot lets you launch a multilingual eCommerce store in under 5 minutes. Start with automatically-generated AI-powered translations (DeepL, Goog...",
+  "url": "https://weglot.com/pricing",
+  "repo_url": null,
+  "license": null,
+  "industry": "E-commerce",
+  "jobs": [
+   "content"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "shopify"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "shopify",
+    "title": "Weglot: AI Translation & SEO: Weglot lets you launch a multilingual eCommerce store in under 5 minutes. Start with automatically-generated AI-powered translations (DeepL, Goog...",
+    "url": "https://weglot.com/pricing",
+    "date": "2026-12-16"
+   }
+  ],
+  "pages_checked": [
+   "https://weglot.com/pricing",
+   "https://weglot.com",
+   "https://weglot.com/pricing",
+   "https://weglot.com/security",
+   "https://weglot.com/privacy",
+   "https://weglot.com/docs",
+   "https://weglot.com/customers",
+   "https://weglot.com/partners"
+  ],
+  "page_hashes": {
+   "https://weglot.com/pricing": "741dafe31186",
+   "https://weglot.com": "1072401e5b15",
+   "https://weglot.com/security": "5dad23cb9d8f",
+   "https://weglot.com/privacy": "9f18434ba2ca",
+   "https://weglot.com/docs": "e2fe453ddfa9",
+   "https://weglot.com/customers": "9e8d0a002529",
+   "https://weglot.com/partners": "6004b99aad2c"
+  },
+  "coverage": {
+   "read": 8,
+   "unreadable": 0,
+   "not_found": 7,
+   "no_longer_found": 0
+  },
+  "marketplace_listings": [
+   {
+    "marketplace": "Shopify App Store",
+    "url": "https://apps.shopify.com/weglot",
+    "usage": {
+     "metric": "reviews",
+     "n": 703,
+     "text": "703 reviews, 4.5 of 5"
+    }
+   }
+  ],
+  "users": null,
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "translation"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "free": {
+    "answer": true,
+    "url": "https://weglot.com/pricing",
+    "quote": "What happens after my 14-day free trial?",
+    "state": "found",
+    "first_seen": "2026-12-16",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "fac8b03a9631"
+   },
+   "docs": {
+    "answer": true,
+    "url": "https://weglot.com/docs",
+    "quote": "Public documentation page",
+    "state": "found",
+    "first_seen": "2026-12-16",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "06c7e19b639f"
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://weglot.com",
+    "quote": "Case Study",
+    "state": "found",
+    "first_seen": "2026-12-16",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "81a05566b389"
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://weglot.com/security",
+    "quote": "Public security page / policy",
+    "state": "found",
+    "first_seen": "2026-12-16",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "a417d5133163"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://weglot.com/security",
+    "quote": "SOC 2 Type 2",
+    "state": "found",
+    "first_seen": "2026-12-16",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "ebf81d0c3af6"
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   }
+  },
+  "score": 5,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://weglot.com/partners",
+    "quote": "What are the benefits of joining Weglot's partner program?"
+   },
+   "referral_program": {
+    "answer": true,
+    "url": "https://weglot.com/privacy",
+    "quote": "We have set up an affiliate program, through which publishers of sites and applications can commit to advertise our services on their sites and applications."
+   },
+   "hosted_by_maker": {
+    "answer": true,
+    "url": "https://weglot.com/pricing",
+    "quote": "Get started free"
+   },
+   "marketplaces": [
+    "Shopify App Store"
+   ],
+   "bring_your_own": [
+    "MCP server",
+    "npm package"
+   ],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://weglot.com/privacy",
+   "quote": "We have set up an affiliate program, through which publishers of sites and applications can commit to advertise our services on their sites and applications."
+  },
+  "rank": 70
  },
  {
   "id": "ziphq-com",
@@ -15833,7 +16551,7 @@
    "url": "https://ziphq.com/partners",
    "quote": "Refer a client, earn 20% of their Year 1 ACV"
   },
-  "rank": 68
+  "rank": 71
  },
  {
   "id": "debpalash-voicestudio",
@@ -15848,8 +16566,8 @@
    "meeting-notes"
   ],
   "type": "Agent",
-  "stars": 128486,
-  "star_gain_7d": 3365,
+  "stars": 128867,
+  "star_gain_7d": 3746,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -15860,7 +16578,7 @@
     "source": "github",
     "title": "debpalash/VoiceStudio",
     "url": "https://github.com/debpalash/VoiceStudio",
-    "date": "2026-12-14"
+    "date": "2026-12-16"
    }
   ],
   "pages_checked": [
@@ -15950,13 +16668,14 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/debpalash/VoiceStudio",
-    "quote": "Last code push 2026-12-14",
+    "quote": "Last code push 2026-12-16",
     "state": "found",
     "first_seen": "2026-12-13",
     "last_verified": "2026-12-16",
+    "previous_quote": "Last code push 2026-12-14",
     "last_attempted": "2026-12-16",
     "rule": "1.1",
-    "hash": "7d26b2a895ae"
+    "hash": "ad7313caf6ee"
    },
    "no_training": {
     "answer": false,
@@ -16060,7 +16779,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 69
+  "rank": 72
  },
  {
   "id": "bilawalsidhu-gods-eye-view",
@@ -16075,8 +16794,8 @@
    "travel"
   ],
   "type": "Agent",
-  "stars": 69430,
-  "star_gain_7d": 646,
+  "stars": 69480,
+  "star_gain_7d": 696,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -16285,237 +17004,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 70
- },
- {
-  "id": "n8n-io-nod",
-  "name": "nod",
-  "owner": "n8n-io",
-  "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-  "url": "https://nod.n8n.io/",
-  "repo_url": "https://github.com/n8n-io/nod",
-  "license": "Apache-2.0",
-  "industry": "Finance",
-  "jobs": [
-   "assistant",
-   "invoices"
-  ],
-  "type": "Agent",
-  "stars": 7588,
-  "star_gain_7d": 319,
-  "momentum_basis": "measured",
-  "sources": [
-   "github"
-  ],
-  "mentions_14d": 1,
-  "mention_links": [
-   {
-    "source": "github",
-    "title": "n8n-io/nod",
-    "url": "https://github.com/n8n-io/nod",
-    "date": "2026-12-15"
-   }
-  ],
-  "pages_checked": [
-   "https://github.com/n8n-io/nod/blob/main/README.md",
-   "https://github.com/n8n-io/nod/blob/main/SECURITY.md",
-   "https://nod.n8n.io",
-   "https://nod.n8n.io/docs"
-  ],
-  "page_hashes": {
-   "https://github.com/n8n-io/nod/blob/main/README.md": "a6a9cd6abbe0",
-   "https://github.com/n8n-io/nod/blob/main/SECURITY.md": "545fed4df158",
-   "https://nod.n8n.io": "9e4fd2afbf89",
-   "https://nod.n8n.io/docs": "6bdf98a8d158"
-  },
-  "coverage": {
-   "read": 4,
-   "unreadable": 0,
-   "not_found": 7,
-   "no_longer_found": 0
-  },
-  "marketplace_listings": [],
-  "users": null,
-  "why": {
-   "kind": "GitHub repo",
-   "matched": "agent",
-   "topics": [
-    "agents",
-    "ai-agent",
-    "personal-agent"
-   ],
-   "job": "personal agent"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "free": {
-    "answer": true,
-    "url": "https://github.com/n8n-io/nod",
-    "quote": "Open-source license: APACHE-2.0 (free to use)",
-    "state": "found",
-    "first_seen": "2026-12-13",
-    "last_verified": "2026-12-16",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "074353518b1b"
-   },
-   "docs": {
-    "answer": true,
-    "url": "https://github.com/n8n-io/nod/blob/main/README.md",
-    "quote": "A scheduled price check reports a change from $1,200 to $1,500.](docs/src/assets/readme/price-watch.webp)](https://nod.n8n.io/docs/use/schedules/) It checks a page on your schedule and tells you only when something changes.",
-    "state": "found",
-    "first_seen": "2026-12-13",
-    "last_verified": "2026-12-16",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "a5169ff2f054"
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "updated": {
-    "answer": true,
-    "url": "https://github.com/n8n-io/nod",
-    "quote": "Last code push 2026-12-15",
-    "state": "found",
-    "first_seen": "2026-12-13",
-    "last_verified": "2026-12-16",
-    "previous_quote": "Last code push 2026-12-14",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "ab4215d600d7"
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "security_page": {
-    "answer": true,
-    "url": "https://github.com/n8n-io/nod/blob/main/SECURITY.md",
-    "quote": "Public security page / policy",
-    "state": "found",
-    "first_seen": "2026-12-13",
-    "last_verified": "2026-12-16",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "a417d5133163"
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "your_env": {
-    "answer": true,
-    "url": "https://github.com/n8n-io/nod/blob/main/README.md",
-    "quote": "server](https://nod.n8n.io/docs/deploy/self-host/)",
-    "state": "found",
-    "first_seen": "2026-12-13",
-    "last_verified": "2026-12-16",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "53913551238c"
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   }
-  },
-  "score": 5,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": true,
-    "url": "https://nod.n8n.io",
-    "quote": "A managed hosted version is on the roadmap."
-   },
-   "marketplaces": [],
-   "bring_your_own": [
-    "MCP server",
-    "n8n",
-    "Docker",
-    "REST API"
-   ],
-   "self_host": true,
-   "open_source": true,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": false,
-   "url": null,
-   "quote": null
-  },
-  "rank": 71
+  "rank": 73
  },
  {
   "id": "shy3130-tick-stock-panel",
@@ -16530,8 +17019,8 @@
    "markets"
   ],
   "type": "Agent",
-  "stars": 9018,
-  "star_gain_7d": 172,
+  "stars": 9030,
+  "star_gain_7d": 184,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -16542,7 +17031,7 @@
     "source": "github",
     "title": "shy3130/tick-stock-panel",
     "url": "https://github.com/shy3130/tick-stock-panel",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    }
   ],
   "pages_checked": [
@@ -16648,14 +17137,14 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/shy3130/tick-stock-panel",
-    "quote": "Last code push 2026-12-15",
+    "quote": "Last code push 2026-12-16",
     "state": "found",
     "first_seen": "2026-12-13",
     "last_verified": "2026-12-16",
     "previous_quote": "Last code push 2026-12-14",
     "last_attempted": "2026-12-16",
     "rule": "1.1",
-    "hash": "ab4215d600d7"
+    "hash": "ad7313caf6ee"
    },
    "no_training": {
     "answer": false,
@@ -16755,7 +17244,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 72
+  "rank": 74
  },
  {
   "id": "vasu-devs-justhireme",
@@ -16772,7 +17261,7 @@
    "outreach"
   ],
   "type": "Agent",
-  "stars": 2290,
+  "stars": 2292,
   "star_gain_7d": 55,
   "momentum_basis": "estimated",
   "sources": [
@@ -16981,7 +17470,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 73
+  "rank": 75
  },
  {
   "id": "builderz-labs-marketing-dashboard",
@@ -16999,7 +17488,7 @@
   ],
   "type": "Agent",
   "stars": 503,
-  "star_gain_7d": 12,
+  "star_gain_7d": 11,
   "momentum_basis": "estimated",
   "sources": [
    "github"
@@ -17024,7 +17513,7 @@
   "page_hashes": {
    "https://github.com/builderz-labs/marketing-dashboard/blob/main/README.md": "8e197b3246ec",
    "https://github.com/builderz-labs/marketing-dashboard/blob/main/SECURITY.md": "26bf6f459e30",
-   "https://www.nyk.dev/oss/marketing-dashboard": "9bce66208672",
+   "https://www.nyk.dev/oss/marketing-dashboard": "8321ce54dbff",
    "https://www.nyk.dev": "1ccb42df35d5",
    "https://www.nyk.dev/privacy": "b501c2b019d0",
    "https://www.nyk.dev/case-studies": "a06d5c45e160"
@@ -17212,7 +17701,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 74
+  "rank": 76
  },
  {
   "id": "huabeitech-agent-desk",
@@ -17227,7 +17716,7 @@
    "support-tickets"
   ],
   "type": "Agent",
-  "stars": 327,
+  "stars": 328,
   "star_gain_7d": 9,
   "momentum_basis": "estimated",
   "sources": [
@@ -17434,7 +17923,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 75
+  "rank": 77
  },
  {
   "id": "open-nvr-open-nvr",
@@ -17462,7 +17951,7 @@
     "source": "github",
     "title": "open-nvr/open-nvr",
     "url": "https://github.com/open-nvr/open-nvr",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    }
   ],
   "pages_checked": [
@@ -17558,14 +18047,14 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/open-nvr/open-nvr",
-    "quote": "Last code push 2026-12-15",
+    "quote": "Last code push 2026-12-16",
     "state": "found",
     "first_seen": "2026-12-13",
     "last_verified": "2026-12-16",
     "previous_quote": "Last code push 2026-12-14",
     "last_attempted": "2026-12-16",
     "rule": "1.1",
-    "hash": "ab4215d600d7"
+    "hash": "ad7313caf6ee"
    },
    "no_training": {
     "answer": false,
@@ -17667,7 +18156,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 76
+  "rank": 78
  },
  {
   "id": "edmozley-freeitsm",
@@ -17684,8 +18173,8 @@
    "paperwork"
   ],
   "type": "Agent",
-  "stars": 148,
-  "star_gain_7d": 3,
+  "stars": 149,
+  "star_gain_7d": 4,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -17891,7 +18380,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 77
+  "rank": 79
  },
  {
   "id": "resumax-new-grad-tech-jobs",
@@ -18115,7 +18604,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 78
+  "rank": 80
  },
  {
   "id": "lambdadevelopment-lambda-erp",
@@ -18339,7 +18828,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 79
+  "rank": 81
  },
  {
   "id": "docgpt-ai",
@@ -18413,15 +18902,15 @@
     "url": "https://workspace.google.com/marketplace/app/gpt_gemini_quiz_generator_for_forms_quiz/478132388403",
     "usage": {
      "metric": "users",
-     "n": 319885,
-     "text": "319K+ users"
+     "n": 320218,
+     "text": "320K+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 319885,
-   "text": "319K+ users"
+   "n": 320218,
+   "text": "320K+ users"
   },
   "why": {
    "kind": "product site",
@@ -18597,7 +19086,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 80
+  "rank": 82
  },
  {
   "id": "fathom-video",
@@ -18831,7 +19320,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 81
+  "rank": 83
  },
  {
   "id": "hubspot-com",
@@ -18902,14 +19391,14 @@
     "url": "https://workspace.google.com/marketplace/app/hubspot_assistant_for_google_sheets/789053420514",
     "usage": {
      "metric": "users",
-     "n": 77186,
+     "n": 77233,
      "text": "77K+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 77186,
+   "n": 77233,
    "text": "77K+ users"
   },
   "why": {
@@ -19084,7 +19573,7 @@
    "url": "https://www.hubspot.com/partners",
    "quote": "Explore our partner programs, find the one that's right for you, and let's start growing better together."
   },
-  "rank": 82
+  "rank": 84
  },
  {
   "id": "simplemetrics-xyz",
@@ -19146,14 +19635,14 @@
     "url": "https://workspace.google.com/marketplace/app/ai_for_sheets_gemini_claude_gpt/736558611562",
     "usage": {
      "metric": "users",
-     "n": 3351398,
+     "n": 3353011,
      "text": "3M+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 3351398,
+   "n": 3353011,
    "text": "3M+ users"
   },
   "why": {
@@ -19327,7 +19816,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 83
+  "rank": 85
  },
  {
   "id": "youratlas-com",
@@ -19554,7 +20043,7 @@
    "url": "https://youratlas.com/pricing",
    "quote": "White Label includes access to the partner program and brandable funnels."
   },
-  "rank": 84
+  "rank": 86
  },
  {
   "id": "chatbotgen-com",
@@ -19593,10 +20082,10 @@
   ],
   "page_hashes": {
    "https://www.chatbotgen.com": "7d041c40cc8d",
-   "https://www.chatbotgen.com/pricing": "98b70f4a5374",
+   "https://www.chatbotgen.com/pricing": "95762a65289e",
    "https://www.chatbotgen.com/privacy": "f6a81c66d475",
    "https://www.chatbotgen.com/docs": "d1b57770c531",
-   "https://www.chatbotgen.com/affiliates": "fbec7e6b7919"
+   "https://www.chatbotgen.com/affiliates": "44ac275e548e"
   },
   "coverage": {
    "read": 5,
@@ -19786,241 +20275,7 @@
    "url": "https://www.chatbotgen.com/affiliates",
    "quote": "Affiliate program: earn 30% for 12 months \u00b7 ChatbotGen 30% for 12 months \u00b7 applications open Recommend ChatbotGen."
   },
-  "rank": 85
- },
- {
-  "id": "contactsflow-ai",
-  "name": "Contacts AI Auto-Updater by ContactsFlow\u2122",
-  "owner": null,
-  "description": "AI-based add-on that detects new contacts and the contact changes in Gmail\u2122 and auto-updates your Google Contacts\u2122 instantly. Add notes and share contacts with your team, right from your inbox.",
-  "url": "https://www.contactsflow.ai",
-  "repo_url": null,
-  "license": null,
-  "industry": "General purpose",
-  "jobs": [
-   "inbox-calendar"
-  ],
-  "type": "Agent",
-  "stars": null,
-  "star_gain_7d": null,
-  "momentum_basis": null,
-  "sources": [
-   "google-workspace"
-  ],
-  "mentions_14d": 2,
-  "mention_links": [
-   {
-    "source": "google-workspace",
-    "title": "Contacts AI Auto-Updater by ContactsFlow\u2122: AI-based add-on that detects new contacts and the contact changes in Gmail\u2122 and auto-updates your Google Contacts\u2122 instantly. Add notes and share contacts with your team, right from your inbox.",
-    "url": "https://www.contactsflow.ai",
-    "date": "2026-12-16"
-   }
-  ],
-  "pages_checked": [
-   "https://www.contactsflow.ai",
-   "https://www.contactsflow.ai/pricing",
-   "https://www.contactsflow.ai/partners"
-  ],
-  "page_hashes": {
-   "https://www.contactsflow.ai": "5e0d4ba85fe4",
-   "https://www.contactsflow.ai/pricing": "1d20ceb74be7",
-   "https://www.contactsflow.ai/partners": "db76d2fe8575"
-  },
-  "coverage": {
-   "read": 3,
-   "unreadable": 0,
-   "not_found": 8,
-   "no_longer_found": 0
-  },
-  "marketplace_listings": [
-   {
-    "marketplace": "Google Workspace Marketplace",
-    "url": "https://workspace.google.com/marketplace/app/contacts_ai_autoupdater_by_contactsflow/411072400724",
-    "usage": {
-     "metric": "users",
-     "n": 310731,
-     "text": "310K+ users"
-    }
-   }
-  ],
-  "users": {
-   "metric": "users",
-   "n": 310731,
-   "text": "310K+ users"
-  },
-  "why": {
-   "kind": "product site",
-   "matched": "ai",
-   "topics": [],
-   "job": "inbox"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "free": {
-    "answer": true,
-    "url": "https://www.contactsflow.ai/pricing",
-    "quote": "And you can try it for free.",
-    "state": "found",
-    "first_seen": "2026-12-13",
-    "last_verified": "2026-12-16",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "e95011123d13"
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "updated": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "no_training": {
-    "answer": true,
-    "url": "https://www.contactsflow.ai",
-    "quote": "Certified GDPR and SOC-2 compliance, we will never use your data.",
-    "state": "found",
-    "first_seen": "2026-12-13",
-    "last_verified": "2026-12-16",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "3a4aba883171"
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "your_env": {
-    "answer": true,
-    "url": "https://www.contactsflow.ai",
-    "quote": "Host ContactsFlow\u00e2\u0084\u00a2 on your own servers or any certified cloud (EU, US, etc.).",
-    "state": "found",
-    "first_seen": "2026-12-13",
-    "last_verified": "2026-12-16",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "51e3acd0015e"
-   },
-   "audit_logs": {
-    "answer": true,
-    "url": "https://www.contactsflow.ai",
-    "quote": "Granular admin control and audit logging",
-    "state": "found",
-    "first_seen": "2026-12-13",
-    "last_verified": "2026-12-16",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "587eef8e622a"
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   }
-  },
-  "score": 4,
-  "get_it": {
-   "reseller_program": {
-    "answer": true,
-    "url": "https://www.contactsflow.ai/partners",
-    "quote": "The ContactsFlow\u00e2\u0084\u00a2 partnership program is designed to help you close more Google Workspace deals, increase your Google reseller margin and avoid losing customers to competitors."
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [
-    "Google Workspace Marketplace",
-    "Zapier"
-   ],
-   "bring_your_own": [],
-   "self_host": true,
-   "open_source": false,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": true,
-   "url": "https://www.contactsflow.ai/partners",
-   "quote": "Become a Reseller - ContactsFlow\u00e2\u0084\u00a2 for Gmail\u00c2\u00ae"
-  },
-  "rank": 86
+  "rank": 87
  },
  {
   "id": "hynote-ai",
@@ -20249,7 +20504,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 87
+  "rank": 88
  },
  {
   "id": "invofox-com",
@@ -20472,7 +20727,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 88
+  "rank": 89
  },
  {
   "id": "kincode-ai",
@@ -20531,14 +20786,14 @@
     "url": "https://workspace.google.com/marketplace/app/kincode_ai/928394865711",
     "usage": {
      "metric": "users",
-     "n": 5710,
+     "n": 5717,
      "text": "5K+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 5710,
+   "n": 5717,
    "text": "5K+ users"
   },
   "why": {
@@ -20712,7 +20967,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 89
+  "rank": 90
  },
  {
   "id": "meetingjuice-com",
@@ -20766,15 +21021,15 @@
     "url": "https://workspace.google.com/marketplace/app/meetingjuice_ai_notetaker_for_google_mee/776266929689",
     "usage": {
      "metric": "users",
-     "n": 226402,
-     "text": "226K+ users"
+     "n": 229092,
+     "text": "229K+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 226402,
-   "text": "226K+ users"
+   "n": 229092,
+   "text": "229K+ users"
   },
   "why": {
    "kind": "product site",
@@ -20950,7 +21205,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 90
+  "rank": 91
  },
  {
   "id": "moveworks-com",
@@ -21173,7 +21428,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 91
+  "rank": 92
  },
  {
   "id": "quilgo-com",
@@ -21211,7 +21466,7 @@
    "https://quilgo.com/privacy"
   ],
   "page_hashes": {
-   "https://quilgo.com": "3fccfafcff63",
+   "https://quilgo.com": "5fd410e578d4",
    "https://quilgo.com/pricing": "d0457fd8eba1",
    "https://quilgo.com/trust": "39823cf57be8",
    "https://quilgo.com/privacy": "ace28dc9e9d4"
@@ -21228,15 +21483,15 @@
     "url": "https://workspace.google.com/marketplace/app/quilgo_timer_ai_proctoring_for_google_fo/992310177365",
     "usage": {
      "metric": "users",
-     "n": 55880321,
-     "text": "55M+ users"
+     "n": 56028214,
+     "text": "56M+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 55880321,
-   "text": "55M+ users"
+   "n": 56028214,
+   "text": "56M+ users"
   },
   "why": {
    "kind": "product site",
@@ -21409,7 +21664,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 92
+  "rank": 93
  },
  {
   "id": "regie-ai",
@@ -21449,11 +21704,11 @@
    "https://www.regie.ai/changelog"
   ],
   "page_hashes": {
-   "https://www.regie.ai": "27ff28d6d36e",
-   "https://www.regie.ai/pricing": "3b1c921faa0b",
-   "https://www.regie.ai/privacy": "a831b81e0899",
-   "https://www.regie.ai/customers": "c166f1bc900f",
-   "https://www.regie.ai/changelog": "e8363d6a53c3"
+   "https://www.regie.ai": "67c3e54cc07b",
+   "https://www.regie.ai/pricing": "12307c21245a",
+   "https://www.regie.ai/privacy": "37858545ac0e",
+   "https://www.regie.ai/customers": "86d13e8f487f",
+   "https://www.regie.ai/changelog": "4e7760c74010"
   },
   "coverage": {
    "read": 5,
@@ -21634,7 +21889,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 93
+  "rank": 94
  },
  {
   "id": "secureframe-com",
@@ -21679,7 +21934,7 @@
    "https://secureframe.com/security": "999565a530a9",
    "https://secureframe.com/trust": "df63c5225491",
    "https://secureframe.com/privacy": "e956368ef08f",
-   "https://secureframe.com/customers": "2bc042348769",
+   "https://secureframe.com/customers": "79ece08010a4",
    "https://secureframe.com/partners": "9a55c645a144"
   },
   "coverage": {
@@ -21861,7 +22116,7 @@
    "url": "https://secureframe.com/partners",
    "quote": "Secureframe offers a range of partner programs to support your business and ensure your customers' security and compliance."
   },
-  "rank": 94
+  "rank": 95
  },
  {
   "id": "semrush-com",
@@ -21913,14 +22168,14 @@
     "url": "https://workspace.google.com/marketplace/app/semrush_seo_writing_assistant/215726158749",
     "usage": {
      "metric": "users",
-     "n": 349608,
+     "n": 349712,
      "text": "349K+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 349608,
+   "n": 349712,
    "text": "349K+ users"
   },
   "why": {
@@ -22094,7 +22349,7 @@
    "url": "https://www.semrush.com/partners",
    "quote": "Our affiliate program is brought to you with our partners at Impact Radius."
   },
-  "rank": 95
+  "rank": 96
  },
  {
   "id": "surferseo-com",
@@ -22319,7 +22574,231 @@
    "url": "https://surferseo.com/partners",
    "quote": "To join the affiliate program, complete our affiliate application."
   },
-  "rank": 96
+  "rank": 97
+ },
+ {
+  "id": "tipalti-com",
+  "name": "Tipalti",
+  "owner": null,
+  "description": "AI-powered accounts payable, invoices and supplier payments",
+  "url": "https://tipalti.com",
+  "repo_url": null,
+  "license": null,
+  "industry": "Finance",
+  "jobs": [
+   "markets",
+   "bills",
+   "invoices"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "listed"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "listed",
+    "title": "Tipalti: AI-powered accounts payable, invoices and supplier payments",
+    "url": "https://tipalti.com",
+    "date": "2026-12-16"
+   }
+  ],
+  "pages_checked": [
+   "https://tipalti.com",
+   "https://tipalti.com/pricing",
+   "https://tipalti.com/privacy",
+   "https://tipalti.com/customers"
+  ],
+  "page_hashes": {
+   "https://tipalti.com": "90798e45a016",
+   "https://tipalti.com/pricing": "2233a5a98d85",
+   "https://tipalti.com/privacy": "f12bc41ead8a",
+   "https://tipalti.com/customers": "3a359727666c"
+  },
+  "coverage": {
+   "read": 4,
+   "unreadable": 0,
+   "not_found": 8,
+   "no_longer_found": 0
+  },
+  "marketplace_listings": [],
+  "users": null,
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "accounts payable"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": "2026-12-13",
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://tipalti.com",
+    "quote": "Customer Stories",
+    "state": "found",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "853f03da4a2f"
+   },
+   "result": {
+    "answer": true,
+    "url": "https://tipalti.com/pricing",
+    "quote": "See how League One Volleyball used Tipalti\u2019s NetSuite AP automation to cut invoice processing time by 75% across 90+ entities.",
+    "state": "found",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-16",
+    "previous_quote": "See how Visby Medical cut month-end close from 10 to 5 days and reduced AP headcount by 50% with Tipalti's AI-powered AP automation.",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "9bd45c53d2f1"
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://tipalti.com/pricing",
+    "quote": "SOC 2 Type II",
+    "state": "found",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "956233c579f4"
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "audit_logs": {
+    "answer": true,
+    "url": "https://tipalti.com/pricing",
+    "quote": "Full audit trails",
+    "state": "found",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "6ce66c7aa72e"
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   }
+  },
+  "score": 4,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [],
+   "bring_your_own": [
+    "MCP server"
+   ],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": false,
+   "url": null,
+   "quote": null
+  },
+  "rank": 98
  },
  {
   "id": "titletrackr-com",
@@ -22564,7 +23043,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 97
+  "rank": 99
  },
  {
   "id": "vanta-com",
@@ -22791,7 +23270,7 @@
    "url": "https://www.vanta.com/partners",
    "quote": "Vanta Partner Program"
   },
-  "rank": 98
+  "rank": 100
  },
  {
   "id": "vic-ai",
@@ -23013,7 +23492,7 @@
    "url": "https://www.vic.ai/partners",
    "quote": "Become a partner"
   },
-  "rank": 99
+  "rank": 101
  },
  {
   "id": "thu-maic-openmaic",
@@ -23028,8 +23507,8 @@
    "teaching"
   ],
   "type": "Agent",
-  "stars": 47499,
-  "star_gain_7d": 1003,
+  "stars": 47584,
+  "star_gain_7d": 1088,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -23040,7 +23519,7 @@
     "source": "github",
     "title": "THU-MAIC/OpenMAIC",
     "url": "https://github.com/THU-MAIC/OpenMAIC",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    }
   ],
   "pages_checked": [
@@ -23124,14 +23603,14 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/THU-MAIC/OpenMAIC",
-    "quote": "Last code push 2026-12-15",
+    "quote": "Last code push 2026-12-16",
     "state": "found",
     "first_seen": "2026-12-13",
     "last_verified": "2026-12-16",
     "previous_quote": "Last code push 2026-12-14",
     "last_attempted": "2026-12-16",
     "rule": "1.1",
-    "hash": "ab4215d600d7"
+    "hash": "ad7313caf6ee"
    },
    "no_training": {
     "answer": false,
@@ -23234,7 +23713,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 100
+  "rank": 102
  },
  {
   "id": "lethe044-hermes-life-os",
@@ -23457,7 +23936,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 101
+  "rank": 103
  },
  {
   "id": "krushnavardhanreddy-paperpilot",
@@ -23472,8 +23951,8 @@
    "paperwork"
   ],
   "type": "Agent",
-  "stars": 806,
-  "star_gain_7d": 3,
+  "stars": 805,
+  "star_gain_7d": 2,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -23484,7 +23963,7 @@
     "source": "github",
     "title": "KrushnaVardhanReddy/PaperPilot",
     "url": "https://github.com/KrushnaVardhanReddy/PaperPilot",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    }
   ],
   "pages_checked": [
@@ -23492,7 +23971,7 @@
    "https://github.com/KrushnaVardhanReddy/PaperPilot/blob/main/SECURITY.md"
   ],
   "page_hashes": {
-   "https://github.com/KrushnaVardhanReddy/PaperPilot/blob/main/README.md": "f879ac5d59d3",
+   "https://github.com/KrushnaVardhanReddy/PaperPilot/blob/main/README.md": "7b28c40c1a0e",
    "https://github.com/KrushnaVardhanReddy/PaperPilot/blob/main/SECURITY.md": "2bff2cf682b0"
   },
   "coverage": {
@@ -23568,14 +24047,14 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/KrushnaVardhanReddy/PaperPilot",
-    "quote": "Last code push 2026-12-15",
+    "quote": "Last code push 2026-12-16",
     "state": "found",
     "first_seen": "2026-12-13",
     "last_verified": "2026-12-16",
     "previous_quote": "Last code push 2026-12-14",
     "last_attempted": "2026-12-16",
     "rule": "1.1",
-    "hash": "ab4215d600d7"
+    "hash": "ad7313caf6ee"
    },
    "no_training": {
     "answer": false,
@@ -23683,7 +24162,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 102
+  "rank": 104
  },
  {
   "id": "jogonono2-bot-scam-shield-arena",
@@ -23896,7 +24375,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 103
+  "rank": 105
  },
  {
   "id": "bruce848647703-atlas-multiasset-advisor",
@@ -24118,7 +24597,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 104
+  "rank": 106
  },
  {
   "id": "alpha-dojo-dojoagents",
@@ -24134,8 +24613,8 @@
    "research"
   ],
   "type": "Agent",
-  "stars": 3050,
-  "star_gain_7d": -705,
+  "stars": 3051,
+  "star_gain_7d": -704,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -24157,7 +24636,7 @@
   "page_hashes": {
    "https://github.com/Alpha-Dojo/DojoAgents/blob/main/README.md": "e2484f283432",
    "https://alphadojo.ai/app/": "9dd6e43c47da",
-   "https://alphadojo.ai": "ce4d93dbe482"
+   "https://alphadojo.ai": "76d04074d16c"
   },
   "coverage": {
    "read": 3,
@@ -24342,7 +24821,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 105
+  "rank": 107
  },
  {
   "id": "qualtir-com",
@@ -24605,7 +25084,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 106
+  "rank": 108
  },
  {
   "id": "read-ai",
@@ -24862,7 +25341,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 107
+  "rank": 109
  },
  {
   "id": "staircase-ai",
@@ -24938,14 +25417,14 @@
     "url": "https://workspace.google.com/marketplace/app/staircase_ai_app_for_google_gmail_calend/117770981188",
     "usage": {
      "metric": "users",
-     "n": 53125,
+     "n": 53127,
      "text": "53K+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 53125,
+   "n": 53127,
    "text": "53K+ users"
   },
   "why": {
@@ -25119,7 +25598,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 108
+  "rank": 110
  },
  {
   "id": "autogenai-com",
@@ -25340,7 +25819,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 109
+  "rank": 111
  },
  {
   "id": "bizcrush-ai",
@@ -25567,7 +26046,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 110
+  "rank": 112
  },
  {
   "id": "blaze-ai",
@@ -25604,10 +26083,10 @@
    "https://blaze.ai/affiliates"
   ],
   "page_hashes": {
-   "https://blaze.ai": "45493732d73d",
-   "https://blaze.ai/pricing": "0c0ab4dbb2d1",
-   "https://blaze.ai/customers": "3bbd06588ca3",
-   "https://blaze.ai/affiliates": "45493732d73d"
+   "https://blaze.ai": "746fcf99d99d",
+   "https://blaze.ai/pricing": "a905232f8b58",
+   "https://blaze.ai/customers": "0b2278e3187b",
+   "https://blaze.ai/affiliates": "746fcf99d99d"
   },
   "coverage": {
    "read": 4,
@@ -25796,235 +26275,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 111
- },
- {
-  "id": "chatty-net",
-  "name": "Chatty AI Chatbot & Live Chat",
-  "owner": null,
-  "description": "With AI Sales Agent, Chatty is the sales-first chat platform for Shopify to provide exceptional customer support to boost sales. See which orders chat closed.",
-  "url": "https://chatty.net/pricing",
-  "repo_url": null,
-  "license": null,
-  "industry": "E-commerce",
-  "jobs": [
-   "support-tickets"
-  ],
-  "type": "Agent",
-  "stars": null,
-  "star_gain_7d": null,
-  "momentum_basis": null,
-  "sources": [
-   "shopify"
-  ],
-  "mentions_14d": 2,
-  "mention_links": [
-   {
-    "source": "shopify",
-    "title": "Chatty AI Chatbot & Live Chat: With AI Sales Agent, Chatty is the sales-first chat platform for Shopify to provide exceptional customer support to boost sales. See which orders chat closed.",
-    "url": "https://chatty.net/pricing",
-    "date": "2026-12-16"
-   }
-  ],
-  "pages_checked": [
-   "https://chatty.net/pricing",
-   "https://chatty.net",
-   "https://chatty.net/pricing"
-  ],
-  "page_hashes": {
-   "https://chatty.net/pricing": "ee7823c24beb",
-   "https://chatty.net": "b317f07bd88b"
-  },
-  "coverage": {
-   "read": 3,
-   "unreadable": 0,
-   "not_found": 9,
-   "no_longer_found": 0
-  },
-  "marketplace_listings": [
-   {
-    "marketplace": "Shopify App Store",
-    "url": "https://apps.shopify.com/chatty",
-    "usage": {
-     "metric": "reviews",
-     "n": 1805,
-     "text": "1805 reviews, 4.9 of 5"
-    }
-   }
-  ],
-  "users": null,
-  "why": {
-   "kind": "product site",
-   "matched": "ai",
-   "topics": [],
-   "job": "sales"
-  },
-  "checks": {
-   "pricing": {
-    "answer": true,
-    "url": "https://chatty.net/pricing",
-    "quote": "Recommended plan: Pro, $68.99 per month.",
-    "state": "found",
-    "first_seen": "2026-12-16",
-    "last_verified": "2026-12-16",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "e040cbe627ec"
-   },
-   "free": {
-    "answer": true,
-    "url": "https://chatty.net/pricing",
-    "quote": "The Free plan does not bill for extras: it stops at 50 AI conversations a month and your team can keep replying manually.",
-    "state": "found",
-    "first_seen": "2026-12-16",
-    "last_verified": "2026-12-16",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "b92119f4ed5a"
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "customer": {
-    "answer": true,
-    "url": "https://chatty.net",
-    "quote": "See all customer stories Assisted revenue is the revenue from orders that followed a Chatty conversation.",
-    "state": "found",
-    "first_seen": "2026-12-16",
-    "last_verified": "2026-12-16",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "055d50c75661"
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "updated": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "your_env": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   }
-  },
-  "score": 3,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [
-    "Shopify App Store"
-   ],
-   "bring_your_own": [],
-   "self_host": false,
-   "open_source": false,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": false,
-   "url": null,
-   "quote": null
-  },
-  "rank": 112
+  "rank": 113
  },
  {
   "id": "elfsight-com",
@@ -26251,7 +26502,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 113
+  "rank": 114
  },
  {
   "id": "extracta-ai",
@@ -26478,7 +26729,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 114
+  "rank": 115
  },
  {
   "id": "forethought-ai",
@@ -26699,7 +26950,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 115
+  "rank": 116
  },
  {
   "id": "fountain-com",
@@ -26921,7 +27172,241 @@
    "url": null,
    "quote": null
   },
-  "rank": 116
+  "rank": 117
+ },
+ {
+  "id": "gorgias-com",
+  "name": "Gorgias: AI Agent & Helpdesk",
+  "owner": null,
+  "description": "Improve customer experience with Gorgias: an AI chatbot and Shopify-native helpdesk that automates tickets, answer shoppers 24/7 and turn support into sales.",
+  "url": "https://www.gorgias.com/pricing",
+  "repo_url": null,
+  "license": null,
+  "industry": "E-commerce",
+  "jobs": [
+   "support-tickets"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "shopify"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "shopify",
+    "title": "Gorgias: AI Agent & Helpdesk: Improve customer experience with Gorgias: an AI chatbot and Shopify-native helpdesk that automates tickets, answer shoppers 24/7 and turn support into sales.",
+    "url": "https://www.gorgias.com/pricing",
+    "date": "2026-12-16"
+   }
+  ],
+  "pages_checked": [
+   "https://www.gorgias.com/pricing",
+   "https://www.gorgias.com",
+   "https://www.gorgias.com/pricing",
+   "https://www.gorgias.com/security",
+   "https://www.gorgias.com/customers",
+   "https://www.gorgias.com/partners"
+  ],
+  "page_hashes": {
+   "https://www.gorgias.com/pricing": "52d422f98d0c",
+   "https://www.gorgias.com": "b6b18794aa80",
+   "https://www.gorgias.com/security": "b03b52602512",
+   "https://www.gorgias.com/customers": "b8313dd7c072",
+   "https://www.gorgias.com/partners": "6f5d6145ec74"
+  },
+  "coverage": {
+   "read": 6,
+   "unreadable": 0,
+   "not_found": 9,
+   "no_longer_found": 0
+  },
+  "marketplace_listings": [
+   {
+    "marketplace": "Shopify App Store",
+    "url": "https://apps.shopify.com/helpdesk",
+    "usage": {
+     "metric": "reviews",
+     "n": 583,
+     "text": "583 reviews, 4.3 of 5"
+    }
+   }
+  ],
+  "users": null,
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "helpdesk"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": "2026-12-13",
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": "2026-12-13",
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "customer": {
+    "answer": true,
+    "url": "https://www.gorgias.com/pricing",
+    "quote": "Read case study",
+    "state": "found",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "deb03c019dad"
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": "2026-12-13",
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "security_page": {
+    "answer": true,
+    "url": "https://www.gorgias.com/security",
+    "quote": "Public security page / policy",
+    "state": "found",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "a417d5133163"
+   },
+   "certification": {
+    "answer": true,
+    "url": "https://www.gorgias.com/security",
+    "quote": "SOC 2 Type II Certification",
+    "state": "found",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-16",
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": "ad7955849c57"
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": "2026-12-13",
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   }
+  },
+  "score": 3,
+  "get_it": {
+   "reseller_program": {
+    "answer": true,
+    "url": "https://www.gorgias.com/partners",
+    "quote": "Thank you for joining our partner program!"
+   },
+   "referral_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [
+    "Shopify App Store"
+   ],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://www.gorgias.com/partners",
+   "quote": "Thank you for joining our partner program!"
+  },
+  "rank": 118
  },
  {
   "id": "helpcenterapp-com",
@@ -27155,7 +27640,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 117
+  "rank": 119
  },
  {
   "id": "indexgpt-app",
@@ -27208,8 +27693,8 @@
     "url": "https://apps.shopify.com/index-gpt",
     "usage": {
      "metric": "reviews",
-     "n": 150,
-     "text": "150 reviews, 4.9 of 5"
+     "n": 151,
+     "text": "151 reviews, 4.9 of 5"
     }
    }
   ],
@@ -27385,7 +27870,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 118
+  "rank": 120
  },
  {
   "id": "levelpath-com",
@@ -27607,7 +28092,7 @@
    "url": "https://www.levelpath.com/partners",
    "quote": "The Levelpath referral program rewards connections with a simple structure built to scale alongside your network."
   },
-  "rank": 119
+  "rank": 121
  },
  {
   "id": "plagiarismguard-ai",
@@ -27657,15 +28142,15 @@
     "url": "https://workspace.google.com/marketplace/app/plagiarism_guard_plagiarism_ai_text_huma/456077501639",
     "usage": {
      "metric": "users",
-     "n": 160962,
-     "text": "160K+ users"
+     "n": 161043,
+     "text": "161K+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 160962,
-   "text": "160K+ users"
+   "n": 161043,
+   "text": "161K+ users"
   },
   "why": {
    "kind": "product site",
@@ -27838,7 +28323,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 120
+  "rank": 122
  },
  {
   "id": "responsive-io",
@@ -28058,7 +28543,7 @@
    "url": "https://www.responsive.io/partners",
    "quote": "Partner Programs"
   },
-  "rank": 121
+  "rank": 123
  },
  {
   "id": "scriben-ai",
@@ -28287,7 +28772,7 @@
    "url": "https://home.scriben.ai/partners",
    "quote": "Scriben Partner Program"
   },
-  "rank": 122
+  "rank": 124
  },
  {
   "id": "settermaxer-com",
@@ -28511,7 +28996,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 123
+  "rank": 125
  },
  {
   "id": "smith-ai",
@@ -28551,7 +29036,7 @@
    "https://smith.ai/partners"
   ],
   "page_hashes": {
-   "https://smith.ai": "befdc8d499b4",
+   "https://smith.ai": "296ab1a42524",
    "https://smith.ai/pricing": "14ac339104d3",
    "https://smith.ai/privacy": "84c260e5c4f1",
    "https://smith.ai/case-studies": "1af53f0a6d08",
@@ -28736,7 +29221,7 @@
    "url": "https://smith.ai/partners",
    "quote": "Become a partner \u00b7 View partnership programs"
   },
-  "rank": 124
+  "rank": 126
  },
  {
   "id": "suki-ai",
@@ -28952,7 +29437,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 125
+  "rank": 127
  },
  {
   "id": "talknotes-io",
@@ -29175,457 +29660,6 @@
    "url": null,
    "quote": null
   },
-  "rank": 126
- },
- {
-  "id": "tipalti-com",
-  "name": "Tipalti",
-  "owner": null,
-  "description": "AI-powered accounts payable, invoices and supplier payments",
-  "url": "https://tipalti.com",
-  "repo_url": null,
-  "license": null,
-  "industry": "Finance",
-  "jobs": [
-   "markets",
-   "bills",
-   "invoices"
-  ],
-  "type": "Agent",
-  "stars": null,
-  "star_gain_7d": null,
-  "momentum_basis": null,
-  "sources": [
-   "listed"
-  ],
-  "mentions_14d": 2,
-  "mention_links": [
-   {
-    "source": "listed",
-    "title": "Tipalti: AI-powered accounts payable, invoices and supplier payments",
-    "url": "https://tipalti.com",
-    "date": "2026-12-16"
-   }
-  ],
-  "pages_checked": [
-   "https://tipalti.com",
-   "https://tipalti.com/pricing",
-   "https://tipalti.com/privacy",
-   "https://tipalti.com/customers"
-  ],
-  "page_hashes": {
-   "https://tipalti.com": "d6a7baf9b2d5",
-   "https://tipalti.com/pricing": "8e821b73e45e",
-   "https://tipalti.com/privacy": "f12bc41ead8a",
-   "https://tipalti.com/customers": "e334a97a9098"
-  },
-  "coverage": {
-   "read": 4,
-   "unreadable": 0,
-   "not_found": 8,
-   "no_longer_found": 1
-  },
-  "marketplace_listings": [],
-  "users": null,
-  "why": {
-   "kind": "product site",
-   "matched": "ai",
-   "topics": [],
-   "job": "accounts payable"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": "2026-12-13",
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "free": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "customer": {
-    "answer": true,
-    "url": "https://tipalti.com",
-    "quote": "Customer Stories",
-    "state": "found",
-    "first_seen": "2026-12-13",
-    "last_verified": "2026-12-16",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "853f03da4a2f"
-   },
-   "result": {
-    "answer": false,
-    "url": "https://tipalti.com/pricing",
-    "quote": "See how Visby Medical cut month-end close from 10 to 5 days and reduced AP headcount by 50% with Tipalti's AI-powered AP automation.",
-    "state": "no_longer_found",
-    "first_seen": "2026-12-13",
-    "last_verified": "2026-12-14",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "a9e284cf1e3f"
-   },
-   "updated": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "certification": {
-    "answer": true,
-    "url": "https://tipalti.com/pricing",
-    "quote": "SOC 2 Type II",
-    "state": "found",
-    "first_seen": "2026-12-13",
-    "last_verified": "2026-12-16",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "956233c579f4"
-   },
-   "your_env": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "audit_logs": {
-    "answer": true,
-    "url": "https://tipalti.com/pricing",
-    "quote": "Full audit trails",
-    "state": "found",
-    "first_seen": "2026-12-13",
-    "last_verified": "2026-12-16",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "6ce66c7aa72e"
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   }
-  },
-  "score": 3,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [],
-   "bring_your_own": [
-    "MCP server"
-   ],
-   "self_host": false,
-   "open_source": false,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": false,
-   "url": null,
-   "quote": null
-  },
-  "rank": 127
- },
- {
-  "id": "transcy-io",
-  "name": "Transcy: AI Language Translate",
-  "owner": null,
-  "description": "Translate your Shopify store with AI and convert currencies in real time. Keep your SEO rankings, show each visitor their language, and sell globally.",
-  "url": "https://transcy.io/pricing",
-  "repo_url": null,
-  "license": null,
-  "industry": "E-commerce",
-  "jobs": [
-   "content"
-  ],
-  "type": "Agent",
-  "stars": null,
-  "star_gain_7d": null,
-  "momentum_basis": null,
-  "sources": [
-   "shopify"
-  ],
-  "mentions_14d": 2,
-  "mention_links": [
-   {
-    "source": "shopify",
-    "title": "Transcy: AI Language Translate: Translate your Shopify store with AI and convert currencies in real time. Keep your SEO rankings, show each visitor their language, and sell globally.",
-    "url": "https://transcy.io/pricing",
-    "date": "2026-12-16"
-   }
-  ],
-  "pages_checked": [
-   "https://transcy.io/pricing",
-   "https://transcy.io",
-   "https://transcy.io/pricing"
-  ],
-  "page_hashes": {
-   "https://transcy.io/pricing": "c015fe7b5529",
-   "https://transcy.io": "6858aaa0d1c3"
-  },
-  "coverage": {
-   "read": 3,
-   "unreadable": 0,
-   "not_found": 9,
-   "no_longer_found": 0
-  },
-  "marketplace_listings": [
-   {
-    "marketplace": "Shopify App Store",
-    "url": "https://apps.shopify.com/transcy-multiple-languages",
-    "usage": {
-     "metric": "reviews",
-     "n": 2278,
-     "text": "2278 reviews, 4.6 of 5"
-    }
-   }
-  ],
-  "users": null,
-  "why": {
-   "kind": "product site",
-   "matched": "ai",
-   "topics": [],
-   "job": "seo"
-  },
-  "checks": {
-   "pricing": {
-    "answer": true,
-    "url": "https://transcy.io/pricing",
-    "quote": "$14.9 - $29 / mo $11.9 - $23 / mo",
-    "state": "found",
-    "first_seen": "2026-12-13",
-    "last_verified": "2026-12-16",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "ff1787de5c3f"
-   },
-   "free": {
-    "answer": true,
-    "url": "https://transcy.io",
-    "quote": "Free plan available.",
-    "state": "found",
-    "first_seen": "2026-12-13",
-    "last_verified": "2026-12-16",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "4a9dab7f854a"
-   },
-   "docs": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "customer": {
-    "answer": true,
-    "url": "https://transcy.io",
-    "quote": "Case study video featured by",
-    "state": "found",
-    "first_seen": "2026-12-13",
-    "last_verified": "2026-12-16",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "3b27f7cf28c4"
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "updated": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "your_env": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   }
-  },
-  "score": 3,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": true,
-    "url": "https://transcy.io/pricing",
-    "quote": "Get started for free Explore pricing plans"
-   },
-   "marketplaces": [
-    "Shopify App Store"
-   ],
-   "bring_your_own": [],
-   "self_host": false,
-   "open_source": false,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": false,
-   "url": null,
-   "quote": null
-  },
   "rank": 128
  },
  {
@@ -29642,8 +29676,8 @@
    "data-reports"
   ],
   "type": "Agent",
-  "stars": 77378,
-  "star_gain_7d": 341,
+  "stars": 77417,
+  "star_gain_7d": 380,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -29654,7 +29688,7 @@
     "source": "github",
     "title": "ZhuLinsen/daily_stock_analysis",
     "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-    "date": "2026-12-13"
+    "date": "2026-12-16"
    }
   ],
   "pages_checked": [
@@ -29742,13 +29776,14 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-    "quote": "Last code push 2026-12-13",
+    "quote": "Last code push 2026-12-16",
     "state": "found",
     "first_seen": "2026-12-13",
     "last_verified": "2026-12-16",
+    "previous_quote": "Last code push 2026-12-13",
     "last_attempted": "2026-12-16",
     "rule": "1.1",
-    "hash": "6936e6f7ecd0"
+    "hash": "ad7313caf6ee"
    },
    "no_training": {
     "answer": false,
@@ -29866,8 +29901,8 @@
    "assistant"
   ],
   "type": "Agent",
-  "stars": 11453,
-  "star_gain_7d": 306,
+  "stars": 11506,
+  "star_gain_7d": 359,
   "momentum_basis": "measured",
   "sources": [
    "github"
@@ -29878,7 +29913,7 @@
     "source": "github",
     "title": "wangzan101/Mika",
     "url": "https://github.com/wangzan101/Mika",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    }
   ],
   "pages_checked": [
@@ -29886,7 +29921,7 @@
    "https://mikaphone.com"
   ],
   "page_hashes": {
-   "https://github.com/wangzan101/Mika/blob/main/README.md": "650384372b83",
+   "https://github.com/wangzan101/Mika/blob/main/README.md": "8ac25da6a048",
    "https://mikaphone.com": "4ecb375c6c68"
   },
   "coverage": {
@@ -29965,14 +30000,14 @@
    "updated": {
     "answer": true,
     "url": "https://github.com/wangzan101/Mika",
-    "quote": "Last code push 2026-12-15",
+    "quote": "Last code push 2026-12-16",
     "state": "found",
     "first_seen": "2026-12-13",
     "last_verified": "2026-12-16",
     "previous_quote": "Last code push 2026-12-14",
     "last_attempted": "2026-12-16",
     "rule": "1.1",
-    "hash": "ab4215d600d7"
+    "hash": "ad7313caf6ee"
    },
    "no_training": {
     "answer": false,
@@ -30090,7 +30125,7 @@
    "inbox-calendar"
   ],
   "type": "Agent",
-  "stars": 206,
+  "stars": 210,
   "star_gain_7d": 8,
   "momentum_basis": "estimated",
   "sources": [
@@ -30354,14 +30389,14 @@
     "url": "https://workspace.google.com/marketplace/app/hirevue_hiring_assistant_calendar_integr/36472329053",
     "usage": {
      "metric": "users",
-     "n": 13090,
+     "n": 13130,
      "text": "13K+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 13090,
+   "n": 13130,
    "text": "13K+ users"
   },
   "why": {
@@ -30611,14 +30646,14 @@
     "url": "https://workspace.google.com/marketplace/app/ai_detector_ai_checker/273593096182",
     "usage": {
      "metric": "users",
-     "n": 1256204,
+     "n": 1256959,
      "text": "1M+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 1256204,
+   "n": 1256959,
    "text": "1M+ users"
   },
   "why": {
@@ -30852,15 +30887,15 @@
     "url": "https://workspace.google.com/marketplace/app/ai_recommender_for_aliexpress/318972512031",
     "usage": {
      "metric": "users",
-     "n": 628,
-     "text": "628 users"
+     "n": 631,
+     "text": "631 users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 628,
-   "text": "628 users"
+   "n": 631,
+   "text": "631 users"
   },
   "why": {
    "kind": "product site",
@@ -31524,15 +31559,15 @@
     "url": "https://workspace.google.com/marketplace/app/ampwise_ai/497396166238",
     "usage": {
      "metric": "users",
-     "n": 42,
-     "text": "42 users"
+     "n": 44,
+     "text": "44 users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 42,
-   "text": "42 users"
+   "n": 44,
+   "text": "44 users"
   },
   "why": {
    "kind": "product site",
@@ -33349,8 +33384,8 @@
    "https://picsart.com/affiliates"
   ],
   "page_hashes": {
-   "https://picsart.com": "29bc17ff3fe7",
-   "https://picsart.com/pricing": "523ae3e41cc5",
+   "https://picsart.com": "28822ea41050",
+   "https://picsart.com/pricing": "5e6b8fd7302a",
    "https://picsart.com/privacy": "ea23e40a0883",
    "https://picsart.com/affiliates": "1eae2e63896e"
   },
@@ -33366,14 +33401,14 @@
     "url": "https://workspace.google.com/marketplace/app/picsart_ai_photo_editor_graphic_design/228592224036",
     "usage": {
      "metric": "users",
-     "n": 369579,
+     "n": 369376,
      "text": "369K+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 369579,
+   "n": 369376,
    "text": "369K+ users"
   },
   "why": {
@@ -33430,13 +33465,14 @@
    "result": {
     "answer": true,
     "url": "https://picsart.com/pricing",
-    "quote": "7x faster.",
+    "quote": "HappyWAN Prime Wan Reference input Audio Fast generation Cinematic HappyWAN Prime Wan Video up to 45s with audio from text, frames or references, about 4x faster.",
     "state": "found",
     "first_seen": "2026-12-13",
     "last_verified": "2026-12-16",
+    "previous_quote": "7x faster.",
     "last_attempted": "2026-12-16",
     "rule": "1.1",
-    "hash": "b293b72ecef6"
+    "hash": "63a802c34a30"
    },
    "updated": {
     "answer": false,
@@ -34260,7 +34296,7 @@
    "https://superhuman.com/partners"
   ],
   "page_hashes": {
-   "https://superhuman.com": "a41231097b4a",
+   "https://superhuman.com": "60f085b40de7",
    "https://superhuman.com/pricing": "22a765fe828c",
    "https://superhuman.com/privacy": "6a820c45e4a2",
    "https://superhuman.com/docs": "f0f0674391ea",
@@ -34516,8 +34552,8 @@
     "url": "https://apps.shopify.com/yozo-ai-catalog",
     "usage": {
      "metric": "reviews",
-     "n": 53,
-     "text": "53 reviews, 5.0 of 5"
+     "n": 54,
+     "text": "54 reviews, 5.0 of 5"
     }
    }
   ],
@@ -34952,7 +34988,7 @@
   "industry": "General purpose",
   "jobs": [],
   "type": "Agent",
-  "stars": 11765,
+  "stars": 11777,
   "star_gain_7d": 295,
   "momentum_basis": "estimated",
   "sources": [
@@ -35206,15 +35242,15 @@
     "url": "https://workspace.google.com/marketplace/app/ai_transcriber/453672319332",
     "usage": {
      "metric": "users",
-     "n": 626885,
-     "text": "626K+ users"
+     "n": 627033,
+     "text": "627K+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 626885,
-   "text": "626K+ users"
+   "n": 627033,
+   "text": "627K+ users"
   },
   "why": {
    "kind": "product site",
@@ -36333,14 +36369,14 @@
     "url": "https://workspace.google.com/marketplace/app/notetaker_recordings_transcriptions_for/612510475273",
     "usage": {
      "metric": "users",
-     "n": 139504,
+     "n": 139387,
      "text": "139K+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 139504,
+   "n": 139387,
    "text": "139K+ users"
   },
   "why": {
@@ -36515,244 +36551,6 @@
    "quote": null
   },
   "rank": 158
- },
- {
-  "id": "sheetautomation-com",
-  "name": "Sheet Automation - Automate Google Sheets\u2122",
-  "owner": null,
-  "description": "Automate all tasks in spreadsheet: automatic email alert, row move, data entry, due date reminder, document, report, send form, approval and workflow, with AI support and no script needed.",
-  "url": "https://sheetautomation.com",
-  "repo_url": null,
-  "license": null,
-  "industry": "Personal & everyday",
-  "jobs": [
-   "paperwork",
-   "inbox-calendar",
-   "household"
-  ],
-  "type": "Agent",
-  "stars": null,
-  "star_gain_7d": null,
-  "momentum_basis": null,
-  "sources": [
-   "google-workspace"
-  ],
-  "mentions_14d": 2,
-  "mention_links": [
-   {
-    "source": "google-workspace",
-    "title": "Sheet Automation - Automate Google Sheets\u2122: Automate all tasks in spreadsheet: automatic email alert, row move, data entry, due date reminder, document, report, send form, approval and workflow, with AI support and no script needed.",
-    "url": "https://sheetautomation.com",
-    "date": "2026-12-16"
-   }
-  ],
-  "pages_checked": [
-   "https://sheetautomation.com",
-   "https://sheetautomation.com/privacy",
-   "https://sheetautomation.com/docs"
-  ],
-  "page_hashes": {
-   "https://sheetautomation.com": "16eb85d9b07e",
-   "https://sheetautomation.com/privacy": "3ea796b9df12",
-   "https://sheetautomation.com/docs": "ade64914404a"
-  },
-  "coverage": {
-   "read": 3,
-   "unreadable": 0,
-   "not_found": 11,
-   "no_longer_found": 0
-  },
-  "marketplace_listings": [
-   {
-    "marketplace": "Google Workspace Marketplace",
-    "url": "https://workspace.google.com/marketplace/app/sheet_automation_automate_google_sheets/250108887537",
-    "usage": {
-     "metric": "users",
-     "n": 404022,
-     "text": "404K+ users"
-    }
-   }
-  ],
-  "users": {
-   "metric": "users",
-   "n": 404022,
-   "text": "404K+ users"
-  },
-  "why": {
-   "kind": "product site",
-   "matched": "automation",
-   "topics": [],
-   "job": "spreadsheet"
-  },
-  "checks": {
-   "pricing": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "free": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "docs": {
-    "answer": true,
-    "url": "https://sheetautomation.com/docs",
-    "quote": "Public documentation page",
-    "state": "found",
-    "first_seen": "2026-12-13",
-    "last_verified": "2026-12-16",
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": "06c7e19b639f"
-   },
-   "customer": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "result": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "updated": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "no_training": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "security_page": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "certification": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "your_env": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "audit_logs": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   },
-   "human_approval": {
-    "answer": false,
-    "url": null,
-    "quote": null,
-    "state": "not_found",
-    "first_seen": null,
-    "last_verified": null,
-    "last_attempted": "2026-12-16",
-    "rule": "1.1",
-    "hash": null
-   }
-  },
-  "score": 1,
-  "get_it": {
-   "reseller_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "referral_program": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "hosted_by_maker": {
-    "answer": false,
-    "url": null,
-    "quote": null
-   },
-   "marketplaces": [
-    "Google Workspace Marketplace",
-    "Zapier"
-   ],
-   "bring_your_own": [
-    "REST API"
-   ],
-   "self_host": false,
-   "open_source": false,
-   "listed_managers": [],
-   "listed_resellers": []
-  },
-  "partner_program": {
-   "answer": false,
-   "url": null,
-   "quote": null
-  },
-  "rank": 159
  },
  {
   "id": "sierra-ai",
@@ -36969,7 +36767,7 @@
    "url": "https://sierra.ai/partners",
    "quote": "Become a Partner"
   },
-  "rank": 160
+  "rank": 159
  },
  {
   "id": "vauntos-com",
@@ -37194,7 +36992,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 161
+  "rank": 160
  },
  {
   "id": "infernalazazel-ghost-job",
@@ -37209,7 +37007,7 @@
    "screen-applicants"
   ],
   "type": "Agent",
-  "stars": 295,
+  "stars": 299,
   "star_gain_7d": 25,
   "momentum_basis": "estimated",
   "sources": [
@@ -37409,7 +37207,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 162
+  "rank": 161
  },
  {
   "id": "livepolls-app",
@@ -37461,8 +37259,8 @@
   "page_hashes": {
    "https://www.livepolls.app/apps": "a4a2e4564360",
    "https://www.livepolls.app": "661091eee73f",
-   "https://www.livepolls.app/pricing": "22706d3bcf9a",
-   "https://www.livepolls.app/privacy": "2a0b82ff4497"
+   "https://www.livepolls.app/pricing": "1c2b1855403e",
+   "https://www.livepolls.app/privacy": "896edcdcef98"
   },
   "coverage": {
    "read": 4,
@@ -37657,7 +37455,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 163
+  "rank": 162
  },
  {
   "id": "everestwebdeals-co",
@@ -37714,14 +37512,14 @@
     "url": "https://workspace.google.com/marketplace/app/ai_presentation_maker_ai_slide_maker_ai/274471303090",
     "usage": {
      "metric": "users",
-     "n": 44120,
+     "n": 44155,
      "text": "44K+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 44120,
+   "n": 44155,
    "text": "44K+ users"
   },
   "why": {
@@ -37896,7 +37694,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 164
+  "rank": 163
  },
  {
   "id": "6sense-com",
@@ -38107,7 +37905,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 165
+  "rank": 164
  },
  {
   "id": "ada-cx",
@@ -38316,7 +38114,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 166
+  "rank": 165
  },
  {
   "id": "agentova-ai",
@@ -38539,7 +38337,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 167
+  "rank": 166
  },
  {
   "id": "gptsidebar-com",
@@ -38589,14 +38387,14 @@
     "url": "https://workspace.google.com/marketplace/app/ai_sidebar/227752120474",
     "usage": {
      "metric": "users",
-     "n": 95129,
+     "n": 95264,
      "text": "95K+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 95129,
+   "n": 95264,
    "text": "95K+ users"
   },
   "why": {
@@ -38770,7 +38568,7 @@
    "url": null,
    "quote": null
   },
-  "rank": 168
+  "rank": 167
  },
  {
   "id": "alttextgeneratorai-com",
@@ -38994,6 +38792,232 @@
    "answer": false,
    "url": null,
    "quote": null
+  },
+  "rank": 168
+ },
+ {
+  "id": "avada-io",
+  "name": "Avada AI SEO Visibility",
+  "owner": null,
+  "description": "Powerful Shopify SEO app to boost your store ranking. Audit SEO, fix issues, improve speed, and use AI to optimize content and grow organic traffic.",
+  "url": "https://docs.avada.io",
+  "repo_url": null,
+  "license": null,
+  "industry": "E-commerce",
+  "jobs": [
+   "content",
+   "compliance"
+  ],
+  "type": "Agent",
+  "stars": null,
+  "star_gain_7d": null,
+  "momentum_basis": null,
+  "sources": [
+   "shopify"
+  ],
+  "mentions_14d": 2,
+  "mention_links": [
+   {
+    "source": "shopify",
+    "title": "Avada AI SEO Visibility: Powerful Shopify SEO app to boost your store ranking. Audit SEO, fix issues, improve speed, and use AI to optimize content and grow organic traffic.",
+    "url": "https://docs.avada.io",
+    "date": "2026-12-16"
+   }
+  ],
+  "pages_checked": [
+   "https://docs.avada.io"
+  ],
+  "page_hashes": {
+   "https://docs.avada.io": "a28cf66f6371"
+  },
+  "coverage": {
+   "read": 1,
+   "unreadable": 0,
+   "not_found": 12,
+   "no_longer_found": 0
+  },
+  "marketplace_listings": [
+   {
+    "marketplace": "Shopify App Store",
+    "url": "https://apps.shopify.com/avada-seo-suite",
+    "usage": {
+     "metric": "reviews",
+     "n": 4454,
+     "text": "4454 reviews, 4.9 of 5"
+    }
+   }
+  ],
+  "users": null,
+  "why": {
+   "kind": "product site",
+   "matched": "ai",
+   "topics": [],
+   "job": "seo"
+  },
+  "checks": {
+   "pricing": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "free": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "docs": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "customer": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "result": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "updated": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "no_training": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "security_page": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "certification": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "your_env": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "audit_logs": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   },
+   "human_approval": {
+    "answer": false,
+    "url": null,
+    "quote": null,
+    "state": "not_found",
+    "first_seen": null,
+    "last_verified": null,
+    "last_attempted": "2026-12-16",
+    "rule": "1.1",
+    "hash": null
+   }
+  },
+  "score": 0,
+  "get_it": {
+   "reseller_program": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "referral_program": {
+    "answer": true,
+    "url": "https://docs.avada.io",
+    "quote": "\u2026referral programs\u2026"
+   },
+   "hosted_by_maker": {
+    "answer": false,
+    "url": null,
+    "quote": null
+   },
+   "marketplaces": [
+    "Shopify App Store"
+   ],
+   "bring_your_own": [],
+   "self_host": false,
+   "open_source": false,
+   "listed_managers": [],
+   "listed_resellers": []
+  },
+  "partner_program": {
+   "answer": true,
+   "url": "https://docs.avada.io",
+   "quote": "\u2026referral programs\u2026"
   },
   "rank": 169
  },
@@ -39246,7 +39270,7 @@
    "https://deal.ai"
   ],
   "page_hashes": {
-   "https://deal.ai": "fbba5b900166"
+   "https://deal.ai": "ae036d0e44b8"
   },
   "coverage": {
    "read": 1,
@@ -40135,15 +40159,15 @@
     "url": "https://workspace.google.com/marketplace/app/gpt_for_google_workspace_by_coregpt/845108372332",
     "usage": {
      "metric": "users",
-     "n": 177535,
-     "text": "177K+ users"
+     "n": 178005,
+     "text": "178K+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 177535,
-   "text": "177K+ users"
+   "n": 178005,
+   "text": "178K+ users"
   },
   "why": {
    "kind": "product site",
@@ -41234,14 +41258,14 @@
     "url": "https://workspace.google.com/marketplace/app/seo_content_writing_tool_free_assistant/1018706336121",
     "usage": {
      "metric": "users",
-     "n": 8075,
+     "n": 8084,
      "text": "8K+ users"
     }
    }
   ],
   "users": {
    "metric": "users",
-   "n": 8075,
+   "n": 8084,
    "text": "8K+ users"
   },
   "why": {
