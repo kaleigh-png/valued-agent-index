@@ -1,6 +1,6 @@
 {
  "rubric_version": "1.1",
- "run_at": "2026-12-17T11:23+00:00",
+ "run_at": "2026-12-18T10:54+00:00",
  "window_days": 14,
  "min_sources_requested": 1,
  "min_sources_applied": 1,
@@ -96,5 +96,5 @@
    "question": "Human approval step before it acts?"
   }
  ],
- "agents": 183
+ "agents": 181
 }
