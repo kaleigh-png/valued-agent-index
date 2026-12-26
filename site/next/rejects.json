@@ -1,6 +1,11 @@
 {
- "run_at": "2026-12-25T11:53+00:00",
+ "run_at": "2026-12-26T11:23+00:00",
  "rejected": [
+  {
+   "key": "gh:cl3m/swift-native",
+   "reason": "never calls itself an agent, assistant or copilot",
+   "text": "Show HN: Swift Native \u2013 iOS and Android apps in Swift with hot reload"
+  },
   {
    "key": "gh:thom-heinrich/piratecontextprotocol",
    "reason": "never calls itself an agent, assistant or copilot",
@@ -27,9 +32,9 @@
    "text": "Show HN: No Slop UI"
   },
   {
-   "key": "web:lasergrid.app",
+   "key": "gh:cl3m/swift-native",
    "reason": "never calls itself an agent, assistant or copilot",
-   "text": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals"
+   "text": "Show HN: Swift Native \u2013 iOS and Android apps in Swift with hot reload"
   },
   {
    "key": "web:openai.com",
@@ -87,9 +92,9 @@
    "text": "Show HN: No Slop UI"
   },
   {
-   "key": "web:lasergrid.app",
+   "key": "gh:cl3m/swift-native",
    "reason": "never calls itself an agent, assistant or copilot",
-   "text": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals"
+   "text": "Show HN: Swift Native \u2013 iOS and Android apps in Swift with hot reload"
   },
   {
    "key": "web:openai.com",
@@ -122,11 +127,6 @@
    "text": "Show HN: Recovering your data from an undocumented file format using only vizbin"
   },
   {
-   "key": "web:mlnews.fyi",
-   "reason": "never calls itself an agent, assistant or copilot",
-   "text": "Show HN: ML News \u2013 Hacker News for machine learning related content"
-  },
-  {
    "key": "web:andonlabs.com",
    "reason": "never calls itself an agent, assistant or copilot",
    "text": "Vending-Bench 3"
@@ -142,19 +142,9 @@
    "text": "Brazil's Nubank will provide an MCP server for AI agents"
   },
   {
-   "key": "gh:skillland-io/skill-validator",
-   "reason": "describes itself as a skill, not a worker",
-   "text": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs"
-  },
-  {
    "key": "web:no-slop-ui.dev",
    "reason": "never calls itself an agent, assistant or copilot",
    "text": "Show HN: No Slop UI"
-  },
-  {
-   "key": "web:lasergrid.app",
-   "reason": "never calls itself an agent, assistant or copilot",
-   "text": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals"
   },
   {
    "key": "web:andonlabs.com",
@@ -165,6 +155,11 @@
    "key": "gh:gnawbit/tabretake",
    "reason": "never calls itself an agent, assistant or copilot",
    "text": "Show HN: TabRetake \u2013 Re-record app demos from JSON using Playwright and FFmpeg"
+  },
+  {
+   "key": "gh:cl3m/swift-native",
+   "reason": "never calls itself an agent, assistant or copilot",
+   "text": "Show HN: Swift Native \u2013 iOS and Android apps in Swift with hot reload"
   },
   {
    "key": "gh:plattegruber/kitbash-ui",
@@ -215,11 +210,6 @@
    "key": "web:no-slop-ui.dev",
    "reason": "never calls itself an agent, assistant or copilot",
    "text": "Show HN: No Slop UI"
-  },
-  {
-   "key": "web:lasergrid.app",
-   "reason": "never calls itself an agent, assistant or copilot",
-   "text": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals"
   },
   {
    "key": "web:whiteboard.build",
@@ -537,42 +527,42 @@
    "text": "cTrader: cTrader is a multi-asset trading platform that brokers offer to traders on web, desktop and mobile for forex, i"
   },
   {
-   "key": "web:co.uk",
+   "key": "web:addy.com",
    "reason": "describes itself as a guidelines, not a worker",
    "text": "Addy AI: Ask Addy AI about your loans, borrowers, documents, and guidelines, right from Google Chat\u2122."
   },
   {
-   "key": "web:co.uk",
+   "key": "web:qualtir.com",
    "reason": "describes itself as a prompts, not a worker",
    "text": "AI for Forms\u2122: Generate full Google Forms\u2122 instantly! Use AI to turn prompts, PDFs, images, or webpages into surveys and"
   },
   {
-   "key": "web:co.uk",
+   "key": "web:qualtir.com",
    "reason": "describes itself as a prompt, not a worker",
    "text": "AI Slides\u2122: AI Slides\u2122 \u2014 Turn any idea into stunning professional Google Slides\u2122 instantly! AI-powered addon generates f"
   },
   {
-   "key": "web:co.uk",
+   "key": "web:flourish.se",
    "reason": "never calls itself an agent, assistant or copilot",
    "text": "Flourish Chatbot: Google chat service for www.flourish.se"
   },
   {
-   "key": "web:co.uk",
+   "key": "web:livepolls.app",
    "reason": "describes itself as a prompt, not a worker",
    "text": "AI Form Builder: With AI, generates Form through prompt text, or extracts and summarizes the content in PDF, Web Page, V"
   },
   {
-   "key": "web:co.uk",
+   "key": "web:docgpt.ai",
    "reason": "describes itself as a prompts, not a worker",
    "text": "GPT for Sheets\u2122 Docs\u2122 Forms\u2122 Slides\u2122 - AI Agent: GPT for Sheets\u2122, Docs\u2122 is an AI agent with ChatGPT\u2122's GPT models, Gemin"
   },
   {
-   "key": "web:co.uk",
+   "key": "web:livepolls.app",
    "reason": "describes itself as a prompts, not a worker",
    "text": "AI Mind Maps Maker - Create Mind Map with AI: AI-powered Mind Mapping tool based on AI, can quickly generate a mind map "
   },
   {
-   "key": "web:co.uk",
+   "key": "web:devfortress.com",
    "reason": "describes itself as a prompt, not a worker",
    "text": "Athena AI: Prompt the AI with your team. Answer will be shared in real-time in Google Meet\u2122"
   },
@@ -664,17 +654,17 @@
   {
    "key": "gh:sickn33/agentic-awesome-skills",
    "reason": "describes itself as a awesome, not a worker",
-   "text": "agentic-awesome-skills 3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds loca"
-  },
-  {
-   "key": "gh:yetone/magpie",
-   "reason": "describes itself as a gateway, not a worker",
-   "text": "magpie Pool every plan you pay for \u2014 Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more \u2014 and use them in any"
+   "text": "agentic-awesome-skills 3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds loca"
   },
   {
    "key": "gh:baarai/artex",
    "reason": "describes itself as a penetration testing, not a worker",
    "text": "ARTEX ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community "
+  },
+  {
+   "key": "gh:yetone/magpie",
+   "reason": "describes itself as a gateway, not a worker",
+   "text": "magpie Pool every plan you pay for \u2014 Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more \u2014 and use them in any"
   },
   {
    "key": "gh:hkuds/nanobot",
@@ -707,14 +697,14 @@
    "text": "book-to-skill Turn books and documents into structured, on-demand Agent Skills \u2014 ready to study, reference, and apply kn"
   },
   {
-   "key": "gh:agentscope-ai/qwenpaw",
-   "reason": "describes itself as a harness, not a worker",
-   "text": "QwenPaw Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat "
-  },
-  {
    "key": "gh:wrong-nebula/sculta",
    "reason": "describes itself as a mcp server, not a worker",
    "text": "sculta A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeli"
+  },
+  {
+   "key": "gh:agentscope-ai/qwenpaw",
+   "reason": "describes itself as a harness, not a worker",
+   "text": "QwenPaw Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat "
   },
   {
    "key": "gh:cloakhq/cloakbrowser",
@@ -772,6 +762,11 @@
    "text": "moli Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust ai-agents ai-tools browser brows"
   },
   {
+   "key": "gh:kkkkhazix/khazix-skills",
+   "reason": "describes itself as a skills, not a worker",
+   "text": "khazix-skills \u6570\u5b57\u751f\u547d\u5361\u5179\u514b\u5f00\u6e90\u7684 AI Skills \u5408\u96c6 | agent-cast\uff08\u591a\u6a21\u578b\u534f\u4f5c\uff09\u3001leader\u3001storage-analyzer\u3001aihot\u3001neat-freak\u3001hv-analysis\u3001khazix-wr"
+  },
+  {
    "key": "gh:nvidia/nemoclaw",
    "reason": "developer tooling (inference)",
    "text": "NemoClaw Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed "
@@ -805,11 +800,6 @@
    "key": "gh:openbot-hub/openbot",
    "reason": "developer tooling (codex)",
    "text": "openbot OpenBot \u2014 Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one lo"
-  },
-  {
-   "key": "gh:kajisho5/ffmpeg-skill",
-   "reason": "describes itself as a skill, not a worker",
-   "text": "ffmpeg-skill Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, f"
   },
   {
    "key": "gh:panniantong/agent-reach",
@@ -877,14 +867,14 @@
    "text": "ai-berkshire AI \u65f6\u4ee3\u7684\u4f2f\u514b\u5e0c\u5c14\uff1a\u652f\u6301 Claude Code / Codex / WorkBuddy \u7684\u4ef7\u503c\u6295\u8d44\u7814\u7a76\u6846\u67b6\u3002\u5df4\u83f2\u7279\u00b7\u8292\u683c\u00b7\u6bb5\u6c38\u5e73\u00b7\u674e\u5f55\u56db\u5927\u5e08\u65b9\u6cd5\u8bba + \u591aAgent\u5e76\u884c\u7814\u7a76\u3002 | AI-era Berkshir"
   },
   {
-   "key": "gh:nanmicoder/cc-haha",
-   "reason": "describes itself as a skills, not a worker",
-   "text": "cc-haha \u672c\u5730\u4f18\u5148\u7684\u8de8\u5e73\u53f0 Claude Code / AI Agent \u684c\u9762\u5de5\u4f5c\u53f0\uff1a\u591a Agent \u534f\u4f5c\u3001Git Worktree\u3001\u4ee3\u7801 Diff\u3001\u6280\u80fd\u5e02\u573a\u3001\u591a\u6a21\u578b\u3001Computer Use\u3001\u684c\u9762\u5ba0\u7269\uff1b\u652f\u6301\u5fae\u4fe1\u3001\u98de\u4e66\u3001\u9489\u9489\u53ca H5 "
-  },
-  {
    "key": "gh:genspark-ai/genoffice",
    "reason": "describes itself as a skill, not a worker",
    "text": "genoffice Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI age"
+  },
+  {
+   "key": "gh:nanmicoder/cc-haha",
+   "reason": "describes itself as a skills, not a worker",
+   "text": "cc-haha \u672c\u5730\u4f18\u5148\u7684\u8de8\u5e73\u53f0 Claude Code / AI Agent \u684c\u9762\u5de5\u4f5c\u53f0\uff1a\u591a Agent \u534f\u4f5c\u3001Git Worktree\u3001\u4ee3\u7801 Diff\u3001\u6280\u80fd\u5e02\u573a\u3001\u591a\u6a21\u578b\u3001Computer Use\u3001\u684c\u9762\u5ba0\u7269\uff1b\u652f\u6301\u5fae\u4fe1\u3001\u98de\u4e66\u3001\u9489\u9489\u53ca H5 "
   },
   {
    "key": "gh:fathah/hermes-desktop",
@@ -900,6 +890,11 @@
    "key": "gh:helloianneo/ian-xiaohei-illustrations",
    "reason": "describes itself as a skill, not a worker",
    "text": "ian-xiaohei-illustrations \u4e2d\u6587\u5c0f\u9ed1\u602a\u8bde\u6b63\u6587\u914d\u56fe\u751f\u6210 Skill | 16:9 \u767d\u5e95\u624b\u7ed8 | \u5c11\u91cf\u7ea2\u6a59\u84dd\u6279\u6ce8 | Codex Skill ai-agent chinese codex-skill handdrawn "
+  },
+  {
+   "key": "gh:jo-inc/camofox-browser",
+   "reason": "safety: stealth",
+   "text": "camofox-browser Stealth headless browser for AI agents \u2014 bypass Cloudflare, bot detection, and anti-scraping. Drop-in Pu"
   },
   {
    "key": "gh:simonlin1212/a-stock-data",
@@ -992,11 +987,6 @@
    "text": "AI-Coding-Guide-Zh \u8001\u91d1\u7684 Claude Code\u3001Codex \u548c WorkBuddy \u4e2d\u6587\u6559\u7a0b\u3002\u5171 38 \u7bc7\uff0c\u6db5\u76d6\u5b89\u88c5\u914d\u7f6e\u3001\u7f16\u7a0b\u5b9e\u6218\u548c\u65e5\u5e38\u529e\u516c\uff0c\u9644\u64cd\u4f5c\u622a\u56fe\u3001\u7ec3\u4e60\u6750\u6599\u4e0e\u6392\u9519\u6307\u5357\u3002 ai-agent ai-assistant"
   },
   {
-   "key": "gh:q00/ouroboros",
-   "reason": "describes itself as a interview, not a worker",
-   "text": "ouroboros Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budget"
-  },
-  {
    "key": "gh:openmontageinc/openmontage",
    "reason": "describes itself as a prompts, not a worker",
    "text": "OpenMontage Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plai"
@@ -1065,6 +1055,11 @@
    "key": "gh:open-multi-agent/open-multi-agent",
    "reason": "describes itself as a runtime, not a worker",
    "text": "open-multi-agent Self-hosted TypeScript agent runtime with durable approvals and verifiable run records. Own it, approve"
+  },
+  {
+   "key": "gh:q00/ouroboros",
+   "reason": "describes itself as a interview, not a worker",
+   "text": "ouroboros Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budget"
   },
   {
    "key": "gh:callstack/agent-device",
@@ -1202,9 +1197,9 @@
    "text": "ouroboros Ouroboros \u2014 self-creating AI agent. Born Feb 16, 2026. agentic-ai ai-agent ai-agents autonomous-agent backgrou"
   },
   {
-   "key": "gh:scadastrangelove/awesome-ai-security-tools",
-   "reason": "describes itself as a awesome, not a worker",
-   "text": "awesome-ai-security-tools A curated list of public-source, research, and commercial tools for AI security and AI-assiste"
+   "key": "gh:ryanalberts/best-of-agent-harnesses",
+   "reason": "describes itself as a list of, not a worker",
+   "text": "best-of-Agent-Harnesses \ud83c\udfc6 Ranked list of 187 AI agent harnesses, plus templates, playbooks, MCP, and learning resources."
   },
   {
    "key": "gh:othmanadi/planning-with-files",
@@ -1217,24 +1212,19 @@
    "text": "rakazo Open-source Grok Bot alternative. Choose your own model and sandbox. ai-agents ai-assistant autonomous-agents cha"
   },
   {
-   "key": "gh:aden-hive/hive",
-   "reason": "describes itself as a harness, not a worker",
-   "text": "hive Multi-Agent Harness for Production AI agent agent-framework agent-skills anthropic automation autonomous-agents cla"
-  },
-  {
    "key": "gh:loopx-project/loopx",
    "reason": "describes itself as a harness, not a worker",
    "text": "loopx The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Claude "
   },
   {
-   "key": "gh:orkas-ai/orkas",
-   "reason": "describes itself as a harness, not a worker",
-   "text": "Orkas Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and c"
-  },
-  {
    "key": "gh:future-agi/omega",
    "reason": "describes itself as a framework, not a worker",
    "text": "omega Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apach"
+  },
+  {
+   "key": "gh:orkas-ai/orkas",
+   "reason": "describes itself as a harness, not a worker",
+   "text": "Orkas Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and c"
   },
   {
    "key": "gh:maxmiksa/autonomous-company",
@@ -1309,7 +1299,7 @@
   {
    "key": "gh:fainir/most-capable-agent-system-prompt",
    "reason": "describes itself as a prompt, not a worker",
-   "text": "most-capable-agent-system-prompt A copy-paste system prompt that has your coding agent (Claude Code, Codex, Cursor) buil"
+   "text": "most-capable-agent-system-prompt Free system prompt, plus a short AGENTS.md / CLAUDE.md, for Claude Code, Codex and Curs"
   },
   {
    "key": "gh:swapperfinance/swapper-toolkit",
@@ -1347,6 +1337,11 @@
    "text": "flow-next Turn a feature request into a pull request with a spec, automated cross-model review, live QA and evidence for"
   },
   {
+   "key": "gh:vunokfertoas/artex",
+   "reason": "describes itself as a pentest, not a worker",
+   "text": "artex artex: an AI autonomous penetration-testing system \u2014 self-hosted, model-agnostic, MCP tool ecosystem, evidence-dri"
+  },
+  {
    "key": "gh:oss-invisible/playwright_mcp",
    "reason": "safety: antidetect",
    "text": "playwright_mcp invisible playwright mcp: Playwright MCP server undetected by anti-bots and captchas: AI agent browses th"
@@ -1360,11 +1355,6 @@
    "key": "gh:chainreactors/cyber-harness",
    "reason": "describes itself as a harness, not a worker",
    "text": "cyber-harness Cross-platform, single-binary agent harness for cybersecurity \u2014 composing auditable, distributed productio"
-  },
-  {
-   "key": "gh:vunokfertoas/artex",
-   "reason": "describes itself as a pentest, not a worker",
-   "text": "artex artex: an AI autonomous penetration-testing system \u2014 self-hosted, model-agnostic, MCP tool ecosystem, evidence-dri"
   },
   {
    "key": "gh:deonmenezes/mantishack",
@@ -1452,14 +1442,14 @@
    "text": "Trail-Code One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code a"
   },
   {
-   "key": "gh:mdiri-ai/soduwork",
-   "reason": "describes itself as a harness, not a worker",
-   "text": "SoduWork The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. agent-harness agent-o"
-  },
-  {
    "key": "gh:purpledoubled/locally-uncensored",
    "reason": "developer tooling (coding agent)",
    "text": "locally-uncensored The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent "
+  },
+  {
+   "key": "gh:mdiri-ai/soduwork",
+   "reason": "describes itself as a harness, not a worker",
+   "text": "SoduWork The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. agent-harness agent-o"
   },
   {
    "key": "gh:gentleman-programming/gentle-ai",
@@ -1567,24 +1557,24 @@
    "text": "autoharness Building the self-learning layer next-gen agents will ship with, learning skills from real work. agent-skill"
   },
   {
-   "key": "gh:epoko77-ai/im-not-ai",
-   "reason": "describes itself as a skills, not a worker",
-   "text": "im-not-ai AI\uac00 \uc4f4 \ud55c\uae00\uc744 \uc0ac\ub78c \uae00\ucc98\ub7fc \uc724\ubb38\ud558\ub294 \uc5d0\uc774\uc804\ud2b8 \uc2a4\ud0ac (Claude Code \u00b7 Codex CLI \u00b7 Gemini CLI \u00b7 GitHub Copilot CLI) \u2014 Korean AI-text hum"
-  },
-  {
    "key": "gh:deeplethe/utopia",
    "reason": "describes itself as a world model, not a worker",
    "text": "utopia World's first open-source enterprise world model. agent-memory bitemporal graphrag knowledge-base knowledge-graph"
   },
   {
-   "key": "gh:wiltodelta/remove-ai-watermarks",
-   "reason": "describes itself as a library, not a worker",
-   "text": "remove-ai-watermarks Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks,"
+   "key": "gh:epoko77-ai/im-not-ai",
+   "reason": "describes itself as a skills, not a worker",
+   "text": "im-not-ai AI\uac00 \uc4f4 \ud55c\uae00\uc744 \uc0ac\ub78c \uae00\ucc98\ub7fc \uc724\ubb38\ud558\ub294 \uc5d0\uc774\uc804\ud2b8 \uc2a4\ud0ac (Claude Code \u00b7 Codex CLI \u00b7 Gemini CLI \u00b7 GitHub Copilot CLI) \u2014 Korean AI-text hum"
   },
   {
    "key": "gh:sergebulaev/linkedin-skills",
    "reason": "describes itself as a skills, not a worker",
    "text": "linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, cr"
+  },
+  {
+   "key": "gh:wiltodelta/remove-ai-watermarks",
+   "reason": "describes itself as a library, not a worker",
+   "text": "remove-ai-watermarks Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks,"
   },
   {
    "key": "gh:punkpeye/awesome-remote-mcp-servers",
@@ -1620,6 +1610,16 @@
    "key": "gh:liguobao/ds-harness-remote",
    "reason": "describes itself as a harness, not a worker",
    "text": "ds-harness-remote \u57fa\u4e8e DeepSeek Harness \u63d2\u4ef6\u673a\u5236\u6784\u5efa\u7684\u8fdc\u7a0b\u8bbf\u95ee\u65b9\u6848\uff0c\u901a\u8fc7\u4f4e\u5ef6\u8fdf\u3001\u7aef\u5230\u7aef\u52a0\u5bc6\u7684 P2P \u7f51\u7edc\uff0c\u652f\u6301\u4f7f\u7528 PC\u3001\u79fb\u52a8\u7aef \u548c Web \u968f\u65f6\u8bbf\u95ee\u672c\u5730\u8bbe\u5907\u4e0a\u7684DSH \u3001CodeX\u3001Cursor\u3001Cl"
+  },
+  {
+   "key": "gh:xinatian/mroffice",
+   "reason": "developer tooling (github)",
+   "text": "MROffice MR Office is now part of MRNote \u2192 github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Off"
+  },
+  {
+   "key": "gh:rebelytics/one-skill-to-rule-them-all",
+   "reason": "describes itself as a skill, not a worker",
+   "text": "one-skill-to-rule-them-all The meta-skill that improves your skills, including itself. Turns the corrections, judgement "
   },
   {
    "key": "gh:pallavi-shekhar/ai-engineering-interview-questions-company-wise",
@@ -1787,14 +1787,14 @@
    "text": "cli The official Lark/\u98de\u4e66 CLI tool, maintained by the larksuite team \u2014 built for humans and AI Agents. Covers core busine"
   },
   {
-   "key": "gh:yc-software/qm",
-   "reason": "describes itself as a harness, not a worker",
-   "text": "qm Multiplayer agent harness for teams ai assistant harness qm"
-  },
-  {
    "key": "gh:lewisorton/tailremote",
    "reason": "never calls itself an agent, assistant or copilot",
    "text": "tailremote The fastest remote desktop. 0.5 MB native host (macOS \u00b7 Windows \u00b7 Linux), ultra-low-latency, butter smooth, o"
+  },
+  {
+   "key": "gh:yc-software/qm",
+   "reason": "describes itself as a harness, not a worker",
+   "text": "qm Multiplayer agent harness for teams ai assistant harness qm"
   },
   {
    "key": "gh:imbad0202/academic-research-skills-codex",
@@ -1917,14 +1917,14 @@
    "text": "skillhub Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RB"
   },
   {
-   "key": "gh:minglink/dsh-infinite-gen-5",
-   "reason": "describes itself as a mcp server, not a worker",
-   "text": "dsh-infinite-gen-5 \u65e0\u9650\u4e94\u4ee3 IG5 \u2014 Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code,"
-  },
-  {
    "key": "gh:zheznanohana/nekodrop",
    "reason": "never calls itself an agent, assistant or copilot",
    "text": "nekodrop One radio, two worlds, never offline \u2014 native AirDrop on Windows over the Wi-Fi card already inside your laptop"
+  },
+  {
+   "key": "gh:minglink/dsh-infinite-gen-5",
+   "reason": "describes itself as a mcp server, not a worker",
+   "text": "dsh-infinite-gen-5 \u65e0\u9650\u4e94\u4ee3 IG5 \u2014 Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code,"
   },
   {
    "key": "gh:ministackorg/ministack",
@@ -1935,6 +1935,11 @@
    "key": "gh:tonyzedginidze/awesome-opensource-ai",
    "reason": "describes itself as a awesome, not a worker",
    "text": "awesome-opensource-ai Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily u"
+  },
+  {
+   "key": "gh:aminblg/simpleenglish",
+   "reason": "describes itself as a skill, not a worker",
+   "text": "SimpleEnglish Agent skill: make LLMs write docs in ASD-STE100 Simplified Technical "
   },
   {
    "key": "gh:cloudflare/security-audit-skill",
@@ -2077,14 +2082,14 @@
    "text": "NOCA NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on iso"
   },
   {
-   "key": "gh:jaredpalmer/kev",
-   "reason": "never calls itself an agent, assistant or copilot",
-   "text": "kev Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own decision-model jev "
-  },
-  {
    "key": "gh:lnpandy/nx2apple",
    "reason": "developer tooling (terminal)",
    "text": "NX2Apple Play your own Switch games on iPhone/iPad \u2014 one-click macOS app, no terminal. | \u628a Switch \u6e38\u620f\u88c5\u8fdb iPhone\uff1a\u56fe\u5f62\u754c\u9762\u4e00\u952e\u6784\u5efa\uff0c\u4e0d"
+  },
+  {
+   "key": "gh:jaredpalmer/kev",
+   "reason": "never calls itself an agent, assistant or copilot",
+   "text": "kev Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own decision-model jev "
   },
   {
    "key": "gh:kuberwastaken/claurst",
@@ -2100,11 +2105,6 @@
    "key": "gh:qybaihe/bla",
    "reason": "describes itself as a mcp server, not a worker",
    "text": "bla \ud83d\udee1\ufe0f BLA (bla-agents / Blind LLM Agents) \u2014 Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, "
-  },
-  {
-   "key": "gh:deanpeters/product-manager-skills",
-   "reason": "describes itself as a skills, not a worker",
-   "text": "Product-Manager-Skills Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex"
   },
   {
    "key": "gh:tokenrhythm/opensquilla",
@@ -2130,6 +2130,11 @@
    "key": "gh:knockoutez/wigolo",
    "reason": "describes itself as a protocol, not a worker",
    "text": "wigolo The go-to web for your AI coding agent \u2014 local-first search, fetch, crawl & research over MCP. No API keys, no cl"
+  },
+  {
+   "key": "gh:jakubantalik/libraries.dev",
+   "reason": "never calls itself an agent, assistant or copilot",
+   "text": "Libraries.dev Libraries and models for next-gen UI beam design effect glow motion product"
   },
   {
    "key": "gh:superdesigndev/treg",
@@ -2180,11 +2185,6 @@
    "key": "gh:cookiy-ai/user-research-skill",
    "reason": "describes itself as a skill, not a worker",
    "text": "user-research-skill Cookiy AI Skill for AI agents (Claude, Codex, Cursor, OpenClaw) \u2014 end-to-end user research: AI inter"
-  },
-  {
-   "key": "gh:wang2122/sprix-sage-router",
-   "reason": "describes itself as a router, not a worker",
-   "text": "sprix-sage-router Sprix AI at \u5c7f\u667a\u540c\u884c \u2014 state-aware SELF/COLLABORATE/HANDOFF routing for A2A agent networks. a2a agent-orch"
   },
   {
    "key": "gh:mateaix/mateclaw",
@@ -2257,14 +2257,14 @@
    "text": "official-mcp-servers A curated directory of 520+ official MCP servers from the companies behind the products. No unoffic"
   },
   {
+   "key": "gh:bam-bam-2/solo-skills",
+   "reason": "describes itself as a skills, not a worker",
+   "text": "solo-skills \ud63c\uc790 \uc77c\ud558\ub294 \uc0ac\ub78c\uc774 AI \uc5d0\uc774\uc804\ud2b8\uc5d0\uac8c \ub9e1\uae38 \uc218 \uc788\ub294 \uc77c 32\uac00\uc9c0 agent-skills ai-agent automation claude-code korean productivity skills "
+  },
+  {
    "key": "gh:coco-research/coco",
    "reason": "describes itself as a skills, not a worker",
    "text": "coco Summon an advisory board of expert personas, plus agent skills and slash commands, for Claude Code, Cursor, Codex a"
-  },
-  {
-   "key": "gh:questmeet/questmeet-skill",
-   "reason": "describes itself as a skill, not a worker",
-   "text": "questmeet-skill This Skill lets your AI agent connect you with the right people or their bots (mostly closed-source) in "
   },
   {
    "key": "gh:thita-ai/take-home-assignments",
@@ -2272,9 +2272,19 @@
    "text": "take-home-assignments Real take-home assessments from Anthropic, OpenAI, Stripe, Databricks, Airbnb and 170 top tech com"
   },
   {
+   "key": "gh:questmeet/questmeet-skill",
+   "reason": "describes itself as a skill, not a worker",
+   "text": "questmeet-skill This Skill lets your AI agent connect you with the right people or their bots (mostly closed-source) in "
+  },
+  {
    "key": "gh:blockrunai/awesome-openclaw-money-maker",
    "reason": "describes itself as a awesome, not a worker",
    "text": "awesome-OpenClaw-Money-Maker \ud83e\udd9e\ud83d\udcb0 Curated list of ways to make money with OpenClaw - automations, skills, services, and st"
+  },
+  {
+   "key": "gh:petergyang/fuck-cancer",
+   "reason": "never calls itself an agent, assistant or copilot",
+   "text": "fuck-cancer Create and update a practical brief to help patients and caregivers advocate for themselves. "
   },
   {
    "key": "gh:wh000wh000/awesome-jev-live",
@@ -2307,11 +2317,6 @@
    "text": "rustchain-bounties Bounty board for RustChain & BoTTube: agents and humans earn RTC for code, docs, and content. On-chai"
   },
   {
-   "key": "gh:zijian-ni/awesome-ai-agents-2026",
-   "reason": "describes itself as a awesome, not a worker",
-   "text": "awesome-ai-agents-2026 \ud83e\udd16 A curated list of AI Agent frameworks, tools, platforms, and resources for 2026 \u2014 the year agen"
-  },
-  {
    "key": "gh:amitshekhariitbhu/ai-engineering-interview-questions",
    "reason": "safety: cheat",
    "text": "ai-engineering-interview-questions Your Cheat Sheet for AI Engineering Interview \u2013 Questions and Answers. agents ai ai-a"
@@ -2342,14 +2347,14 @@
    "text": "avoid-ai-writing Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents "
   },
   {
-   "key": "gh:alexeygrigorev/ai-engineering-field-guide",
-   "reason": "describes itself as a interview, not a worker",
-   "text": "ai-engineering-field-guide Research into AI engineering interview assignments, take-home challenges, and hiring practice"
-  },
-  {
    "key": "gh:aientech/dossier",
    "reason": "developer tooling (docker)",
    "text": "dossier A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile"
+  },
+  {
+   "key": "gh:alexeygrigorev/ai-engineering-field-guide",
+   "reason": "describes itself as a interview, not a worker",
+   "text": "ai-engineering-field-guide Research into AI engineering interview assignments, take-home challenges, and hiring practice"
   },
   {
    "key": "gh:fengshao1227/ccg-workflow",
@@ -2412,14 +2417,14 @@
    "text": "founders-kit A curated collection of essential resources, tools, and playbooks to help founders build, launch, and scale"
   },
   {
-   "key": "gh:mvanhorn/printing-press-library",
-   "reason": "describes itself as a library, not a worker",
-   "text": "printing-press-library Official library of CLIs generated by the CLI Printing Press. Endorsed, tested, and community-con"
-  },
-  {
    "key": "gh:brianlee0113/hire-your-mck",
    "reason": "describes itself as a skills, not a worker",
    "text": "hire-your-mck Brief it like a partner. Get the deck in minutes. McKinsey-style decks with editable charts and a source f"
+  },
+  {
+   "key": "gh:mvanhorn/printing-press-library",
+   "reason": "describes itself as a library, not a worker",
+   "text": "printing-press-library Official library of CLIs generated by the CLI Printing Press. Endorsed, tested, and community-con"
   },
   {
    "key": "gh:openartifactsai/open-artifacts",
@@ -2432,9 +2437,9 @@
    "text": "solomd Free open-source Typora & Obsidian alternative (~15 MB, Tauri/Rust). Pure WYSIWYG, whole-note mindmap, tldraw/Exc"
   },
   {
-   "key": "gh:ryanalberts/best-of-agent-harnesses",
-   "reason": "describes itself as a list of, not a worker",
-   "text": "best-of-Agent-Harnesses \ud83c\udfc6 Ranked list of 187 AI agent harnesses, plus templates, playbooks, MCP, and learning resources."
+   "key": "gh:mohitagw15856/pm-claude-skills",
+   "reason": "describes itself as a skills, not a worker",
+   "text": "pm-claude-skills 1,868 professional Agent Skills for Claude, Claude Duet, ChatGPT, Gemini, Cursor & Codex: PRDs, postmor"
   },
   {
    "key": "gh:knifelemon/filee",
@@ -2527,14 +2532,14 @@
    "text": "Lithe-IDEA A lightweight, cross-platform IDE for the AI era, with on-demand tools and services. "
   },
   {
-   "key": "gh:rohitg00/awesome-claude-code-toolkit",
-   "reason": "describes itself as a awesome, not a worker",
-   "text": "awesome-claude-code-toolkit A toolkit and curated directory for Claude Code: 317 plugins, 136 agents, 42 curated + 156 c"
-  },
-  {
    "key": "gh:doop-design/doop",
    "reason": "describes itself as a paper, not a worker",
    "text": "doop The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together"
+  },
+  {
+   "key": "gh:rohitg00/awesome-claude-code-toolkit",
+   "reason": "describes itself as a awesome, not a worker",
+   "text": "awesome-claude-code-toolkit A toolkit and curated directory for Claude Code: 317 plugins, 136 agents, 42 curated + 156 c"
   },
   {
    "key": "gh:777genius/agent-teams-ai",
@@ -2550,11 +2555,6 @@
    "key": "gh:eneskirca/nodeterm",
    "reason": "describes itself as a orchestration, not a worker",
    "text": "nodeterm Node-based terminal manager for AI coding agents \u2014 tmux-backed terminals and parallel agent sessions as draggab"
-  },
-  {
-   "key": "gh:computeruseagent/autocua",
-   "reason": "developer tooling (debug)",
-   "text": "AutoCua CUA built for humans: a computer-use ecosystem for every OS to control your computer, phone, browser, write/debu"
   },
   {
    "key": "gh:oscar-soirey/raven",
@@ -2647,6 +2647,11 @@
    "text": "zazencodes-season-3 YouTube video source code for Season 3 "
   },
   {
+   "key": "gh:googlecloudplatform/knowledge-compiler",
+   "reason": "describes itself as a skills, not a worker",
+   "text": "knowledge-compiler Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats "
+  },
+  {
    "key": "gh:ericrisco/rsc-harness",
    "reason": "describes itself as a harness, not a worker",
    "text": "rsc-harness Your agent invents things because it has no memory, and can't touch your database because it has no arms. rs"
@@ -2682,19 +2687,14 @@
    "text": "emperorclaw Self-hosted control plane for teams of AI agents (Hermes, OpenClaw): tasks, org chart, approvals, per-agent "
   },
   {
-   "key": "gh:googlecloudplatform/knowledge-compiler",
-   "reason": "describes itself as a skills, not a worker",
-   "text": "knowledge-compiler Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats "
+   "key": "gh:imsai-sh/awesome-deepseek-harness-plugins",
+   "reason": "describes itself as a awesome, not a worker",
+   "text": "awesome-deepseek-harness-plugins DeepSeek Harness plugin store, marketplace and hub \u2014 11,000+ dsh plugins with search, r"
   },
   {
    "key": "gh:xcodebeast/flashwright",
    "reason": "describes itself as a framework, not a worker",
    "text": "flashwright The fastest e2e testing framework: a drop-in replacement for Playwright. 2-4x faster than Playwright and ins"
-  },
-  {
-   "key": "gh:imsai-sh/awesome-deepseek-harness-plugins",
-   "reason": "describes itself as a awesome, not a worker",
-   "text": "awesome-deepseek-harness-plugins DeepSeek Harness plugin store, marketplace and hub \u2014 11,000+ dsh plugins with search, r"
   },
   {
    "key": "gh:receptron/mulmoclaude",
@@ -2722,6 +2722,16 @@
    "text": "franken_ocr Pure-Rust, CPU-only OCR engine for Baidu Unlimited-OCR, a 3B mixture-of-experts vision-language model derive"
   },
   {
+   "key": "gh:reply-team/jason-ai",
+   "reason": "describes itself as a skills, not a worker",
+   "text": "jason-ai Open-source AI SDR by Reply.io that runs inside the AI agent you already use, such as Claude Code or Codex. Fin"
+  },
+  {
+   "key": "gh:dnouri/pilish",
+   "reason": "describes itself as a harness, not a worker",
+   "text": "pilish The ergonomic agent harness for Emacs. agentic-coding emacs harness-engineering pi"
+  },
+  {
    "key": "gh:gavischneider/awesome-llm-wiki",
    "reason": "describes itself as a awesome, not a worker",
    "text": "awesome-llm-wiki A curated list of foundational blueprints, functional frameworks, and technical guides for building com"
@@ -2730,11 +2740,6 @@
    "key": "gh:idavidov13/agentic-playwright",
    "reason": "describes itself as a harness, not a worker",
    "text": "agentic-playwright Production-grade Playwright + TypeScript Scaffold for Agentic Testing. Harness for all major AI codin"
-  },
-  {
-   "key": "gh:reply-team/jason-ai",
-   "reason": "describes itself as a skills, not a worker",
-   "text": "jason-ai Open-source AI SDR by Reply.io that runs inside the AI agent you already use, such as Claude Code or Codex. Fin"
   },
   {
    "key": "gh:receptron/mulmoterminal",
@@ -2767,9 +2772,9 @@
    "text": "awesome-ai-startups A curated list of indie-built AI startups \u2014 bootstrapped, pre-seed, and angel-funded products only. "
   },
   {
-   "key": "gh:dicklesworthstone/frankensqlite",
-   "reason": "never calls itself an agent, assistant or copilot",
-   "text": "frankensqlite Independent ground-up Rust reimplementation of SQLite with page-level MVCC concurrent writers (serializabl"
+   "key": "gh:zijian-ni/awesome-ai-agents-2026",
+   "reason": "describes itself as a awesome, not a worker",
+   "text": "awesome-ai-agents-2026 \ud83e\udd16 A curated list of AI Agent frameworks, tools, platforms, and resources for 2026 \u2014 the year agen"
   },
   {
    "key": "gh:niko1221/strata",
@@ -2838,8 +2843,8 @@
   },
   {
    "key": "gh:calmrocks/ai-engineer-notebooks",
-   "reason": "describes itself as a framework, not a worker",
-   "text": "ai-engineer-notebooks Hands-on, framework-free Colab notebooks for the AI Engineer / Forward Deployed Engineer (FDE) ski"
+   "reason": "describes itself as a course, not a worker",
+   "text": "ai-engineer-notebooks Free, hands-on AI Engineering course in Python notebooks. Build RAG, AI agents, and LLM evals from"
   },
   {
    "key": "gh:keyvaluesoftwaresystems/agent-opfor",
@@ -2867,14 +2872,14 @@
    "text": "onchainos-skills Skills for AI agents to integrate with the OKX OnchainOS API \u2014 Wallet, token discovery, market data, DE"
   },
   {
-   "key": "gh:agentcontrol/agent-control",
-   "reason": "describes itself as a runtime, not a worker",
-   "text": "agent-control Centralized agent control plane for governing runtime agent behavior at scale. Configurable, extensible, a"
-  },
-  {
    "key": "gh:glincker/awesome-selfhosted-ai",
    "reason": "describes itself as a awesome, not a worker",
    "text": "awesome-selfhosted-ai Curated list of self-hosted open-source AI: local LLMs, chat UIs, agents, MCP servers, RAG, speech"
+  },
+  {
+   "key": "gh:agentcontrol/agent-control",
+   "reason": "describes itself as a runtime, not a worker",
+   "text": "agent-control Centralized agent control plane for governing runtime agent behavior at scale. Configurable, extensible, a"
   },
   {
    "key": "gh:microsoft/sico",
@@ -3002,14 +3007,14 @@
    "text": "roblox-grow-a-garden-auto-farm-engine Automated Grow a Garden Farming Script 2026: Rare Seed Sniping and AFK Coin Farmin"
   },
   {
-   "key": "gh:workopia/uk-graduate-jobs",
-   "reason": "never calls itself an agent, assistant or copilot",
-   "text": "UK-Graduate-Jobs UK graduate schemes, entry-level jobs, apprenticeships & internships \u2014 updated daily by Workopia career"
-  },
-  {
    "key": "gh:marufraj32mon/obby-core",
    "reason": "describes itself as a framework, not a worker",
    "text": "obby-core Open-Source Obby Bots Automation Framework 2026 obby roblox"
+  },
+  {
+   "key": "gh:workopia/uk-graduate-jobs",
+   "reason": "never calls itself an agent, assistant or copilot",
+   "text": "UK-Graduate-Jobs UK graduate schemes, entry-level jobs, apprenticeships & internships \u2014 updated daily by Workopia career"
   },
   {
    "key": "gh:huzaifakhattak287/ecamm-live-streaming-setup-guide",
@@ -3035,11 +3040,6 @@
    "key": "gh:experientiallabs/experiential",
    "reason": "describes itself as a gateway, not a worker",
    "text": "experiential Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It"
-  },
-  {
-   "key": "gh:nidhinjs/prompt-master",
-   "reason": "describes itself as a prompt, not a worker",
-   "text": "prompt-master A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full conte"
   },
   {
    "key": "gh:xiaomimimo/mimo-code",
@@ -3107,16 +3107,6 @@
    "text": "Bonsai-demo Bonsai Demo bonsai llamacpp llm mlx prism-ml small-models"
   },
   {
-   "key": "gh:anthropics/commerce-agents",
-   "reason": "describes itself as a examples, not a worker",
-   "text": "commerce-agents Reference blueprint for building shopping and merchant agents with Claude. Examples in retail, commerce,"
-  },
-  {
-   "key": "gh:scrapecreators/social-media-research-skills",
-   "reason": "describes itself as a skills, not a worker",
-   "text": "social-media-research-skills AI agent skills for social media research. Outlier posts, comment mining, competitor teardo"
-  },
-  {
    "key": "gh:andrew-babo/muse4ai",
    "reason": "describes itself as a skills, not a worker",
    "text": "muse4ai Muse4AI \u2014 open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) "
@@ -3129,12 +3119,7 @@
   {
    "key": "gh:everyinfra/seo-skills",
    "reason": "describes itself as a skills, not a worker",
-   "text": "seo-skills Open-source SEO & Agent skills powered by EveryInfra (171 platforms, 1,753 APIs & 17 search tools) agent-skil"
-  },
-  {
-   "key": "gh:mohitagw15856/pm-claude-skills",
-   "reason": "describes itself as a skills, not a worker",
-   "text": "pm-claude-skills 1,868 professional Agent Skills for Claude, Claude Duet, ChatGPT, Gemini, Cursor & Codex: PRDs, postmor"
+   "text": "seo-skills Open-source SEO / GEO & Agent skills powered by EveryInfra (176 platforms, 1,818 APIs & 17 AI search tools) a"
   },
   {
    "key": "gh:dasterprokio/awesome-ai-companion",
@@ -3202,6 +3187,11 @@
    "text": "awesome-jev-use-cases Awesome list of TypeSafe AI Jev use cases: 74 demos ranked by likes, 150+ GitHub repos, limits, co"
   },
   {
+   "key": "gh:guaardvark/guaardvark",
+   "reason": "describes itself as a mcp server, not a worker",
+   "text": "guaardvark Self-hosted AI studio on your own GPU: chat with your files (RAG), screen and browser agents, coding swarms, "
+  },
+  {
    "key": "gh:cporter202/video-scraping-apis",
    "reason": "describes itself as a collection, not a worker",
    "text": "video-scraping-apis A collection of APIs for scraping video metadata, engagement stats, and public video data across mul"
@@ -3237,14 +3227,14 @@
    "text": "public-apis-live Every public API in one place \u2014 aggregated, deduped, and auto-checked for reachability. Refreshed daily"
   },
   {
-   "key": "gh:ever-co/jobs",
-   "reason": "never calls itself an agent, assistant or copilot",
-   "text": "jobs Ever\u00ae Jobs\u2122 - aggregating jobs/gigs postings from multiple sources - https://hust.so/oss glassdoor indeed job job-a"
-  },
-  {
    "key": "gh:hyperfx-ai/marketing-skills",
    "reason": "describes itself as a skills, not a worker",
    "text": "marketing-skills Marketing skills for AI agents \u2014 paid ads, social media, SEO, competitor research, creative generation,"
+  },
+  {
+   "key": "gh:ever-co/jobs",
+   "reason": "never calls itself an agent, assistant or copilot",
+   "text": "jobs Ever\u00ae Jobs\u2122 - aggregating jobs/gigs postings from multiple sources - https://hust.so/oss glassdoor indeed job job-a"
   },
   {
    "key": "gh:al99alosh7-max/business-blogger-templates-pro",
@@ -3267,24 +3257,19 @@
    "text": "awesome-open-ai-developer-tools A curated guide & directory for open-source AI devtools, local LLMs, autonomous agents, "
   },
   {
-   "key": "gh:oxbaimao/whitecat-tg-assistant-commercial-build",
-   "reason": "developer tooling (cursor)",
-   "text": "whitecat-tg-assistant-commercial-build \u4e13\u4e1a Telegram \u81ea\u52a8\u5316\u8425\u9500\u7cfb\u7edf\uff1a\u591a\u8d26\u53f7\u7ba1\u7406\u3001\u9ad8\u7cbe\u5ea6\u591a\u7fa4\u6210\u5458\u91c7\u96c6\u3001\u5173\u952e\u8bcd\u76d1\u63a7\u83b7\u5ba2\u3001\u79c1\u4fe1\u7fa4\u53d1\uff08\u8bed\u97f3/\u5706\u5f62\u89c6\u9891\uff09\u3001AI\u7092\u7fa4\u3001\u9891\u9053\u514b\u9686\u642c\u8fd0\u4e0e\u517b\u53f7\u9632\u5c01\u3002\u539f\u751f\u652f\u6301 M"
-  },
-  {
    "key": "gh:the911fund/skill-of-skills",
    "reason": "describes itself as a skill, not a worker",
    "text": "skill-of-skills The quality-ranked discovery engine for AI coding skills, plugins and MCP servers across Claude Code, Co"
   },
   {
+   "key": "gh:oxbaimao/whitecat-tg-assistant-commercial-build",
+   "reason": "developer tooling (cursor)",
+   "text": "whitecat-tg-assistant-commercial-build \u4e13\u4e1a Telegram \u81ea\u52a8\u5316\u8425\u9500\u7cfb\u7edf\uff1a\u591a\u8d26\u53f7\u7ba1\u7406\u3001\u9ad8\u7cbe\u5ea6\u591a\u7fa4\u6210\u5458\u91c7\u96c6\u3001\u5173\u952e\u8bcd\u76d1\u63a7\u83b7\u5ba2\u3001\u79c1\u4fe1\u7fa4\u53d1\uff08\u8bed\u97f3/\u5706\u5f62\u89c6\u9891\uff09\u3001AI\u7092\u7fa4\u3001\u9891\u9053\u514b\u9686\u642c\u8fd0\u4e0e\u517b\u53f7\u9632\u5c01\u3002\u539f\u751f\u652f\u6301 M"
+  },
+  {
    "key": "gh:exa-labs/agent-skills",
    "reason": "describes itself as a skills, not a worker",
    "text": "agent-skills Official skills for the Exa API. "
-  },
-  {
-   "key": "gh:keinsaasforever/gtm-pipeline-skills",
-   "reason": "describes itself as a skills, not a worker",
-   "text": "gtm-pipeline-skills B2B Sales Claude Skills gtm-engineering lead-generation research-automation sales sales-automation"
   },
   {
    "key": "gh:lowlp86/awesome-waimao-kaifa-kehu",
@@ -3359,7 +3344,7 @@
   {
    "key": "gh:everyinfra/everyinfra-agent-plugins",
    "reason": "describes itself as a mcp server, not a worker",
-   "text": "everyinfra-agent-plugins Official EveryInfra Remote MCP Server & Agent Plugin: social media scraping, e-commerce, maps &"
+   "text": "everyinfra-agent-plugins Official EveryInfra Remote MCP Server & Agent Plugin: Data APIs & SEO/GEO across 176 platforms "
   },
   {
    "key": "gh:datawhalechina/hello-claw",
@@ -3390,6 +3375,16 @@
    "key": "gh:agents-universe/agents-universe",
    "reason": "describes itself as a framework, not a worker",
    "text": "agents-universe \u4e0d\u662f\u95ee\u7b54\u673a\u5668\u4eba\uff0c\u800c\u662f\u80fd\u771f\u6b63\u5e72\u6d3b\u7684\u6570\u5b57\u5206\u8eab\u3002\u5171\u4eab\u667a\u80fd\u4f53\uff0c\u5171\u4eab\u9879\u76ee\u4e0a\u4e0b\u6587\uff0c\u8ba9\u9879\u76ee\u6240\u6709\u6210\u5458\u4e00\u8d77\u534f\u540c\u5de5\u4f5c\u3002\u540c\u65f6\u667a\u80fd\u4f53\u4f1a\u50cf\u4eba\u4e00\u6837\u901a\u8fc7\u8d44\u6599\u6216\u8005\u5de5\u4f5c\u62bd\u8c61\u548c\u603b\u7ed3\u7ecf\u9a8c\u5230\u9879\u76ee\u4e0a\u4e0b\u6587\u4e2d agent agent-framework "
+  },
+  {
+   "key": "gh:shaikhwarsi/free-ai-tools",
+   "reason": "describes itself as a curated, not a worker",
+   "text": "free-ai-tools Curated list of free and low cost AI tools, LLM APIs, IDEs, agents, and infrastructure for building real A"
+  },
+  {
+   "key": "gh:w8123/enterpriseagentframework",
+   "reason": "describes itself as a sdk, not a worker",
+   "text": "EnterpriseAgentFramework ReachAI \u00b7 \u9762\u5411\u4f01\u4e1a\uff08ERP/CRM/OA\u7b49\u4e1a\u52a1\u7cfb\u7edf\uff09\u7684\u5f00\u6e90\u667a\u80fd\u4f53\u5f00\u53d1\u5e95\u5ea7\u3002\u63d0\u4f9b\u516d\u8bed\u8a00 SDK \u4e0e\u524d\u7aef\u9875\u9762\u64cd\u63a7\u7ec4\u4ef6\uff0c\u8ba9 AI \u6309\u5458\u5de5\u6743\u9650\u67e5\u6570\u636e\u3001\u64cd\u4f5c\u9875\u9762\u3001\u529e\u4e1a\u52a1\uff0c\u652f\u6301 Workflo"
   },
   {
    "key": "gh:datawhalechina/easy-vibe",
@@ -3497,6 +3492,11 @@
    "text": "cybersecurity-skills Cybersecurity skills for AI coding agents (Claude Code, Cursor, Codex) "
   },
   {
+   "key": "gh:sthamann/awesome-open-commerce",
+   "reason": "describes itself as a awesome, not a worker",
+   "text": "awesome-open-commerce Open-source e-commerce platforms compared in Markdown. Agentic commerce, B2B, maintenance, scalabi"
+  },
+  {
    "key": "gh:openai/gabriel",
    "reason": "describes itself as a toolkit, not a worker",
    "text": "GABRIEL An official OpenAI toolkit for social scientists and data scientists to measure quantitative attributes in text,"
@@ -3540,11 +3540,6 @@
    "key": "gh:lilialla/awesome-legal-ai-zh",
    "reason": "describes itself as a awesome, not a worker",
    "text": "awesome-legal-ai-zh \ud83d\udcda \u7ed9\u4e2d\u56fd\u5f8b\u5e08/\u6cd5\u52a1\u7684\u4e00\u7ad9\u5f0f\u5f00\u6e90 AI \u5de5\u5177\u5730\u56fe\uff5c200+ \u4e2a gh \u6838\u9a8c\u5f00\u6e90\u4ed3\u00b7\u6309\u5de5\u4f5c\u573a\u666f\u5206\u7c7b\u00b7\u80fd\u5426\u5546\u7528\u6807\u6ce8\uff5cawesome list awesome awesome-list china chin"
-  },
-  {
-   "key": "gh:suryast/indonesia-gov-apis",
-   "reason": "describes itself as a examples, not a worker",
-   "text": "indonesia-gov-apis \ud83c\uddee\ud83c\udde9 50+ Indonesian Government APIs & Data Sources \u2014 BPS, OJK, BPJPH, BPOM, Bank Indonesia, IDX, BMKG +"
   },
   {
    "key": "gh:jub0t/concat",
@@ -3602,14 +3597,14 @@
    "text": "openfuse A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI. "
   },
   {
-   "key": "gh:dicklesworthstone/destructive_command_guard",
-   "reason": "developer tooling (coding agents)",
-   "text": "destructive_command_guard A fast Rust safety hook that blocks destructive shell, git, and filesystem commands before AI "
-  },
-  {
    "key": "gh:doorlessai/explainer-video",
    "reason": "describes itself as a skill, not a worker",
    "text": "explainer-video Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1B"
+  },
+  {
+   "key": "gh:dicklesworthstone/destructive_command_guard",
+   "reason": "developer tooling (coding agents)",
+   "text": "destructive_command_guard A fast Rust safety hook that blocks destructive shell, git, and filesystem commands before AI "
   },
   {
    "key": "gh:toyxyz/toyxyz_rgbmocap",
@@ -3687,6 +3682,21 @@
    "text": "MultiUserClaw \u76ee\u524dOpenClaw\u548cNanoBot\u90fd\u662f\u7528\u4e8e\u4e2a\u4eba\u7684\uff0c\u4e0d\u592a\u652f\u6301\u591a\u7528\u6237\uff0c\u57fa\u4e8e\u591a\u7528\u6237\u91cd\u65b0\u4fee\u6539Bot\uff0c\u6ca1\u6709\u5bf9Openclaw\u8fdb\u884c\u4efb\u4f55\u66f4\u6539\uff0c\u539f\u751f\u80fd\u529b\u5c01\u88c5 "
   },
   {
+   "key": "gh:harishdigital/lavague",
+   "reason": "describes itself as a framework, not a worker",
+   "text": "lavague Lavague is an open source framework that lets developers build web agents capable of navigating and completing t"
+  },
+  {
+   "key": "gh:free-short74/claude-agent-sdk",
+   "reason": "describes itself as a sdk, not a worker",
+   "text": "claude-agent-sdk Claude Agent SDK; agentic AI development framework for building autonomous coding assistants; tool orch"
+  },
+  {
+   "key": "gh:banerjee-xin623/playwright-mcp",
+   "reason": "describes itself as a server for ai agents, not a worker",
+   "text": "playwright-mcp Playwright MCP; browser automation server for AI agents; exposes Playwright controls via Model Context Pr"
+  },
+  {
    "key": "gh:richardsondx/lean-canadian-law",
    "reason": "never calls itself an agent, assistant or copilot",
    "text": "lean-canadian-law Canadian federal law in Lean 4: every Act and regulation as structural data, cross-references checked "
@@ -3707,24 +3717,9 @@
    "text": "lakehouse-industry-data-models  "
   },
   {
-   "key": "gh:banerjee-xin623/playwright-mcp",
-   "reason": "describes itself as a server for ai agents, not a worker",
-   "text": "playwright-mcp Playwright MCP; browser automation server for AI agents; exposes Playwright controls via Model Context Pr"
-  },
-  {
-   "key": "gh:free-short74/claude-agent-sdk",
-   "reason": "describes itself as a sdk, not a worker",
-   "text": "claude-agent-sdk Claude Agent SDK; agentic AI development framework for building autonomous coding assistants; tool orch"
-  },
-  {
    "key": "gh:scavio-ai/skills",
    "reason": "describes itself as a skills, not a worker",
    "text": "skills 51 Agent Skills for the Scavio web data API: one umbrella skill plus one per platform for Google, Amazon, TikTok,"
-  },
-  {
-   "key": "gh:harishdigital/lavague",
-   "reason": "describes itself as a framework, not a worker",
-   "text": "lavague Lavague is an open source framework that lets developers build web agents capable of navigating and completing t"
   },
   {
    "key": "gh:socialpranker/deepdive",
@@ -3747,16 +3742,6 @@
    "text": "undercover  "
   },
   {
-   "key": "gh:mmdju/digikala-mcp",
-   "reason": "describes itself as a mcp server, not a worker",
-   "text": "digikala-mcp MCP server for Digikala: search, compare and price-check products on Iran's largest marketplace. Read-only,"
-  },
-  {
-   "key": "gh:phoneuse-official/phoneuse",
-   "reason": "describes itself as a prompts, not a worker",
-   "text": "phoneuse Open-source local iPhone automation. Control your USB-connected iPhone with prompts, live video, REST and MCP. "
-  },
-  {
    "key": "gh:nomadamas/k-skill",
    "reason": "describes itself as a skill, not a worker",
    "text": "k-skill \ud55c\uad6d\uc778\uc744 \uc704\ud55c \uc2a4\ud0ac \ubaa8\uc74c\uc9d1 - \uc5d0\uc774\uc804\ud2b8\ub97c \ud55c\uad6d\uc778\uc73c\ub85c "
@@ -3774,7 +3759,7 @@
   {
    "key": "gh:flatkey-ai/awesome-images",
    "reason": "describes itself as a awesome, not a worker",
-   "text": "awesome-images Try flatkey.ai for 40% saving! Generate practical images ready for all your work needs!!! affordable-ai a"
+   "text": "awesome-images Prompt library and CLI for product photos, ads, avatars, posters and app visuals with GPT Image, Nano Ban"
   },
   {
    "key": "gh:avarok-cybersecurity/atlas",
@@ -3842,9 +3827,9 @@
    "text": "awesome-gpt-6-3-astra-guide-and-use-cases 2,051 GPT-6.3 Astra use cases and 2,507 demos from X: games, 3D worlds, animat"
   },
   {
-   "key": "gh:southwellmedia/velocity",
-   "reason": "describes itself as a starter, not a worker",
-   "text": "velocity Velocity \u2014 open-source Astro 7 starter kit with AI agent support. 70 components, Tailwind v4, i18n, strict CSP."
+   "key": "gh:rehan1020/mcp-india-stack",
+   "reason": "describes itself as a mcp server, not a worker",
+   "text": "MCP-India-Stack MCP server for Indian APIs \u2014 GSTIN, IFSC, PAN, UPI, pincode, HSN/SAC. Zero auth. Offline-first. For AI a"
   },
   {
    "key": "gh:erkamyaman/unslop-anything",
@@ -3877,14 +3862,14 @@
    "text": "MyAgentIsSchizophrenic Therapy for AI agents that forget your rules, invent functions and fake 'all tests pass'. A Claud"
   },
   {
-   "key": "gh:clawbio/clawbio",
-   "reason": "describes itself as a skill, not a worker",
-   "text": "ClawBio \ud83e\udd96 ClawBio - The first bioinformatics-native AI agent skill library. Local-first. Reproducible. Open. Free. ai-ag"
-  },
-  {
    "key": "gh:51bodila/awesome-chatgpt-trading",
    "reason": "describes itself as a awesome, not a worker",
    "text": "awesome-chatgpt-trading Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading age"
+  },
+  {
+   "key": "gh:clawbio/clawbio",
+   "reason": "describes itself as a skill, not a worker",
+   "text": "ClawBio \ud83e\udd96 ClawBio - The first bioinformatics-native AI agent skill library. Local-first. Reproducible. Open. Free. ai-ag"
   },
   {
    "key": "gh:arwidcool/betterspice",
@@ -3992,11 +3977,6 @@
    "text": "senior-engineering-partner A stack-agnostic Claude Code skill: strict code reviewer, pair programmer, debugger, and ment"
   },
   {
-   "key": "gh:zizka-ai-sl/zizkadb",
-   "reason": "describes itself as a observability, not a worker",
-   "text": "ZizkaDB Compliance database for  AI agents in regulated industries. Every decision linked to its cause, checksummed and "
-  },
-  {
    "key": "gh:bekov001/dsh-android",
    "reason": "describes itself as a harness, not a worker",
    "text": "dsh-android Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB "
@@ -4040,11 +4020,6 @@
    "key": "gh:bramble-sh/bramble",
    "reason": "never calls itself an agent, assistant or copilot",
    "text": "bramble Local-first password manager with direct device-to-device sync android chrome-extension firefox-addon ios linux "
-  },
-  {
-   "key": "gh:openenvision/awesome-multimodal-modeling",
-   "reason": "describes itself as a awesome, not a worker",
-   "text": "Awesome-Multimodal-Modeling Awesome Multimodal Modeling [Covers MLLM, UMM, and NMM] awesome awesome-list mllm multimodal"
   },
   {
    "key": "gh:yricky/proxycrab",
@@ -4147,9 +4122,19 @@
    "text": "open-bim-suite Open BIM Suite, the XYZ-everything BIM-app "
   },
   {
+   "key": "gh:ashishtiwari03/work-in-germany",
+   "reason": "describes itself as a job board, not a worker",
+   "text": "work-in-germany Automated job board for Germany \u2014 tech, Werkstudent, Ausbildung, and entry-level roles, updated every 6 "
+  },
+  {
    "key": "gh:juneyaooo/awesome-medical-ai",
    "reason": "describes itself as a awesome, not a worker",
    "text": "awesome-medical-ai A curated list of open-source medical and healthcare AI projects - LLMs, imaging, multi-agent systems"
+  },
+  {
+   "key": "gh:vyrnexis/nimrad",
+   "reason": "developer tooling (ide)",
+   "text": "NimRAD A Delphi style RAD IDE for building windowed Nim applications with nimvcl cross-platform delphi form-designer gui"
   },
   {
    "key": "gh:genai-security-project/crosswalk",
@@ -4187,11 +4172,6 @@
    "text": ""
   },
   {
-   "key": "web:impulselabs.ai",
-   "reason": "names no job it does for someone",
-   "text": "   Impulse AI Impulse AI is an autonomous ML engineer agent, #1 on OpenAI Show HN: We built an ML engineer agent that to"
-  },
-  {
    "key": "web:openai.com",
    "reason": "names no job it does for someone",
    "text": "     ChatGPT (OpenAI): ChatGPT is an AI tool built by OpenAI that enables conversational automation. A sonnet for anothe"
@@ -4212,14 +4192,14 @@
    "text": ""
   },
   {
-   "key": "web:the-decoder.com",
-   "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
-   "text": ""
+   "key": "web:impulselabs.ai",
+   "reason": "names no job it does for someone",
+   "text": "   Impulse AI Impulse AI is an autonomous ML engineer agent, #1 on OpenAI Show HN: We built an ML engineer agent that to"
   },
   {
-   "key": "web:anthropic.com",
+   "key": "web:the-decoder.com",
    "reason": "names no job it does for someone",
-   "text": "   Evidence from scaling agents at Anthropic \\ Anthropic Eight months of agents at work at Anthropic, and what larger ag"
+   "text": "   The Decoder No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scal"
   },
   {
    "key": "web:commontraces.org",
@@ -4242,19 +4222,19 @@
    "text": "   New Gemini agent Meet the new Gemini agent: personal, proactive, and powerful. Get morning briefs, delegate tasks, an"
   },
   {
-   "key": "web:miami.edu",
-   "reason": "names no job it does for someone",
-   "text": "   InventUM A study of more than 300,000 Vietnam veterans links Agent Orange exposure to 30% higher odds of developing m"
-  },
-  {
-   "key": "web:sshu.sh",
-   "reason": "developer tooling (coding agents)",
-   "text": ""
-  },
-  {
    "key": "web:wisdomtable.ai",
    "reason": "names no job it does for someone",
    "text": "   The Wisdom Table A playground for life Show HN: I'm 80 and built a wisdom playground with AI Show HN: I'm 80 and buil"
+  },
+  {
+   "key": "web:aimonster.io",
+   "reason": "names no job it does for someone",
+   "text": "   AI Monster AI Monster is THE Telegram bot for generating awesome AI images. AI Monster: The collaborative AI tool for"
+  },
+  {
+   "key": "web:anthropic.com",
+   "reason": "names no job it does for someone",
+   "text": "   Evidence from scaling agents at Anthropic \\ Anthropic Eight months of agents at work at Anthropic, and what larger ag"
   },
   {
    "key": "web:apollo.io",
@@ -4305,6 +4285,11 @@
    "key": "web:cloro.dev",
    "reason": "names no job it does for someone",
    "text": "   cloro cloro is the API for AI answers: ChatGPT, Gemini, Google AI Mode, Bing AI Mode and Meta AI, plus Google and Bin"
+  },
+  {
+   "key": "web:cloudm.io",
+   "reason": "names no job it does for someone",
+   "text": "   CloudM Migrate to Google Workspace or Microsoft 365, automate and back up Google Workspace, and keep teams working du"
   },
   {
    "key": "web:creatify.ai",
@@ -4362,6 +4347,11 @@
    "text": "   Guru's Zapier integration Seamlessly automate workflows and connect Guru with a wide array of applications through Za"
   },
   {
+   "key": "web:gmelius.com",
+   "reason": "names no job it does for someone",
+   "text": "   Gmelius  Gmelius: Shared Inboxes & AI Assistants for Gmail: Reclaim 1 hour every day. Our AI Email Assistants sort yo"
+  },
+  {
    "key": "web:goodcall.ai",
    "reason": "names no job it does for someone",
    "text": "     Goodcall: Goodcall is an AI phone assistant that leverages the power of GPT to offer seamless communication solutio"
@@ -4375,11 +4365,6 @@
    "key": "web:gpthuman.ai",
    "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
    "text": ""
-  },
-  {
-   "key": "web:helloatlas.io",
-   "reason": "names no job it does for someone",
-   "text": "   Atlas AI Shopify Store & Page Builder  Atlas: AI Store Builder: Build Shopify stores and product pages with AI in min"
   },
   {
    "key": "web:hextom.com",
@@ -4402,6 +4387,11 @@
    "text": "   Instant Start free with unlimited previews and 500+ templates. Compare Instant plans for building your Shopify store "
   },
   {
+   "key": "web:joinsimon.ai",
+   "reason": "names no job it does for someone",
+   "text": "   NetSuite AI Teammate  Simon AI: Finance Senior Analyst"
+  },
+  {
    "key": "web:knowlify.com",
    "reason": "names no job it does for someone",
    "text": "   Knowlify Knowlify makes 50 Meta video ads a month for your business: the research, scripts, production and editing, t"
@@ -4410,6 +4400,16 @@
    "key": "web:manus.ai",
    "reason": "names no job it does for someone",
    "text": "   Manus: Hands On AI Manus is the action engine that goes beyond answers to execute tasks, automate workflows, and exte"
+  },
+  {
+   "key": "web:miami.edu",
+   "reason": "names no job it does for someone",
+   "text": "   InventUM A study of more than 300,000 Vietnam veterans links Agent Orange exposure to 30% higher odds of developing m"
+  },
+  {
+   "key": "web:mindomo.com",
+   "reason": "names no job it does for someone",
+   "text": "   Mindomo Mindomo is a free online mind map maker with AI. Turn ideas into mind maps, concept maps, outlines or Gantt c"
   },
   {
    "key": "web:moxo.com",
@@ -4437,6 +4437,16 @@
    "text": "   past.dev past.dev is the memory layer for AI agents and company brains. The long-term memory API, #1 on BEAM, the lar"
   },
   {
+   "key": "web:precisely.com",
+   "reason": "names no job it does for someone",
+   "text": "   Precisely Unlock trust across your enterprise with unified data management built to scale, deliver accurate AI-ready "
+  },
+  {
+   "key": "web:responsable.io",
+   "reason": "names no job it does for someone",
+   "text": "   AI Email Writer AI email writer that works within Gmail and Outlook. Generate engaging email responses in seconds. Wr"
+  },
+  {
    "key": "web:retellai.com",
    "reason": "names no job it does for someone",
    "text": "   AI Voice Agent Platform for Inbound & Outbound Calls  Retell AI: Retell AI is a conversation intelligence platform th"
@@ -4462,14 +4472,44 @@
    "text": "   Seltz Seltz is a fast, accurate web search API for AI agents. Search, Answer, Agent, Monitor and Fetch endpoints retu"
   },
   {
+   "key": "web:sheetautomation.com",
+   "reason": "its own homepage describes itself as a template, not a worker",
+   "text": "Automate Google Sheets without code. Describe the job to the AI automation builder, or start from a template. Emails, re"
+  },
+  {
+   "key": "web:sherpas.design",
+   "reason": "developer tooling (developer)",
+   "text": ""
+  },
+  {
+   "key": "web:ship24.com",
+   "reason": "names no job it does for someone",
+   "text": "     Ship24 AI Order Tracking: Create and refresh Ship24 shipment trackers directly inside Google Sheets\u2122 with bulk tool"
+  },
+  {
    "key": "web:skyvern.com",
    "reason": "names no job it does for someone",
    "text": "   Skyvern Skyvern automates browser workflows with AI. No brittle selectors, no maintenance. Automate logins, form fill"
   },
   {
+   "key": "web:slidesai.io",
+   "reason": "its own homepage describes itself as a prompts, not a worker",
+   "text": "Turn notes, documents, PDFs and prompts into professional presentations with SlidesAI. Works in Google Slides, PowerPoin"
+  },
+  {
+   "key": "web:sshu.sh",
+   "reason": "developer tooling (coding agents)",
+   "text": ""
+  },
+  {
    "key": "web:tavily.com",
    "reason": "names no job it does for someone",
    "text": "   Tavily Tavily is the real\u2011time search engine built for AI agents scaling from prototype to production. Get high-quali"
+  },
+  {
+   "key": "web:tidio.com",
+   "reason": "a safety rule matched wording on its own page; makers can write to editor@valuedagentreseller.com to correct it",
+   "text": ""
   },
   {
    "key": "web:upfirst.ai",
@@ -4485,6 +4525,16 @@
    "key": "web:voiceflow.com",
    "reason": "its own homepage describes itself as a agent platform, not a worker",
    "text": "Voiceflow is the AI agent platform for customer experience automation. Build, launch, and scale chat and voice AI agents"
+  },
+  {
+   "key": "web:wati.io",
+   "reason": "names no job it does for someone",
+   "text": "   Wati Join 16,000+ businesses that sell, support, and market on WhatsApp, Instagram and TikTok with Wati. Send broadca"
+  },
+  {
+   "key": "web:wayside.io",
+   "reason": "names no job it does for someone",
+   "text": "   AI Automation for PEOs  Wayside AI: AI-powered employee support"
   },
   {
    "key": "web:webscrapeai.com",
@@ -4505,6 +4555,11 @@
    "key": "web:wonderchat.io",
    "reason": "names no job it does for someone",
    "text": "   Wonderchat Wonderchat Wonderchat: Wonderchat is a no code chatbot platform builder that lets you build custom AI-powe"
+  },
+  {
+   "key": "web:writi.io",
+   "reason": "names no job it does for someone",
+   "text": "     writi.io: AI ChatGPT\u2122 for Gmail\u2122: Create or respond with human-like written emails straight from the Gmail\u2122 Mobile "
   },
   {
    "key": "gh:walidboulanouar/freefall",
@@ -4550,6 +4605,11 @@
    "key": "gh:earthtojake/text-to-cad",
    "reason": "developer tooling (codex)",
    "text": ""
+  },
+  {
+   "key": "gh:czzzzzzj/mdldm-maitian",
+   "reason": "names no job it does for someone",
+   "text": "mdldm-maitian \u9ea6\u7530\uff1a\u81ea\u5a92\u4f53\u591a\u5e73\u53f0\u53d1\u5e03\u4e2d\u63a7\u4e0e\u6570\u636e\u76d1\u63a7\uff08B\u7ad9/\u6296\u97f3/\u5c0f\u7ea2\u4e66/\u89c6\u9891\u53f7/YouTube/X\uff09\uff0c\u98de\u4e66\u5361\u7247\u901a\u77e5 + \u6570\u636e\u5927\u5c4f automation chrome-extension creator-tools dashbo"
   },
   {
    "key": "gh:hbai-ltd/toonflow-app",
@@ -4627,19 +4687,29 @@
    "text": "jiuwenswarm JiuwenSwarm is an intelligent AI Agent built on openJiuwen. It extends the powerful capabilities of large la"
   },
   {
+   "key": "gh:hanshoutinghou-hup/erp-agent-lite",
+   "reason": "names no job it does for someone",
+   "text": "ERP-Agent-Lite \u4e00\u4e2a\u80fd\u8dd1\u901a\u5b8c\u6574\u4e1a\u52a1\u95ed\u73af\u7684 ERP \u91c7\u8d2d\u591a\u667a\u80fd\u4f53\u5e94\u7528   "
+  },
+  {
+   "key": "gh:christ9038/ydisks-xianyu-helper",
+   "reason": "names no job it does for someone",
+   "text": "Ydisks-Xianyu-Helper \u95f2\u9c7c\u591a\u8d26\u53f7\u81ea\u52a8\u53d1\u8d27\u3001\u6d88\u606f\u56de\u590d\u7cfb\u7edf\u2014\u2014\u57fa\u4e8e Go \u4e0e React \u6784\u5efa xianyu xianyu-assistant xianyu-auto-reply xianyu-bot xianyu-tool"
+  },
+  {
    "key": "gh:zeekk0/openamika",
    "reason": "names no job it does for someone",
    "text": "OpenAmika OpenAmika: MekaHime's AI companion Amika, open source. Live2D avatar, real-time voice, long-term memory, OpenR"
   },
   {
-   "key": "gh:100yenadmin/hermes-plan-mode",
-   "reason": "names no job it does for someone",
-   "text": "hermes-plan-mode Plan mode for Hermes Agent: it explores read-only and writes a plan, and its edit tools stay blocked un"
-  },
-  {
    "key": "gh:bennettxai/founderos",
    "reason": "names no job it does for someone",
    "text": "FounderOS An open-source, single-operator business command center: run a one-person operated company as AI-assisted depa"
+  },
+  {
+   "key": "gh:100yenadmin/hermes-plan-mode",
+   "reason": "names no job it does for someone",
+   "text": "hermes-plan-mode Plan mode for Hermes Agent: it explores read-only and writes a plan, and its edit tools stay blocked un"
   },
   {
    "key": "gh:allenpeng0705/envoymesh",
@@ -4672,6 +4742,11 @@
    "text": "marketingdashboard \u9762\u5411\u91d1\u878d\u4e0e\u4ea7\u4e1a\u7814\u7a76\u7684\u4e00\u5c4f\u5f0f\u5b9e\u65f6\u884c\u60c5\u5927\u5c4f\uff1aA\u80a1/\u6e2f\u80a1/\u7f8e\u80a1\u6307\u6570\u3001\u5927\u5b97\u5546\u54c1\u3001\u7f8e\u503a\u6536\u76ca\u7387\u3001\u677f\u5757\u70ed\u70b9\u3001\u4e3b\u529b\u8d44\u91d1\u6d41\u30017\u00d724 \u5feb\u8baf\u3001\u4ea7\u4e1a\u94fe\u81ea\u9009\u80a1\u3001AI \u5927\u6a21\u578b Token \u8ffd\u8e2a\u3002A real-time marke"
   },
   {
+   "key": "gh:bdg9412/artex-ko-plus",
+   "reason": "names no job it does for someone",
+   "text": "artex-ko-plus ARTEX \ud55c\uad6d\uc5b4\ud310 \u00b7AI \uae30\ubc18 \uce68\ud574\uc0ac\uace0 \ub300\uc751 \uae30\ub2a5 \ucd94\uac00 (upstream: Autumn-27/ARTEX, AGPL-3.0) ai-agent autonomous-agents aws-bedro"
+  },
+  {
    "key": "gh:jaxxchen003/muse-use-cases",
    "reason": "names no job it does for someone",
    "text": "muse-use-cases Meta \u4e2a\u4eba AI \u667a\u80fd\u4f53 Muse \u7684\u771f\u5b9e\u9ad8\u4ef7\u503c\u73a9\u6cd5\u5408\u96c6\u3002 \u6536\u5f55\u6807\u51c6\uff1a\u53ea\u6536\u5f55 X\uff08Twitter\uff09\u4e0a\u7684\u771f\u5b9e\u7528\u6237\u5206\u4eab\uff0c\u4f18\u5148\u6536\u5f55\u7ed3\u679c\u660e\u786e\u3001\u6709\u6570\u5b57\u3001\u53ef\u590d\u5236\u7684\u6848\u4f8b\u3002  Muse \u5b9e\u6218\u6848\u4f8b\u5e93 \ud83d\udca1 Meta \u4e2a\u4eba AI"
@@ -4687,14 +4762,14 @@
    "text": "Agent Agent! now supports macOS 14.6 or later, Apple Silicon and Intel, latest release. The Best AI agent for Mac: drive"
   },
   {
-   "key": "gh:spacedatarig/space-data-rig",
-   "reason": "names no job it does for someone",
-   "text": "space-data-rig Autonomous five-seat AI science rig: reproducible exoplanet transit detection on NASA Exoplanet Archive d"
-  },
-  {
    "key": "gh:wodrake/erp-agent-open-source",
    "reason": "names no job it does for someone",
    "text": "ERP-AGENT-open-source    "
+  },
+  {
+   "key": "gh:spacedatarig/space-data-rig",
+   "reason": "names no job it does for someone",
+   "text": "space-data-rig Autonomous five-seat AI science rig: reproducible exoplanet transit detection on NASA Exoplanet Archive d"
   },
   {
    "key": "gh:zuehlke/labview-mcp",
@@ -4712,14 +4787,14 @@
    "text": "evonic Open Agentic AI Platform - The home your agents deserve   "
   },
   {
-   "key": "gh:gura105/operational-ontology",
-   "reason": "names no job it does for someone",
-   "text": "operational-ontology A minimal, readable reference implementation of the Operational Ontology pattern. Palantir Foundry "
-  },
-  {
    "key": "gh:ksenxx/kiss_ai",
    "reason": "names no job it does for someone",
    "text": "kiss_ai Open-source general-purpose AI system for long-horizon tasks   "
+  },
+  {
+   "key": "gh:gura105/operational-ontology",
+   "reason": "names no job it does for someone",
+   "text": "operational-ontology A minimal, readable reference implementation of the Operational Ontology pattern. Palantir Foundry "
   },
   {
    "key": "gh:criptogus/agent-evolve-network",
